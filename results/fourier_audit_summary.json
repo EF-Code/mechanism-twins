@@ -1,0 +1,150 @@
+{
+  "targets": 12,
+  "tested_pairs": 3798,
+  "equal_weight_target_means": {
+    "post_attention": {
+      "fourier_sum": {
+        "ablate_accuracy": 0.13747437695544287,
+        "ablate_accuracy_drop": 0.8625256230445572,
+        "ablate_margin_drop": 45.01776464780172,
+        "swap_donor_hit": 0.28052288991980434,
+        "swap_recipient_hit": 0.08797694825044054,
+        "fit_energy_ratio": 1.0,
+        "strength": 1.0,
+        "test_ablation_energy": 79.81799060670127
+      },
+      "fourier_difference": {
+        "ablate_accuracy": 0.18899377854497068,
+        "ablate_accuracy_drop": 0.8110062214550293,
+        "ablate_margin_drop": 35.39387206236521,
+        "swap_donor_hit": 0.18829521343546587,
+        "swap_recipient_hit": 0.11766551587729708,
+        "fit_energy_ratio": 0.9029783463085548,
+        "strength": 1.0,
+        "test_ablation_energy": 75.219008919178
+      },
+      "top_pca": {
+        "ablate_accuracy": 0.10577102887762074,
+        "ablate_accuracy_drop": 0.8942289711223793,
+        "ablate_margin_drop": 48.471935510635376,
+        "swap_donor_hit": 0.3381046139461287,
+        "swap_recipient_hit": 0.06382385730211818,
+        "fit_energy_ratio": 1.2176727175395026,
+        "strength": 1.0,
+        "test_ablation_energy": 91.44703345471932
+      },
+      "top_pca_energy_equal": {
+        "ablate_accuracy": 0.1464739094472615,
+        "ablate_accuracy_drop": 0.8535260905527385,
+        "ablate_margin_drop": 43.29979713757833,
+        "swap_donor_hit": 0.30856618836983496,
+        "swap_recipient_hit": 0.0728215916855468,
+        "fit_energy_ratio": 1.0,
+        "strength": 0.9091961442167429,
+        "test_ablation_energy": 79.33776170708563
+      },
+      "fourier_sum_at_random_energy": {
+        "ablate_accuracy": 0.5361797389146618,
+        "ablate_accuracy_drop": 0.4638202610853382,
+        "ablate_margin_drop": 6.638755522668362,
+        "swap_donor_hit": 0.045314129535728415,
+        "swap_recipient_hit": 0.3005744956305966,
+        "fit_energy_ratio": 0.24947775678229198,
+        "strength": 0.4947818621137129,
+        "test_ablation_energy": 16.54065858708568
+      },
+      "random_rank_matched": {
+        "ablate_accuracy": 0.8074315257848743,
+        "ablate_accuracy_drop": 0.19256847421512568,
+        "ablate_margin_drop": 3.3375520213739946,
+        "swap_donor_hit": 0.014920984374438092,
+        "swap_recipient_hit": 0.6110926430395224,
+        "fit_energy_ratio": 0.24947775678229198,
+        "strength": 1.0,
+        "test_ablation_energy": 16.862316601537106
+      },
+      "random_energy_nearest": {
+        "ablate_accuracy": 0.6077476557161866,
+        "ablate_accuracy_drop": 0.39225234428381345,
+        "ablate_margin_drop": 6.004583537127473,
+        "swap_donor_hit": 0.026748267073039164,
+        "swap_recipient_hit": 0.4197194613766318,
+        "fit_energy_ratio": 0.37155004724172486,
+        "strength": 1.0,
+        "test_ablation_energy": 27.075633000027146
+      }
+    },
+    "pre_readout": {
+      "fourier_sum": {
+        "ablate_accuracy": 0.13406156723127272,
+        "ablate_accuracy_drop": 0.8659384327687273,
+        "ablate_margin_drop": 16.309082051118214,
+        "swap_donor_hit": 0.478422699320315,
+        "swap_recipient_hit": 0.06620455281044342,
+        "fit_energy_ratio": 1.0,
+        "strength": 1.0,
+        "test_ablation_energy": 5638.699116479653
+      },
+      "fourier_difference": {
+        "ablate_accuracy": 0.31845128924371563,
+        "ablate_accuracy_drop": 0.6815487107562844,
+        "ablate_margin_drop": 12.914792014906803,
+        "swap_donor_hit": 0.25529363110008274,
+        "swap_recipient_hit": 0.1709929154529435,
+        "fit_energy_ratio": 0.788286594081407,
+        "strength": 1.0,
+        "test_ablation_energy": 5251.944394100455
+      },
+      "top_pca": {
+        "ablate_accuracy": 0.16240155356564895,
+        "ablate_accuracy_drop": 0.8375984464343511,
+        "ablate_margin_drop": 15.805799305438995,
+        "swap_donor_hit": 0.44423616355593915,
+        "swap_recipient_hit": 0.07132466645089366,
+        "fit_energy_ratio": 1.0241375942100852,
+        "strength": 1.0,
+        "test_ablation_energy": 5670.972361100744
+      },
+      "top_pca_energy_equal": {
+        "ablate_accuracy": 0.17709030100334447,
+        "ablate_accuracy_drop": 0.8229096989966556,
+        "ablate_margin_drop": 15.44267757733663,
+        "swap_donor_hit": 0.44320225123170426,
+        "swap_recipient_hit": 0.07339249109936347,
+        "fit_energy_ratio": 1.0,
+        "strength": 0.9883708513966712,
+        "test_ablation_energy": 5633.955158119938
+      },
+      "fourier_sum_at_random_energy": {
+        "ablate_accuracy": 0.8949509116409538,
+        "ablate_accuracy_drop": 0.10504908835904628,
+        "ablate_margin_drop": 2.78912523885568,
+        "swap_donor_hit": 0.03951702808645305,
+        "swap_recipient_hit": 0.4744111195022836,
+        "fit_energy_ratio": 0.15533179791161467,
+        "strength": 0.39121024300908613,
+        "test_ablation_energy": 739.451015633689
+      },
+      "random_rank_matched": {
+        "ablate_accuracy": 0.8131603553062179,
+        "ablate_accuracy_drop": 0.18683964469378214,
+        "ablate_margin_drop": 2.8928901467060464,
+        "swap_donor_hit": 0.012976948250440537,
+        "swap_recipient_hit": 0.6735005461754234,
+        "fit_energy_ratio": 0.15533179791161464,
+        "strength": 1.0,
+        "test_ablation_energy": 740.5886931765763
+      },
+      "random_energy_nearest": {
+        "ablate_accuracy": 0.6900797236307404,
+        "ablate_accuracy_drop": 0.30992027636925956,
+        "ablate_margin_drop": 4.64683942051973,
+        "swap_donor_hit": 0.032527275056640416,
+        "swap_recipient_hit": 0.5045997860251016,
+        "fit_energy_ratio": 0.2832331445769515,
+        "strength": 1.0,
+        "test_ablation_energy": 1548.4667789707626
+      }
+    }
+  }
+}

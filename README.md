@@ -2,6 +2,10 @@
 
 Mechanism Twins studies when two models with the same observed predictions can be distinguished by testing what their predictions depend on. It is a standalone experiment in the [Applied Machine Hermeneutics](https://github.com/EF-Code/applied-machine-hermeneutics) research program.
 
+## Fourier subspace audit
+
+Deleting directions associated with the modular sum sharply reduced accuracy, but an energy-matched principal-component control caused nearly as much damage. The result depended on where and how strongly the intervention was applied. See the [Fourier audit](docs/fourier-audit.md).
+
 ## Transformer transfer
 
 Two Colab runs tested intervention forecasts on independently trained modular-addition transformers at unseen moduli. The neural predictor improved absolute error over a feature-matched linear predictor, but did not consistently improve direction accuracy. An independent Fourier circuit supplies an exact positive control. See the [transformer transfer report](docs/transformer-transfer.md).
