@@ -2,6 +2,10 @@
 
 Mechanism Twins studies when two models with the same observed predictions can be distinguished by testing what their predictions depend on. It is a standalone experiment in the [Applied Machine Hermeneutics](https://github.com/EF-Code/applied-machine-hermeneutics) research program.
 
+## Transformer transfer
+
+Two Colab runs tested intervention forecasts on independently trained modular-addition transformers at unseen moduli. The neural predictor improved absolute error over a feature-matched linear predictor, but did not consistently improve direction accuracy. An independent Fourier circuit supplies an exact positive control. See the [transformer transfer report](docs/transformer-transfer.md).
+
 ## Calibration sweep
 
 Two Colab runs crossed task and architecture holdouts at six target-specific calibration budgets. The trained neural predictor improved pooled mean absolute error over two linear comparisons at every budget in both runs. See the [calibration sweep report](docs/calibration-sweep.md) for the comparison, scope, and reproduction instructions.
