@@ -2,6 +2,10 @@
 
 Mechanism Twins studies when two models with the same observed predictions can be distinguished by testing what their predictions depend on. It is a standalone experiment in the [Applied Machine Hermeneutics](https://github.com/EF-Code/applied-machine-hermeneutics) research program.
 
+## One-operand phase test
+
+Changing the proposed phase of one operand shifted outputs in the predicted direction more often than in the opposite direction, but exact shifts were rare and an energy-matched PCA control did better. See the [phase test report](docs/phase-shift.md).
+
 ## Fourier subspace audit
 
 Deleting directions associated with the modular sum sharply reduced accuracy, but an energy-matched principal-component control caused nearly as much damage. The result depended on where and how strongly the intervention was applied. See the [Fourier audit](docs/fourier-audit.md).

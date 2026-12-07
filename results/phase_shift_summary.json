@@ -1,0 +1,368 @@
+{
+  "targets": 12,
+  "positive_control_unique_trials": 17880,
+  "pooled": {
+    "clean_recipient": {
+      "count": 10076,
+      "expected": 0,
+      "opposite": 0,
+      "unchanged": 10076,
+      "circular_error_total": 30200
+    },
+    "whole_token_substitution": {
+      "count": 10076,
+      "expected": 10076,
+      "opposite": 0,
+      "unchanged": 0,
+      "circular_error_total": 0
+    },
+    "all_value_coordinates": {
+      "count": 10076,
+      "expected": 5646,
+      "opposite": 128,
+      "unchanged": 389,
+      "circular_error_total": 32160
+    },
+    "fourier_phase": {
+      "count": 10076,
+      "expected": 926,
+      "opposite": 219,
+      "unchanged": 2120,
+      "circular_error_total": 62220
+    },
+    "pca_match_fourier": {
+      "count": 10076,
+      "expected": 773,
+      "opposite": 169,
+      "unchanged": 2749,
+      "circular_error_total": 61028
+    },
+    "pca_match_control": {
+      "count": 10076,
+      "expected": 1089,
+      "opposite": 153,
+      "unchanged": 2711,
+      "circular_error_total": 58808
+    },
+    "random_match_fourier": {
+      "count": 10076,
+      "expected": 267,
+      "opposite": 86,
+      "unchanged": 4838,
+      "circular_error_total": 55044
+    },
+    "random_match_control": {
+      "count": 10076,
+      "expected": 132,
+      "opposite": 69,
+      "unchanged": 7105,
+      "circular_error_total": 42545
+    },
+    "sign_match_forward": {
+      "count": 10076,
+      "expected": 874,
+      "opposite": 217,
+      "unchanged": 2301,
+      "circular_error_total": 62018
+    },
+    "sign_match_reverse": {
+      "count": 10076,
+      "expected": 234,
+      "opposite": 958,
+      "unchanged": 2246,
+      "circular_error_total": 63681
+    }
+  },
+  "by_modulus": {
+    "23": {
+      "clean_recipient": {
+        "count": 2760,
+        "expected": 0,
+        "opposite": 0,
+        "unchanged": 2760,
+        "circular_error_total": 8004
+      },
+      "whole_token_substitution": {
+        "count": 2760,
+        "expected": 2760,
+        "opposite": 0,
+        "unchanged": 0,
+        "circular_error_total": 0
+      },
+      "all_value_coordinates": {
+        "count": 2760,
+        "expected": 1453,
+        "opposite": 38,
+        "unchanged": 157,
+        "circular_error_total": 7376
+      },
+      "fourier_phase": {
+        "count": 2760,
+        "expected": 280,
+        "opposite": 89,
+        "unchanged": 533,
+        "circular_error_total": 14088
+      },
+      "pca_match_fourier": {
+        "count": 2760,
+        "expected": 254,
+        "opposite": 72,
+        "unchanged": 679,
+        "circular_error_total": 13889
+      },
+      "pca_match_control": {
+        "count": 2760,
+        "expected": 389,
+        "opposite": 59,
+        "unchanged": 637,
+        "circular_error_total": 12904
+      },
+      "random_match_fourier": {
+        "count": 2760,
+        "expected": 71,
+        "opposite": 32,
+        "unchanged": 1237,
+        "circular_error_total": 13218
+      },
+      "random_match_control": {
+        "count": 2760,
+        "expected": 43,
+        "opposite": 39,
+        "unchanged": 1692,
+        "circular_error_total": 11348
+      },
+      "sign_match_forward": {
+        "count": 2760,
+        "expected": 259,
+        "opposite": 87,
+        "unchanged": 577,
+        "circular_error_total": 14172
+      },
+      "sign_match_reverse": {
+        "count": 2760,
+        "expected": 80,
+        "opposite": 308,
+        "unchanged": 551,
+        "circular_error_total": 15022
+      }
+    },
+    "31": {
+      "clean_recipient": {
+        "count": 7316,
+        "expected": 0,
+        "opposite": 0,
+        "unchanged": 7316,
+        "circular_error_total": 22196
+      },
+      "whole_token_substitution": {
+        "count": 7316,
+        "expected": 7316,
+        "opposite": 0,
+        "unchanged": 0,
+        "circular_error_total": 0
+      },
+      "all_value_coordinates": {
+        "count": 7316,
+        "expected": 4193,
+        "opposite": 90,
+        "unchanged": 232,
+        "circular_error_total": 24784
+      },
+      "fourier_phase": {
+        "count": 7316,
+        "expected": 646,
+        "opposite": 130,
+        "unchanged": 1587,
+        "circular_error_total": 48132
+      },
+      "pca_match_fourier": {
+        "count": 7316,
+        "expected": 519,
+        "opposite": 97,
+        "unchanged": 2070,
+        "circular_error_total": 47139
+      },
+      "pca_match_control": {
+        "count": 7316,
+        "expected": 700,
+        "opposite": 94,
+        "unchanged": 2074,
+        "circular_error_total": 45904
+      },
+      "random_match_fourier": {
+        "count": 7316,
+        "expected": 196,
+        "opposite": 54,
+        "unchanged": 3601,
+        "circular_error_total": 41826
+      },
+      "random_match_control": {
+        "count": 7316,
+        "expected": 89,
+        "opposite": 30,
+        "unchanged": 5413,
+        "circular_error_total": 31197
+      },
+      "sign_match_forward": {
+        "count": 7316,
+        "expected": 615,
+        "opposite": 130,
+        "unchanged": 1724,
+        "circular_error_total": 47846
+      },
+      "sign_match_reverse": {
+        "count": 7316,
+        "expected": 154,
+        "opposite": 650,
+        "unchanged": 1695,
+        "circular_error_total": 48659
+      }
+    }
+  },
+  "by_position": {
+    "0": {
+      "clean_recipient": {
+        "count": 5224,
+        "expected": 0,
+        "opposite": 0,
+        "unchanged": 5224,
+        "circular_error_total": 15548
+      },
+      "whole_token_substitution": {
+        "count": 5224,
+        "expected": 5224,
+        "opposite": 0,
+        "unchanged": 0,
+        "circular_error_total": 0
+      },
+      "all_value_coordinates": {
+        "count": 5224,
+        "expected": 3104,
+        "opposite": 50,
+        "unchanged": 189,
+        "circular_error_total": 15653
+      },
+      "fourier_phase": {
+        "count": 5224,
+        "expected": 548,
+        "opposite": 137,
+        "unchanged": 886,
+        "circular_error_total": 32209
+      },
+      "pca_match_fourier": {
+        "count": 5224,
+        "expected": 467,
+        "opposite": 98,
+        "unchanged": 1211,
+        "circular_error_total": 31510
+      },
+      "pca_match_control": {
+        "count": 5224,
+        "expected": 607,
+        "opposite": 95,
+        "unchanged": 1199,
+        "circular_error_total": 30893
+      },
+      "random_match_fourier": {
+        "count": 5224,
+        "expected": 171,
+        "opposite": 50,
+        "unchanged": 2314,
+        "circular_error_total": 29326
+      },
+      "random_match_control": {
+        "count": 5224,
+        "expected": 95,
+        "opposite": 49,
+        "unchanged": 3327,
+        "circular_error_total": 24000
+      },
+      "sign_match_forward": {
+        "count": 5224,
+        "expected": 521,
+        "opposite": 138,
+        "unchanged": 981,
+        "circular_error_total": 32201
+      },
+      "sign_match_reverse": {
+        "count": 5224,
+        "expected": 122,
+        "opposite": 562,
+        "unchanged": 945,
+        "circular_error_total": 33439
+      }
+    },
+    "1": {
+      "clean_recipient": {
+        "count": 4852,
+        "expected": 0,
+        "opposite": 0,
+        "unchanged": 4852,
+        "circular_error_total": 14652
+      },
+      "whole_token_substitution": {
+        "count": 4852,
+        "expected": 4852,
+        "opposite": 0,
+        "unchanged": 0,
+        "circular_error_total": 0
+      },
+      "all_value_coordinates": {
+        "count": 4852,
+        "expected": 2542,
+        "opposite": 78,
+        "unchanged": 200,
+        "circular_error_total": 16507
+      },
+      "fourier_phase": {
+        "count": 4852,
+        "expected": 378,
+        "opposite": 82,
+        "unchanged": 1234,
+        "circular_error_total": 30011
+      },
+      "pca_match_fourier": {
+        "count": 4852,
+        "expected": 306,
+        "opposite": 71,
+        "unchanged": 1538,
+        "circular_error_total": 29518
+      },
+      "pca_match_control": {
+        "count": 4852,
+        "expected": 482,
+        "opposite": 58,
+        "unchanged": 1512,
+        "circular_error_total": 27915
+      },
+      "random_match_fourier": {
+        "count": 4852,
+        "expected": 96,
+        "opposite": 36,
+        "unchanged": 2524,
+        "circular_error_total": 25718
+      },
+      "random_match_control": {
+        "count": 4852,
+        "expected": 37,
+        "opposite": 20,
+        "unchanged": 3778,
+        "circular_error_total": 18545
+      },
+      "sign_match_forward": {
+        "count": 4852,
+        "expected": 353,
+        "opposite": 79,
+        "unchanged": 1320,
+        "circular_error_total": 29817
+      },
+      "sign_match_reverse": {
+        "count": 4852,
+        "expected": 112,
+        "opposite": 396,
+        "unchanged": 1301,
+        "circular_error_total": 30242
+      }
+    }
+  }
+}
