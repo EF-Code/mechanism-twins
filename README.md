@@ -2,6 +2,12 @@
 
 Mechanism Twins studies when two models with the same observed predictions can be distinguished by testing what their predictions depend on. It is a standalone experiment in the [Applied Machine Hermeneutics](https://github.com/EF-Code/applied-machine-hermeneutics) research program.
 
+[Research log](docs/research-log.md) tracks each hypothesis, result, and limitation.
+
+## Key/value audit
+
+On the modular-addition task, value-only edits recovered many counterfactual outputs, but joint key and value edits reproduced whole-token substitution. Removing the mixed attention term sharply reduced exact success. See the [factorial intervention report](docs/key-value-audit.md).
+
 ## One-operand phase test
 
 Changing the proposed phase of one operand shifted outputs in the predicted direction more often than in the opposite direction, but exact shifts were rare and an energy-matched PCA control did better. See the [phase test report](docs/phase-shift.md).

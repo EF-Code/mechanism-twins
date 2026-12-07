@@ -1,0 +1,17 @@
+# Research log
+
+Mechanism Twins is a standalone project within [Applied Machine Hermeneutics](https://github.com/EF-Code/applied-machine-hermeneutics). The experiments separate three questions: whether a model computes the right answer, whether a proposed interpretation predicts what an intervention will do, and whether the evidence distinguishes it from credible alternatives.
+
+| Stage | Question | Result and limit |
+|---|---|---|
+| [v0.1: Controlled XOR](protocol.md) | Can identical scores conceal known differences? | Yes. Controlled rule and shortcut routes responded to different patches. The routes were built in; this did not recover a learned mechanism. |
+| [v0.2: Blinded targets](blinded-interventions.md) | Can calibration or a shared neural correction improve intervention forecasts? | Thirty-two target-specific patches improved ridge markedly. A neural correction did not consistently beat calibrated ridge. |
+| [v0.3: Calibration sweep](calibration-sweep.md) | Does the learned predictor transfer under separate task and depth shifts? | It improved pooled error at every tested budget in both runs. Unseen depth was harder, and pooled wins did not hold in every condition. |
+| [v0.4: Transformer transfer](transformer-transfer.md) | Does the result survive on trained modular-addition attention models? | The neural predictor reduced mean absolute error by 5.5% with no target patches and 17.0% with 64, but lost on zero-calibration direction accuracy. The exact Fourier control did not identify the learned models' circuits. |
+| [v0.5: Fourier audit](fourier-audit.md) | Does the proposed subspace stand out under ablation? | Matched principal components reproduced most of the damage. The low-energy comparison reversed across intervention sites. |
+| [v0.6: Operand phase](phase-shift.md) | Does a one-operand edit produce the exact signed sum shift? | Reversing the edit reversed its directional preference, but exact shifts were rare. Matched PCA won 10.81% to 7.67%. Whole-token replacement succeeded in 100% of probes and replacing values with frozen attention succeeded in 56.03%. |
+| [v0.7: Key/value audit](key-value-audit.md) | Why does a value-only edit fall short? | Exact shifts: 3.35% with keys only, 58.27% with values only, 99.99% jointly, and 51.66% when the mixed term was omitted. The joint replay is a positive control, not an algorithm identification. |
+
+## Open question
+
+Can a small, fitted edit reproduce the joint key/value effect on unseen operand identities? Compare a coordinated Fourier edit against matched non-Fourier edits, report exact shift and circular error, and retain the full substitution as the reference. Until then, the evidence supports intervention prediction and specific causal dependencies, not a unique Fourier circuit in the trained transformers.

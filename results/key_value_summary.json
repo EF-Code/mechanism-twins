@@ -1,0 +1,339 @@
+{
+  "targets": 12,
+  "pooled": {
+    "unchanged": {
+      "count": 10182,
+      "expected": 0,
+      "opposite": 0,
+      "unchanged": 10181,
+      "circular_error_total": 29810
+    },
+    "whole_token": {
+      "count": 10182,
+      "expected": 10181,
+      "opposite": 0,
+      "unchanged": 0,
+      "circular_error_total": 8
+    },
+    "key_only": {
+      "count": 10182,
+      "expected": 341,
+      "opposite": 152,
+      "unchanged": 5933,
+      "circular_error_total": 47081
+    },
+    "value_only": {
+      "count": 10182,
+      "expected": 5933,
+      "opposite": 150,
+      "unchanged": 341,
+      "circular_error_total": 31280
+    },
+    "joint_key_value": {
+      "count": 10182,
+      "expected": 10181,
+      "opposite": 0,
+      "unchanged": 0,
+      "circular_error_total": 8
+    },
+    "no_interaction_additive": {
+      "count": 10182,
+      "expected": 5260,
+      "opposite": 147,
+      "unchanged": 268,
+      "circular_error_total": 36313
+    },
+    "interaction_only": {
+      "count": 10182,
+      "expected": 276,
+      "opposite": 197,
+      "unchanged": 5397,
+      "circular_error_total": 50426
+    },
+    "head_0_joint_only": {
+      "count": 10182,
+      "expected": 2969,
+      "opposite": 138,
+      "unchanged": 3541,
+      "circular_error_total": 38932
+    },
+    "head_1_joint_only": {
+      "count": 10182,
+      "expected": 3541,
+      "opposite": 130,
+      "unchanged": 2969,
+      "circular_error_total": 37234
+    }
+  },
+  "overlap": {
+    "neither_single_exact_joint_exact": 3994,
+    "key_only_exact_joint_exact": 254,
+    "value_only_exact_joint_exact": 5846,
+    "both_singles_exact_joint_exact": 87,
+    "joint_not_exact": 1
+  },
+  "by_modulus": {
+    "23": {
+      "unchanged": {
+        "count": 2990,
+        "expected": 0,
+        "opposite": 0,
+        "unchanged": 2989,
+        "circular_error_total": 8978
+      },
+      "whole_token": {
+        "count": 2990,
+        "expected": 2989,
+        "opposite": 0,
+        "unchanged": 0,
+        "circular_error_total": 8
+      },
+      "key_only": {
+        "count": 2990,
+        "expected": 173,
+        "opposite": 64,
+        "unchanged": 1713,
+        "circular_error_total": 11760
+      },
+      "value_only": {
+        "count": 2990,
+        "expected": 1713,
+        "opposite": 49,
+        "unchanged": 173,
+        "circular_error_total": 7389
+      },
+      "joint_key_value": {
+        "count": 2990,
+        "expected": 2989,
+        "opposite": 0,
+        "unchanged": 0,
+        "circular_error_total": 8
+      },
+      "no_interaction_additive": {
+        "count": 2990,
+        "expected": 1605,
+        "opposite": 49,
+        "unchanged": 80,
+        "circular_error_total": 8428
+      },
+      "interaction_only": {
+        "count": 2990,
+        "expected": 81,
+        "opposite": 73,
+        "unchanged": 1621,
+        "circular_error_total": 12767
+      },
+      "head_0_joint_only": {
+        "count": 2990,
+        "expected": 986,
+        "opposite": 41,
+        "unchanged": 1065,
+        "circular_error_total": 8798
+      },
+      "head_1_joint_only": {
+        "count": 2990,
+        "expected": 1065,
+        "opposite": 42,
+        "unchanged": 986,
+        "circular_error_total": 8861
+      }
+    },
+    "31": {
+      "unchanged": {
+        "count": 7192,
+        "expected": 0,
+        "opposite": 0,
+        "unchanged": 7192,
+        "circular_error_total": 20832
+      },
+      "whole_token": {
+        "count": 7192,
+        "expected": 7192,
+        "opposite": 0,
+        "unchanged": 0,
+        "circular_error_total": 0
+      },
+      "key_only": {
+        "count": 7192,
+        "expected": 168,
+        "opposite": 88,
+        "unchanged": 4220,
+        "circular_error_total": 35321
+      },
+      "value_only": {
+        "count": 7192,
+        "expected": 4220,
+        "opposite": 101,
+        "unchanged": 168,
+        "circular_error_total": 23891
+      },
+      "joint_key_value": {
+        "count": 7192,
+        "expected": 7192,
+        "opposite": 0,
+        "unchanged": 0,
+        "circular_error_total": 0
+      },
+      "no_interaction_additive": {
+        "count": 7192,
+        "expected": 3655,
+        "opposite": 98,
+        "unchanged": 188,
+        "circular_error_total": 27885
+      },
+      "interaction_only": {
+        "count": 7192,
+        "expected": 195,
+        "opposite": 124,
+        "unchanged": 3776,
+        "circular_error_total": 37659
+      },
+      "head_0_joint_only": {
+        "count": 7192,
+        "expected": 1983,
+        "opposite": 97,
+        "unchanged": 2476,
+        "circular_error_total": 30134
+      },
+      "head_1_joint_only": {
+        "count": 7192,
+        "expected": 2476,
+        "opposite": 88,
+        "unchanged": 1983,
+        "circular_error_total": 28373
+      }
+    }
+  },
+  "by_position": {
+    "0": {
+      "unchanged": {
+        "count": 5224,
+        "expected": 0,
+        "opposite": 0,
+        "unchanged": 5223,
+        "circular_error_total": 15556
+      },
+      "whole_token": {
+        "count": 5224,
+        "expected": 5223,
+        "opposite": 0,
+        "unchanged": 0,
+        "circular_error_total": 8
+      },
+      "key_only": {
+        "count": 5224,
+        "expected": 188,
+        "opposite": 67,
+        "unchanged": 3113,
+        "circular_error_total": 23851
+      },
+      "value_only": {
+        "count": 5224,
+        "expected": 3113,
+        "opposite": 54,
+        "unchanged": 188,
+        "circular_error_total": 15668
+      },
+      "joint_key_value": {
+        "count": 5224,
+        "expected": 5223,
+        "opposite": 0,
+        "unchanged": 0,
+        "circular_error_total": 8
+      },
+      "no_interaction_additive": {
+        "count": 5224,
+        "expected": 2741,
+        "opposite": 69,
+        "unchanged": 133,
+        "circular_error_total": 18369
+      },
+      "interaction_only": {
+        "count": 5224,
+        "expected": 145,
+        "opposite": 96,
+        "unchanged": 2828,
+        "circular_error_total": 25747
+      },
+      "head_0_joint_only": {
+        "count": 5224,
+        "expected": 1674,
+        "opposite": 59,
+        "unchanged": 1735,
+        "circular_error_total": 19370
+      },
+      "head_1_joint_only": {
+        "count": 5224,
+        "expected": 1735,
+        "opposite": 55,
+        "unchanged": 1674,
+        "circular_error_total": 19051
+      }
+    },
+    "1": {
+      "unchanged": {
+        "count": 4958,
+        "expected": 0,
+        "opposite": 0,
+        "unchanged": 4958,
+        "circular_error_total": 14254
+      },
+      "whole_token": {
+        "count": 4958,
+        "expected": 4958,
+        "opposite": 0,
+        "unchanged": 0,
+        "circular_error_total": 0
+      },
+      "key_only": {
+        "count": 4958,
+        "expected": 153,
+        "opposite": 85,
+        "unchanged": 2820,
+        "circular_error_total": 23230
+      },
+      "value_only": {
+        "count": 4958,
+        "expected": 2820,
+        "opposite": 96,
+        "unchanged": 153,
+        "circular_error_total": 15612
+      },
+      "joint_key_value": {
+        "count": 4958,
+        "expected": 4958,
+        "opposite": 0,
+        "unchanged": 0,
+        "circular_error_total": 0
+      },
+      "no_interaction_additive": {
+        "count": 4958,
+        "expected": 2519,
+        "opposite": 78,
+        "unchanged": 135,
+        "circular_error_total": 17944
+      },
+      "interaction_only": {
+        "count": 4958,
+        "expected": 131,
+        "opposite": 101,
+        "unchanged": 2569,
+        "circular_error_total": 24679
+      },
+      "head_0_joint_only": {
+        "count": 4958,
+        "expected": 1295,
+        "opposite": 79,
+        "unchanged": 1806,
+        "circular_error_total": 19562
+      },
+      "head_1_joint_only": {
+        "count": 4958,
+        "expected": 1806,
+        "opposite": 75,
+        "unchanged": 1295,
+        "circular_error_total": 18183
+      }
+    }
+  }
+}
