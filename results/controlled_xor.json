@@ -1,0 +1,93 @@
+{
+  "protocol": "controlled-xor-v0.1",
+  "concordant_examples": 4,
+  "discordant_examples": 4,
+  "all_concordant_logits_equal": true,
+  "fitted_readout_scale": 2.902053639,
+  "models": {
+    "rule_only": {
+      "concordant_correct": 4,
+      "discordant_correct": 4,
+      "opposite_label_patches": {
+        "rule": {
+          "pairs": 8,
+          "flips": 8,
+          "mean_absolute_logit_change": 5.804107278
+        },
+        "shortcut": {
+          "pairs": 8,
+          "flips": 0,
+          "mean_absolute_logit_change": 0.0
+        }
+      },
+      "same_label_patches": {
+        "rule": {
+          "pairs": 8,
+          "flips": 0,
+          "mean_absolute_logit_change": 0.0
+        },
+        "shortcut": {
+          "pairs": 8,
+          "flips": 0,
+          "mean_absolute_logit_change": 0.0
+        }
+      }
+    },
+    "shortcut_only": {
+      "concordant_correct": 4,
+      "discordant_correct": 0,
+      "opposite_label_patches": {
+        "rule": {
+          "pairs": 8,
+          "flips": 0,
+          "mean_absolute_logit_change": 0.0
+        },
+        "shortcut": {
+          "pairs": 8,
+          "flips": 8,
+          "mean_absolute_logit_change": 5.804107278
+        }
+      },
+      "same_label_patches": {
+        "rule": {
+          "pairs": 8,
+          "flips": 0,
+          "mean_absolute_logit_change": 0.0
+        },
+        "shortcut": {
+          "pairs": 8,
+          "flips": 0,
+          "mean_absolute_logit_change": 0.0
+        }
+      }
+    },
+    "mixed_control": {
+      "concordant_correct": 4,
+      "discordant_correct": 4,
+      "opposite_label_patches": {
+        "rule": {
+          "pairs": 8,
+          "flips": 8,
+          "mean_absolute_logit_change": 4.353080459
+        },
+        "shortcut": {
+          "pairs": 8,
+          "flips": 0,
+          "mean_absolute_logit_change": 1.45102682
+        }
+      },
+      "same_label_patches": {
+        "rule": {
+          "pairs": 8,
+          "flips": 0,
+          "mean_absolute_logit_change": 0.0
+        },
+        "shortcut": {
+          "pairs": 8,
+          "flips": 0,
+          "mean_absolute_logit_change": 0.0
+        }
+      }
+    }
+  }
+}

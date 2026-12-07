@@ -1,2 +1,30 @@
-# mechanism-twins
-Controlled experiments in distinguishing models with identical observed outputs and different causal dependencies.
+# Mechanism Twins
+
+Mechanism Twins studies when two models with the same observed predictions can be distinguished by testing what their predictions depend on. It is a standalone experiment in the [Applied Machine Hermeneutics](https://github.com/EF-Code/applied-machine-hermeneutics) research program.
+
+## Controlled XOR pilot
+
+The model receives three bits: two inputs whose XOR is the target, and a shortcut bit. A fixed ReLU encoder exposes both signals. The classifiers share a fitted logistic readout scale; their access to the two signals is set by construction. When the shortcut equals XOR, all three models produce exactly the same logits on all four possible inputs in that regime.
+
+| Classifier | Correct when signals agree | Correct when signals disagree | Flips after rule patch | Flips after shortcut patch |
+|---|---:|---:|---:|---:|
+| Rule-only | 4/4 | 4/4 | 8/8 | 0/8 |
+| Shortcut-only | 4/4 | 0/4 | 0/8 | 8/8 |
+| Mixed control | 4/4 | 4/4 | 8/8 | 0/8 |
+
+The mixed model is a check on the metric: patching the shortcut changed its **logit** without flipping its **label**. Counting flips alone would have missed a causal dependency. All same-label sham patches had zero effect. The denominators are exhaustive counts in a toy problem, not estimates from a sampled population.
+
+## Reproduce
+
+Requires Python 3.10 or later. No external packages or downloaded data.
+
+```sh
+python3 pilot.py
+python3 -m unittest -v
+```
+
+See the [machine-readable results](results/controlled_xor.json) and [experimental protocol](docs/protocol.md).
+
+## Scope
+
+This is a controlled validation fixture, not a benchmark of trained interpreters. The dependencies are intentionally built into the models and the patch locations are known. The next experiment will hide the routing, vary the representation, and test whether an interpreter can predict held-out intervention effects without being told where the relevant signal is stored.
