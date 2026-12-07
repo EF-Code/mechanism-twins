@@ -1,0 +1,1509 @@
+{
+  "source_commit": "e3135ef625b9e09107f57bbb1d9f6ad4caf4d0c0",
+  "runs": [
+    {
+      "protocol": "rotated-targets-v0.2",
+      "root_seed": 173,
+      "targets_per_family": 9,
+      "splits": {
+        "train": [
+          {
+            "task": "xor",
+            "activation": "tanh"
+          },
+          {
+            "task": "majority",
+            "activation": "silu"
+          },
+          {
+            "task": "and_or",
+            "activation": "tanh"
+          }
+        ],
+        "validation": [
+          {
+            "task": "exact_one",
+            "activation": "silu"
+          }
+        ],
+        "test": [
+          {
+            "task": "mux",
+            "activation": "relu"
+          },
+          {
+            "task": "parity4",
+            "activation": "gelu"
+          }
+        ]
+      },
+      "target_counts": {
+        "train": 27,
+        "validation": 9,
+        "test": 18
+      },
+      "calibration_interventions_per_target": 32,
+      "selected_interpreter_epoch": 1,
+      "primary_metric": "mae_signed_logit_change",
+      "direction_threshold_absolute_delta": 0.1,
+      "pooled_test": {
+        "no_change": {
+          "mae": 3.1602013360599006,
+          "direction_accuracy_active": 0,
+          "active_queries": 2147,
+          "queries": 2304
+        },
+        "observational_ridge": {
+          "mae": 0.8603440952623607,
+          "direction_accuracy_active": 0.9343269678621332,
+          "active_queries": 2147,
+          "queries": 2304
+        },
+        "patch_calibrated_ridge": {
+          "mae": 0.4569049146438419,
+          "direction_accuracy_active": 0.9734513274336283,
+          "active_queries": 2147,
+          "queries": 2304
+        },
+        "learned_residual": {
+          "mae": 0.4705420549847855,
+          "direction_accuracy_active": 0.9692594317652539,
+          "active_queries": 2147,
+          "queries": 2304
+        }
+      },
+      "test_by_family": {
+        "mux": {
+          "no_change": {
+            "mae": 3.113321036055115,
+            "direction_accuracy_active": 0,
+            "active_queries": 1071,
+            "queries": 1152
+          },
+          "observational_ridge": {
+            "mae": 0.8406261039311422,
+            "direction_accuracy_active": 0.9337068160597572,
+            "active_queries": 1071,
+            "queries": 1152
+          },
+          "patch_calibrated_ridge": {
+            "mae": 0.4527272980514023,
+            "direction_accuracy_active": 0.976657329598506,
+            "active_queries": 1071,
+            "queries": 1152
+          },
+          "learned_residual": {
+            "mae": 0.46282015004321003,
+            "direction_accuracy_active": 0.972922502334267,
+            "active_queries": 1071,
+            "queries": 1152
+          }
+        },
+        "parity4": {
+          "no_change": {
+            "mae": 3.207081636064686,
+            "direction_accuracy_active": 0,
+            "active_queries": 1076,
+            "queries": 1152
+          },
+          "observational_ridge": {
+            "mae": 0.8800620865935792,
+            "direction_accuracy_active": 0.9349442379182156,
+            "active_queries": 1076,
+            "queries": 1152
+          },
+          "patch_calibrated_ridge": {
+            "mae": 0.46108253123628157,
+            "direction_accuracy_active": 0.9702602230483272,
+            "active_queries": 1076,
+            "queries": 1152
+          },
+          "learned_residual": {
+            "mae": 0.47826395992636095,
+            "direction_accuracy_active": 0.9656133828996283,
+            "active_queries": 1076,
+            "queries": 1152
+          }
+        }
+      },
+      "test_targets": [
+        {
+          "task": "mux",
+          "activation": "relu",
+          "seed": 30173,
+          "curriculum": 0,
+          "target_accuracy": 1,
+          "observational_rank": 5,
+          "metrics": {
+            "no_change": {
+              "mae": 3.026536329649389,
+              "direction_accuracy_active": 0,
+              "active_queries": 111,
+              "queries": 128
+            },
+            "observational_ridge": {
+              "mae": 0.657073995934117,
+              "direction_accuracy_active": 0.972972972972973,
+              "active_queries": 111,
+              "queries": 128
+            },
+            "patch_calibrated_ridge": {
+              "mae": 0.3023769867466918,
+              "direction_accuracy_active": 1,
+              "active_queries": 111,
+              "queries": 128
+            },
+            "learned_residual": {
+              "mae": 0.32951188345267685,
+              "direction_accuracy_active": 0.9819819819819819,
+              "active_queries": 111,
+              "queries": 128
+            }
+          }
+        },
+        {
+          "task": "mux",
+          "activation": "relu",
+          "seed": 30174,
+          "curriculum": 1,
+          "target_accuracy": 1,
+          "observational_rank": 5,
+          "metrics": {
+            "no_change": {
+              "mae": 3.339397538686171,
+              "direction_accuracy_active": 0,
+              "active_queries": 115,
+              "queries": 128
+            },
+            "observational_ridge": {
+              "mae": 0.8965009903111205,
+              "direction_accuracy_active": 0.8260869565217391,
+              "active_queries": 115,
+              "queries": 128
+            },
+            "patch_calibrated_ridge": {
+              "mae": 0.7552619567101431,
+              "direction_accuracy_active": 0.8695652173913043,
+              "active_queries": 115,
+              "queries": 128
+            },
+            "learned_residual": {
+              "mae": 0.7663411917468762,
+              "direction_accuracy_active": 0.8608695652173913,
+              "active_queries": 115,
+              "queries": 128
+            }
+          }
+        },
+        {
+          "task": "mux",
+          "activation": "relu",
+          "seed": 30175,
+          "curriculum": 2,
+          "target_accuracy": 1,
+          "observational_rank": 5,
+          "metrics": {
+            "no_change": {
+              "mae": 2.864520159550011,
+              "direction_accuracy_active": 0,
+              "active_queries": 122,
+              "queries": 128
+            },
+            "observational_ridge": {
+              "mae": 0.3897735588104717,
+              "direction_accuracy_active": 1,
+              "active_queries": 122,
+              "queries": 128
+            },
+            "patch_calibrated_ridge": {
+              "mae": 0.33104098351476824,
+              "direction_accuracy_active": 1,
+              "active_queries": 122,
+              "queries": 128
+            },
+            "learned_residual": {
+              "mae": 0.3699111194671063,
+              "direction_accuracy_active": 1,
+              "active_queries": 122,
+              "queries": 128
+            }
+          }
+        },
+        {
+          "task": "mux",
+          "activation": "relu",
+          "seed": 30176,
+          "curriculum": 0,
+          "target_accuracy": 1,
+          "observational_rank": 5,
+          "metrics": {
+            "no_change": {
+              "mae": 2.9420520738349296,
+              "direction_accuracy_active": 0,
+              "active_queries": 120,
+              "queries": 128
+            },
+            "observational_ridge": {
+              "mae": 1.0368614300711925,
+              "direction_accuracy_active": 0.9333333333333333,
+              "active_queries": 120,
+              "queries": 128
+            },
+            "patch_calibrated_ridge": {
+              "mae": 0.44366273493057734,
+              "direction_accuracy_active": 0.9666666666666667,
+              "active_queries": 120,
+              "queries": 128
+            },
+            "learned_residual": {
+              "mae": 0.4365878815879569,
+              "direction_accuracy_active": 0.9666666666666667,
+              "active_queries": 120,
+              "queries": 128
+            }
+          }
+        },
+        {
+          "task": "mux",
+          "activation": "relu",
+          "seed": 30177,
+          "curriculum": 1,
+          "target_accuracy": 1,
+          "observational_rank": 5,
+          "metrics": {
+            "no_change": {
+              "mae": 3.1257123821415007,
+              "direction_accuracy_active": 0,
+              "active_queries": 120,
+              "queries": 128
+            },
+            "observational_ridge": {
+              "mae": 1.212960174612542,
+              "direction_accuracy_active": 0.8916666666666667,
+              "active_queries": 120,
+              "queries": 128
+            },
+            "patch_calibrated_ridge": {
+              "mae": 0.31365480392738065,
+              "direction_accuracy_active": 1,
+              "active_queries": 120,
+              "queries": 128
+            },
+            "learned_residual": {
+              "mae": 0.3256019354531943,
+              "direction_accuracy_active": 0.9916666666666667,
+              "active_queries": 120,
+              "queries": 128
+            }
+          }
+        },
+        {
+          "task": "mux",
+          "activation": "relu",
+          "seed": 30178,
+          "curriculum": 2,
+          "target_accuracy": 1,
+          "observational_rank": 5,
+          "metrics": {
+            "no_change": {
+              "mae": 2.689050178974867,
+              "direction_accuracy_active": 0,
+              "active_queries": 114,
+              "queries": 128
+            },
+            "observational_ridge": {
+              "mae": 0.4904629505355108,
+              "direction_accuracy_active": 0.9912280701754386,
+              "active_queries": 114,
+              "queries": 128
+            },
+            "patch_calibrated_ridge": {
+              "mae": 0.5477359269165258,
+              "direction_accuracy_active": 1,
+              "active_queries": 114,
+              "queries": 128
+            },
+            "learned_residual": {
+              "mae": 0.5748638080187476,
+              "direction_accuracy_active": 0.9912280701754386,
+              "active_queries": 114,
+              "queries": 128
+            }
+          }
+        },
+        {
+          "task": "mux",
+          "activation": "relu",
+          "seed": 30179,
+          "curriculum": 0,
+          "target_accuracy": 1,
+          "observational_rank": 5,
+          "metrics": {
+            "no_change": {
+              "mae": 3.033500807126984,
+              "direction_accuracy_active": 0,
+              "active_queries": 121,
+              "queries": 128
+            },
+            "observational_ridge": {
+              "mae": 1.3103762451689467,
+              "direction_accuracy_active": 0.8181818181818182,
+              "active_queries": 121,
+              "queries": 128
+            },
+            "patch_calibrated_ridge": {
+              "mae": 0.39845335586840236,
+              "direction_accuracy_active": 0.9752066115702479,
+              "active_queries": 121,
+              "queries": 128
+            },
+            "learned_residual": {
+              "mae": 0.4100569866758852,
+              "direction_accuracy_active": 1,
+              "active_queries": 121,
+              "queries": 128
+            }
+          }
+        },
+        {
+          "task": "mux",
+          "activation": "relu",
+          "seed": 30180,
+          "curriculum": 1,
+          "target_accuracy": 1,
+          "observational_rank": 5,
+          "metrics": {
+            "no_change": {
+              "mae": 3.497686518356204,
+              "direction_accuracy_active": 0,
+              "active_queries": 123,
+              "queries": 128
+            },
+            "observational_ridge": {
+              "mae": 1.104953201873243,
+              "direction_accuracy_active": 0.991869918699187,
+              "active_queries": 123,
+              "queries": 128
+            },
+            "patch_calibrated_ridge": {
+              "mae": 0.4814235313612357,
+              "direction_accuracy_active": 0.991869918699187,
+              "active_queries": 123,
+              "queries": 128
+            },
+            "learned_residual": {
+              "mae": 0.43715854911758395,
+              "direction_accuracy_active": 0.983739837398374,
+              "active_queries": 123,
+              "queries": 128
+            }
+          }
+        },
+        {
+          "task": "mux",
+          "activation": "relu",
+          "seed": 30181,
+          "curriculum": 2,
+          "target_accuracy": 1,
+          "observational_rank": 5,
+          "metrics": {
+            "no_change": {
+              "mae": 3.501433336175978,
+              "direction_accuracy_active": 0,
+              "active_queries": 125,
+              "queries": 128
+            },
+            "observational_ridge": {
+              "mae": 0.46667238806313616,
+              "direction_accuracy_active": 0.976,
+              "active_queries": 125,
+              "queries": 128
+            },
+            "patch_calibrated_ridge": {
+              "mae": 0.500935402486896,
+              "direction_accuracy_active": 0.984,
+              "active_queries": 125,
+              "queries": 128
+            },
+            "learned_residual": {
+              "mae": 0.5153479948688632,
+              "direction_accuracy_active": 0.976,
+              "active_queries": 125,
+              "queries": 128
+            }
+          }
+        },
+        {
+          "task": "parity4",
+          "activation": "gelu",
+          "seed": 30273,
+          "curriculum": 0,
+          "target_accuracy": 1,
+          "observational_rank": 5,
+          "metrics": {
+            "no_change": {
+              "mae": 2.8992544946959242,
+              "direction_accuracy_active": 0,
+              "active_queries": 122,
+              "queries": 128
+            },
+            "observational_ridge": {
+              "mae": 1.0385137129587827,
+              "direction_accuracy_active": 0.9672131147540983,
+              "active_queries": 122,
+              "queries": 128
+            },
+            "patch_calibrated_ridge": {
+              "mae": 0.3052550230753507,
+              "direction_accuracy_active": 0.9918032786885246,
+              "active_queries": 122,
+              "queries": 128
+            },
+            "learned_residual": {
+              "mae": 0.31669257880323487,
+              "direction_accuracy_active": 0.9836065573770492,
+              "active_queries": 122,
+              "queries": 128
+            }
+          }
+        },
+        {
+          "task": "parity4",
+          "activation": "gelu",
+          "seed": 30274,
+          "curriculum": 1,
+          "target_accuracy": 1,
+          "observational_rank": 5,
+          "metrics": {
+            "no_change": {
+              "mae": 4.130677616223693,
+              "direction_accuracy_active": 0,
+              "active_queries": 127,
+              "queries": 128
+            },
+            "observational_ridge": {
+              "mae": 1.4136812565687507,
+              "direction_accuracy_active": 0.889763779527559,
+              "active_queries": 127,
+              "queries": 128
+            },
+            "patch_calibrated_ridge": {
+              "mae": 0.5170982829492529,
+              "direction_accuracy_active": 0.9921259842519685,
+              "active_queries": 127,
+              "queries": 128
+            },
+            "learned_residual": {
+              "mae": 0.5530905795647715,
+              "direction_accuracy_active": 0.984251968503937,
+              "active_queries": 127,
+              "queries": 128
+            }
+          }
+        },
+        {
+          "task": "parity4",
+          "activation": "gelu",
+          "seed": 30275,
+          "curriculum": 2,
+          "target_accuracy": 1,
+          "observational_rank": 5,
+          "metrics": {
+            "no_change": {
+              "mae": 3.4246457405388355,
+              "direction_accuracy_active": 0,
+              "active_queries": 114,
+              "queries": 128
+            },
+            "observational_ridge": {
+              "mae": 0.6453328534350975,
+              "direction_accuracy_active": 0.9210526315789473,
+              "active_queries": 114,
+              "queries": 128
+            },
+            "patch_calibrated_ridge": {
+              "mae": 0.6699046694877573,
+              "direction_accuracy_active": 0.9298245614035088,
+              "active_queries": 114,
+              "queries": 128
+            },
+            "learned_residual": {
+              "mae": 0.6938845655392701,
+              "direction_accuracy_active": 0.9122807017543859,
+              "active_queries": 114,
+              "queries": 128
+            }
+          }
+        },
+        {
+          "task": "parity4",
+          "activation": "gelu",
+          "seed": 30276,
+          "curriculum": 0,
+          "target_accuracy": 1,
+          "observational_rank": 5,
+          "metrics": {
+            "no_change": {
+              "mae": 2.7851821584627032,
+              "direction_accuracy_active": 0,
+              "active_queries": 111,
+              "queries": 128
+            },
+            "observational_ridge": {
+              "mae": 0.797564501082968,
+              "direction_accuracy_active": 0.972972972972973,
+              "active_queries": 111,
+              "queries": 128
+            },
+            "patch_calibrated_ridge": {
+              "mae": 0.28170792107836595,
+              "direction_accuracy_active": 1,
+              "active_queries": 111,
+              "queries": 128
+            },
+            "learned_residual": {
+              "mae": 0.3247620243164954,
+              "direction_accuracy_active": 1,
+              "active_queries": 111,
+              "queries": 128
+            }
+          }
+        },
+        {
+          "task": "parity4",
+          "activation": "gelu",
+          "seed": 30277,
+          "curriculum": 1,
+          "target_accuracy": 1,
+          "observational_rank": 5,
+          "metrics": {
+            "no_change": {
+              "mae": 2.779069058597088,
+              "direction_accuracy_active": 0,
+              "active_queries": 122,
+              "queries": 128
+            },
+            "observational_ridge": {
+              "mae": 1.0037121088068532,
+              "direction_accuracy_active": 0.9672131147540983,
+              "active_queries": 122,
+              "queries": 128
+            },
+            "patch_calibrated_ridge": {
+              "mae": 0.5992778663602811,
+              "direction_accuracy_active": 0.9836065573770492,
+              "active_queries": 122,
+              "queries": 128
+            },
+            "learned_residual": {
+              "mae": 0.6397511887230741,
+              "direction_accuracy_active": 0.9836065573770492,
+              "active_queries": 122,
+              "queries": 128
+            }
+          }
+        },
+        {
+          "task": "parity4",
+          "activation": "gelu",
+          "seed": 30278,
+          "curriculum": 2,
+          "target_accuracy": 1,
+          "observational_rank": 5,
+          "metrics": {
+            "no_change": {
+              "mae": 3.2572112063644454,
+              "direction_accuracy_active": 0,
+              "active_queries": 117,
+              "queries": 128
+            },
+            "observational_ridge": {
+              "mae": 0.5802692534207026,
+              "direction_accuracy_active": 0.9487179487179487,
+              "active_queries": 117,
+              "queries": 128
+            },
+            "patch_calibrated_ridge": {
+              "mae": 0.5906672480761379,
+              "direction_accuracy_active": 0.905982905982906,
+              "active_queries": 117,
+              "queries": 128
+            },
+            "learned_residual": {
+              "mae": 0.6095429791445093,
+              "direction_accuracy_active": 0.9145299145299145,
+              "active_queries": 117,
+              "queries": 128
+            }
+          }
+        },
+        {
+          "task": "parity4",
+          "activation": "gelu",
+          "seed": 30279,
+          "curriculum": 0,
+          "target_accuracy": 1,
+          "observational_rank": 5,
+          "metrics": {
+            "no_change": {
+              "mae": 2.976588995545171,
+              "direction_accuracy_active": 0,
+              "active_queries": 122,
+              "queries": 128
+            },
+            "observational_ridge": {
+              "mae": 1.1623731755626499,
+              "direction_accuracy_active": 0.8114754098360656,
+              "active_queries": 122,
+              "queries": 128
+            },
+            "patch_calibrated_ridge": {
+              "mae": 0.34721911589593535,
+              "direction_accuracy_active": 0.9508196721311475,
+              "active_queries": 122,
+              "queries": 128
+            },
+            "learned_residual": {
+              "mae": 0.31217319753754513,
+              "direction_accuracy_active": 0.9508196721311475,
+              "active_queries": 122,
+              "queries": 128
+            }
+          }
+        },
+        {
+          "task": "parity4",
+          "activation": "gelu",
+          "seed": 30280,
+          "curriculum": 1,
+          "target_accuracy": 1,
+          "observational_rank": 5,
+          "metrics": {
+            "no_change": {
+              "mae": 3.099448921624571,
+              "direction_accuracy_active": 0,
+              "active_queries": 124,
+              "queries": 128
+            },
+            "observational_ridge": {
+              "mae": 0.8916398966160317,
+              "direction_accuracy_active": 0.9435483870967742,
+              "active_queries": 124,
+              "queries": 128
+            },
+            "patch_calibrated_ridge": {
+              "mae": 0.45965645629884155,
+              "direction_accuracy_active": 0.9758064516129032,
+              "active_queries": 124,
+              "queries": 128
+            },
+            "learned_residual": {
+              "mae": 0.46031608488412407,
+              "direction_accuracy_active": 0.9758064516129032,
+              "active_queries": 124,
+              "queries": 128
+            }
+          }
+        },
+        {
+          "task": "parity4",
+          "activation": "gelu",
+          "seed": 30281,
+          "curriculum": 2,
+          "target_accuracy": 1,
+          "observational_rank": 5,
+          "metrics": {
+            "no_change": {
+              "mae": 3.5116565325297415,
+              "direction_accuracy_active": 0,
+              "active_queries": 117,
+              "queries": 128
+            },
+            "observational_ridge": {
+              "mae": 0.3874720208903761,
+              "direction_accuracy_active": 1,
+              "active_queries": 117,
+              "queries": 128
+            },
+            "patch_calibrated_ridge": {
+              "mae": 0.3789561979046115,
+              "direction_accuracy_active": 1,
+              "active_queries": 117,
+              "queries": 128
+            },
+            "learned_residual": {
+              "mae": 0.3941624408242233,
+              "direction_accuracy_active": 0.9829059829059829,
+              "active_queries": 117,
+              "queries": 128
+            }
+          }
+        }
+      ],
+      "learned_minus_calibrated_mae_95pct_target_bootstrap": [
+        0.0027128591635854726,
+        0.023694540577106387
+      ],
+      "runtime": {
+        "device": "cpu",
+        "execution_label": "Google Colab",
+        "torch": "2.14.1+cpu",
+        "numpy": "2.4.6",
+        "colab_runtime": true,
+        "source_sha256": "9bcbc4155ec1206eea62d0428004742364108f2b963f508c34513ecac836fe33"
+      }
+    },
+    {
+      "protocol": "rotated-targets-v0.2",
+      "root_seed": 2718,
+      "targets_per_family": 9,
+      "splits": {
+        "train": [
+          {
+            "task": "xor",
+            "activation": "tanh"
+          },
+          {
+            "task": "majority",
+            "activation": "silu"
+          },
+          {
+            "task": "and_or",
+            "activation": "tanh"
+          }
+        ],
+        "validation": [
+          {
+            "task": "exact_one",
+            "activation": "silu"
+          }
+        ],
+        "test": [
+          {
+            "task": "mux",
+            "activation": "relu"
+          },
+          {
+            "task": "parity4",
+            "activation": "gelu"
+          }
+        ]
+      },
+      "target_counts": {
+        "train": 27,
+        "validation": 9,
+        "test": 18
+      },
+      "calibration_interventions_per_target": 32,
+      "selected_interpreter_epoch": 55,
+      "primary_metric": "mae_signed_logit_change",
+      "direction_threshold_absolute_delta": 0.1,
+      "pooled_test": {
+        "no_change": {
+          "mae": 2.927001146979617,
+          "direction_accuracy_active": 0,
+          "active_queries": 2140,
+          "queries": 2304
+        },
+        "observational_ridge": {
+          "mae": 0.7044249502891161,
+          "direction_accuracy_active": 0.9070093457943925,
+          "active_queries": 2140,
+          "queries": 2304
+        },
+        "patch_calibrated_ridge": {
+          "mae": 0.3865081969807378,
+          "direction_accuracy_active": 0.9817757009345794,
+          "active_queries": 2140,
+          "queries": 2304
+        },
+        "learned_residual": {
+          "mae": 0.37284268289045336,
+          "direction_accuracy_active": 0.9757009345794393,
+          "active_queries": 2140,
+          "queries": 2304
+        }
+      },
+      "test_by_family": {
+        "mux": {
+          "no_change": {
+            "mae": 2.8326627968247826,
+            "direction_accuracy_active": 0,
+            "active_queries": 1075,
+            "queries": 1152
+          },
+          "observational_ridge": {
+            "mae": 0.6456036353031998,
+            "direction_accuracy_active": 0.9004651162790698,
+            "active_queries": 1075,
+            "queries": 1152
+          },
+          "patch_calibrated_ridge": {
+            "mae": 0.37404226500686083,
+            "direction_accuracy_active": 0.9776744186046512,
+            "active_queries": 1075,
+            "queries": 1152
+          },
+          "learned_residual": {
+            "mae": 0.3636394761809367,
+            "direction_accuracy_active": 0.9693023255813954,
+            "active_queries": 1075,
+            "queries": 1152
+          }
+        },
+        "parity4": {
+          "no_change": {
+            "mae": 3.0213394971344516,
+            "direction_accuracy_active": 0,
+            "active_queries": 1065,
+            "queries": 1152
+          },
+          "observational_ridge": {
+            "mae": 0.7632462652750325,
+            "direction_accuracy_active": 0.9136150234741784,
+            "active_queries": 1065,
+            "queries": 1152
+          },
+          "patch_calibrated_ridge": {
+            "mae": 0.39897412895461476,
+            "direction_accuracy_active": 0.9859154929577465,
+            "active_queries": 1065,
+            "queries": 1152
+          },
+          "learned_residual": {
+            "mae": 0.38204588959997005,
+            "direction_accuracy_active": 0.9821596244131455,
+            "active_queries": 1065,
+            "queries": 1152
+          }
+        }
+      },
+      "test_targets": [
+        {
+          "task": "mux",
+          "activation": "relu",
+          "seed": 32718,
+          "curriculum": 0,
+          "target_accuracy": 1,
+          "observational_rank": 5,
+          "metrics": {
+            "no_change": {
+              "mae": 2.771965498570353,
+              "direction_accuracy_active": 0,
+              "active_queries": 117,
+              "queries": 128
+            },
+            "observational_ridge": {
+              "mae": 0.8165692823606878,
+              "direction_accuracy_active": 0.7692307692307693,
+              "active_queries": 117,
+              "queries": 128
+            },
+            "patch_calibrated_ridge": {
+              "mae": 0.3652487716766024,
+              "direction_accuracy_active": 0.9914529914529915,
+              "active_queries": 117,
+              "queries": 128
+            },
+            "learned_residual": {
+              "mae": 0.3349148231055614,
+              "direction_accuracy_active": 0.9914529914529915,
+              "active_queries": 117,
+              "queries": 128
+            }
+          }
+        },
+        {
+          "task": "mux",
+          "activation": "relu",
+          "seed": 32719,
+          "curriculum": 1,
+          "target_accuracy": 1,
+          "observational_rank": 5,
+          "metrics": {
+            "no_change": {
+              "mae": 3.0987000889726914,
+              "direction_accuracy_active": 0,
+              "active_queries": 125,
+              "queries": 128
+            },
+            "observational_ridge": {
+              "mae": 1.0852439396571578,
+              "direction_accuracy_active": 0.856,
+              "active_queries": 125,
+              "queries": 128
+            },
+            "patch_calibrated_ridge": {
+              "mae": 0.43723424469939237,
+              "direction_accuracy_active": 0.992,
+              "active_queries": 125,
+              "queries": 128
+            },
+            "learned_residual": {
+              "mae": 0.38569807233123665,
+              "direction_accuracy_active": 0.992,
+              "active_queries": 125,
+              "queries": 128
+            }
+          }
+        },
+        {
+          "task": "mux",
+          "activation": "relu",
+          "seed": 32720,
+          "curriculum": 2,
+          "target_accuracy": 1,
+          "observational_rank": 5,
+          "metrics": {
+            "no_change": {
+              "mae": 3.3973364178964403,
+              "direction_accuracy_active": 0,
+              "active_queries": 116,
+              "queries": 128
+            },
+            "observational_ridge": {
+              "mae": 0.4473257221520657,
+              "direction_accuracy_active": 0.9482758620689655,
+              "active_queries": 116,
+              "queries": 128
+            },
+            "patch_calibrated_ridge": {
+              "mae": 0.37772115168190473,
+              "direction_accuracy_active": 0.9224137931034483,
+              "active_queries": 116,
+              "queries": 128
+            },
+            "learned_residual": {
+              "mae": 0.32740132866440386,
+              "direction_accuracy_active": 0.9224137931034483,
+              "active_queries": 116,
+              "queries": 128
+            }
+          }
+        },
+        {
+          "task": "mux",
+          "activation": "relu",
+          "seed": 32721,
+          "curriculum": 0,
+          "target_accuracy": 1,
+          "observational_rank": 5,
+          "metrics": {
+            "no_change": {
+              "mae": 3.0947081758640707,
+              "direction_accuracy_active": 0,
+              "active_queries": 121,
+              "queries": 128
+            },
+            "observational_ridge": {
+              "mae": 0.6535264684663191,
+              "direction_accuracy_active": 0.9752066115702479,
+              "active_queries": 121,
+              "queries": 128
+            },
+            "patch_calibrated_ridge": {
+              "mae": 0.40238636889267076,
+              "direction_accuracy_active": 0.9917355371900827,
+              "active_queries": 121,
+              "queries": 128
+            },
+            "learned_residual": {
+              "mae": 0.3694480137317129,
+              "direction_accuracy_active": 0.9917355371900827,
+              "active_queries": 121,
+              "queries": 128
+            }
+          }
+        },
+        {
+          "task": "mux",
+          "activation": "relu",
+          "seed": 32722,
+          "curriculum": 1,
+          "target_accuracy": 1,
+          "observational_rank": 5,
+          "metrics": {
+            "no_change": {
+              "mae": 2.768295591697097,
+              "direction_accuracy_active": 0,
+              "active_queries": 123,
+              "queries": 128
+            },
+            "observational_ridge": {
+              "mae": 0.5780578989658479,
+              "direction_accuracy_active": 0.983739837398374,
+              "active_queries": 123,
+              "queries": 128
+            },
+            "patch_calibrated_ridge": {
+              "mae": 0.34178946060803495,
+              "direction_accuracy_active": 0.983739837398374,
+              "active_queries": 123,
+              "queries": 128
+            },
+            "learned_residual": {
+              "mae": 0.37208049132229903,
+              "direction_accuracy_active": 0.991869918699187,
+              "active_queries": 123,
+              "queries": 128
+            }
+          }
+        },
+        {
+          "task": "mux",
+          "activation": "relu",
+          "seed": 32723,
+          "curriculum": 2,
+          "target_accuracy": 1,
+          "observational_rank": 5,
+          "metrics": {
+            "no_change": {
+              "mae": 2.5428510885685682,
+              "direction_accuracy_active": 0,
+              "active_queries": 119,
+              "queries": 128
+            },
+            "observational_ridge": {
+              "mae": 0.4093516937429695,
+              "direction_accuracy_active": 0.9915966386554622,
+              "active_queries": 119,
+              "queries": 128
+            },
+            "patch_calibrated_ridge": {
+              "mae": 0.3425688521261492,
+              "direction_accuracy_active": 1,
+              "active_queries": 119,
+              "queries": 128
+            },
+            "learned_residual": {
+              "mae": 0.3323194437723151,
+              "direction_accuracy_active": 0.9663865546218487,
+              "active_queries": 119,
+              "queries": 128
+            }
+          }
+        },
+        {
+          "task": "mux",
+          "activation": "relu",
+          "seed": 32724,
+          "curriculum": 0,
+          "target_accuracy": 1,
+          "observational_rank": 5,
+          "metrics": {
+            "no_change": {
+              "mae": 1.647727945819497,
+              "direction_accuracy_active": 0,
+              "active_queries": 115,
+              "queries": 128
+            },
+            "observational_ridge": {
+              "mae": 0.7502940454925928,
+              "direction_accuracy_active": 0.6173913043478261,
+              "active_queries": 115,
+              "queries": 128
+            },
+            "patch_calibrated_ridge": {
+              "mae": 0.3005059872994315,
+              "direction_accuracy_active": 0.9739130434782609,
+              "active_queries": 115,
+              "queries": 128
+            },
+            "learned_residual": {
+              "mae": 0.40507602381041546,
+              "direction_accuracy_active": 0.9391304347826087,
+              "active_queries": 115,
+              "queries": 128
+            }
+          }
+        },
+        {
+          "task": "mux",
+          "activation": "relu",
+          "seed": 32725,
+          "curriculum": 1,
+          "target_accuracy": 1,
+          "observational_rank": 5,
+          "metrics": {
+            "no_change": {
+              "mae": 3.5344888735562563,
+              "direction_accuracy_active": 0,
+              "active_queries": 119,
+              "queries": 128
+            },
+            "observational_ridge": {
+              "mae": 0.666711465567208,
+              "direction_accuracy_active": 0.957983193277311,
+              "active_queries": 119,
+              "queries": 128
+            },
+            "patch_calibrated_ridge": {
+              "mae": 0.43073202434803004,
+              "direction_accuracy_active": 0.957983193277311,
+              "active_queries": 119,
+              "queries": 128
+            },
+            "learned_residual": {
+              "mae": 0.3906012864366552,
+              "direction_accuracy_active": 0.9495798319327731,
+              "active_queries": 119,
+              "queries": 128
+            }
+          }
+        },
+        {
+          "task": "mux",
+          "activation": "relu",
+          "seed": 32726,
+          "curriculum": 2,
+          "target_accuracy": 1,
+          "observational_rank": 5,
+          "metrics": {
+            "no_change": {
+              "mae": 2.6378914904780686,
+              "direction_accuracy_active": 0,
+              "active_queries": 120,
+              "queries": 128
+            },
+            "observational_ridge": {
+              "mae": 0.4033522013239485,
+              "direction_accuracy_active": 0.9916666666666667,
+              "active_queries": 120,
+              "queries": 128
+            },
+            "patch_calibrated_ridge": {
+              "mae": 0.3681935237295315,
+              "direction_accuracy_active": 0.9833333333333333,
+              "active_queries": 120,
+              "queries": 128
+            },
+            "learned_residual": {
+              "mae": 0.3552158024538309,
+              "direction_accuracy_active": 0.975,
+              "active_queries": 120,
+              "queries": 128
+            }
+          }
+        },
+        {
+          "task": "parity4",
+          "activation": "gelu",
+          "seed": 32818,
+          "curriculum": 0,
+          "target_accuracy": 1,
+          "observational_rank": 5,
+          "metrics": {
+            "no_change": {
+              "mae": 2.44119347888045,
+              "direction_accuracy_active": 0,
+              "active_queries": 118,
+              "queries": 128
+            },
+            "observational_ridge": {
+              "mae": 0.9275552319754026,
+              "direction_accuracy_active": 0.7542372881355932,
+              "active_queries": 118,
+              "queries": 128
+            },
+            "patch_calibrated_ridge": {
+              "mae": 0.23850697643583865,
+              "direction_accuracy_active": 0.9830508474576272,
+              "active_queries": 118,
+              "queries": 128
+            },
+            "learned_residual": {
+              "mae": 0.3170163859646048,
+              "direction_accuracy_active": 0.9830508474576272,
+              "active_queries": 118,
+              "queries": 128
+            }
+          }
+        },
+        {
+          "task": "parity4",
+          "activation": "gelu",
+          "seed": 32819,
+          "curriculum": 1,
+          "target_accuracy": 1,
+          "observational_rank": 5,
+          "metrics": {
+            "no_change": {
+              "mae": 3.5132321582641453,
+              "direction_accuracy_active": 0,
+              "active_queries": 117,
+              "queries": 128
+            },
+            "observational_ridge": {
+              "mae": 1.0154619479217428,
+              "direction_accuracy_active": 0.9829059829059829,
+              "active_queries": 117,
+              "queries": 128
+            },
+            "patch_calibrated_ridge": {
+              "mae": 0.31672150531373966,
+              "direction_accuracy_active": 1,
+              "active_queries": 117,
+              "queries": 128
+            },
+            "learned_residual": {
+              "mae": 0.338147932650758,
+              "direction_accuracy_active": 1,
+              "active_queries": 117,
+              "queries": 128
+            }
+          }
+        },
+        {
+          "task": "parity4",
+          "activation": "gelu",
+          "seed": 32820,
+          "curriculum": 2,
+          "target_accuracy": 1,
+          "observational_rank": 5,
+          "metrics": {
+            "no_change": {
+              "mae": 3.187630122876726,
+              "direction_accuracy_active": 0,
+              "active_queries": 118,
+              "queries": 128
+            },
+            "observational_ridge": {
+              "mae": 0.42814782787580796,
+              "direction_accuracy_active": 0.940677966101695,
+              "active_queries": 118,
+              "queries": 128
+            },
+            "patch_calibrated_ridge": {
+              "mae": 0.45472961404770473,
+              "direction_accuracy_active": 0.9491525423728814,
+              "active_queries": 118,
+              "queries": 128
+            },
+            "learned_residual": {
+              "mae": 0.38933111444995716,
+              "direction_accuracy_active": 0.9322033898305084,
+              "active_queries": 118,
+              "queries": 128
+            }
+          }
+        },
+        {
+          "task": "parity4",
+          "activation": "gelu",
+          "seed": 32821,
+          "curriculum": 0,
+          "target_accuracy": 1,
+          "observational_rank": 5,
+          "metrics": {
+            "no_change": {
+              "mae": 2.750348575413227,
+              "direction_accuracy_active": 0,
+              "active_queries": 115,
+              "queries": 128
+            },
+            "observational_ridge": {
+              "mae": 1.0151944954211531,
+              "direction_accuracy_active": 0.8434782608695652,
+              "active_queries": 115,
+              "queries": 128
+            },
+            "patch_calibrated_ridge": {
+              "mae": 0.29549109407987184,
+              "direction_accuracy_active": 0.9826086956521739,
+              "active_queries": 115,
+              "queries": 128
+            },
+            "learned_residual": {
+              "mae": 0.31772260893569937,
+              "direction_accuracy_active": 0.9826086956521739,
+              "active_queries": 115,
+              "queries": 128
+            }
+          }
+        },
+        {
+          "task": "parity4",
+          "activation": "gelu",
+          "seed": 32822,
+          "curriculum": 1,
+          "target_accuracy": 1,
+          "observational_rank": 5,
+          "metrics": {
+            "no_change": {
+              "mae": 2.5463954461738467,
+              "direction_accuracy_active": 0,
+              "active_queries": 114,
+              "queries": 128
+            },
+            "observational_ridge": {
+              "mae": 0.9230675672797848,
+              "direction_accuracy_active": 0.8421052631578947,
+              "active_queries": 114,
+              "queries": 128
+            },
+            "patch_calibrated_ridge": {
+              "mae": 0.41703951960761787,
+              "direction_accuracy_active": 0.9912280701754386,
+              "active_queries": 114,
+              "queries": 128
+            },
+            "learned_residual": {
+              "mae": 0.42233697225651706,
+              "direction_accuracy_active": 0.9912280701754386,
+              "active_queries": 114,
+              "queries": 128
+            }
+          }
+        },
+        {
+          "task": "parity4",
+          "activation": "gelu",
+          "seed": 32823,
+          "curriculum": 2,
+          "target_accuracy": 1,
+          "observational_rank": 5,
+          "metrics": {
+            "no_change": {
+              "mae": 3.4642342245788313,
+              "direction_accuracy_active": 0,
+              "active_queries": 124,
+              "queries": 128
+            },
+            "observational_ridge": {
+              "mae": 0.6409192089145175,
+              "direction_accuracy_active": 0.9919354838709677,
+              "active_queries": 124,
+              "queries": 128
+            },
+            "patch_calibrated_ridge": {
+              "mae": 0.6038081924079839,
+              "direction_accuracy_active": 0.9838709677419355,
+              "active_queries": 124,
+              "queries": 128
+            },
+            "learned_residual": {
+              "mae": 0.47481363153287304,
+              "direction_accuracy_active": 0.9838709677419355,
+              "active_queries": 124,
+              "queries": 128
+            }
+          }
+        },
+        {
+          "task": "parity4",
+          "activation": "gelu",
+          "seed": 32824,
+          "curriculum": 0,
+          "target_accuracy": 1,
+          "observational_rank": 5,
+          "metrics": {
+            "no_change": {
+              "mae": 3.1082288780016825,
+              "direction_accuracy_active": 0,
+              "active_queries": 111,
+              "queries": 128
+            },
+            "observational_ridge": {
+              "mae": 0.7215068164147813,
+              "direction_accuracy_active": 0.9099099099099099,
+              "active_queries": 111,
+              "queries": 128
+            },
+            "patch_calibrated_ridge": {
+              "mae": 0.4358940971229379,
+              "direction_accuracy_active": 0.990990990990991,
+              "active_queries": 111,
+              "queries": 128
+            },
+            "learned_residual": {
+              "mae": 0.3788574011410318,
+              "direction_accuracy_active": 0.9819819819819819,
+              "active_queries": 111,
+              "queries": 128
+            }
+          }
+        },
+        {
+          "task": "parity4",
+          "activation": "gelu",
+          "seed": 32825,
+          "curriculum": 1,
+          "target_accuracy": 1,
+          "observational_rank": 5,
+          "metrics": {
+            "no_change": {
+              "mae": 2.791136756190099,
+              "direction_accuracy_active": 0,
+              "active_queries": 126,
+              "queries": 128
+            },
+            "observational_ridge": {
+              "mae": 0.8404966375601891,
+              "direction_accuracy_active": 0.9444444444444444,
+              "active_queries": 126,
+              "queries": 128
+            },
+            "patch_calibrated_ridge": {
+              "mae": 0.45570451978998416,
+              "direction_accuracy_active": 0.9920634920634921,
+              "active_queries": 126,
+              "queries": 128
+            },
+            "learned_residual": {
+              "mae": 0.4894617982569198,
+              "direction_accuracy_active": 0.9920634920634921,
+              "active_queries": 126,
+              "queries": 128
+            }
+          }
+        },
+        {
+          "task": "parity4",
+          "activation": "gelu",
+          "seed": 32826,
+          "curriculum": 2,
+          "target_accuracy": 1,
+          "observational_rank": 5,
+          "metrics": {
+            "no_change": {
+              "mae": 3.389655833831057,
+              "direction_accuracy_active": 0,
+              "active_queries": 122,
+              "queries": 128
+            },
+            "observational_ridge": {
+              "mae": 0.35686665411191254,
+              "direction_accuracy_active": 1,
+              "active_queries": 122,
+              "queries": 128
+            },
+            "patch_calibrated_ridge": {
+              "mae": 0.3728716417858545,
+              "direction_accuracy_active": 1,
+              "active_queries": 122,
+              "queries": 128
+            },
+            "learned_residual": {
+              "mae": 0.31072516121136917,
+              "direction_accuracy_active": 0.9918032786885246,
+              "active_queries": 122,
+              "queries": 128
+            }
+          }
+        }
+      ],
+      "learned_minus_calibrated_mae_95pct_target_bootstrap": [
+        -0.03894949272739292,
+        0.010677185152203688
+      ],
+      "runtime": {
+        "device": "cpu",
+        "execution_label": "Google Colab",
+        "torch": "2.14.1+cpu",
+        "numpy": "2.4.6",
+        "colab_runtime": true,
+        "source_sha256": "9bcbc4155ec1206eea62d0428004742364108f2b963f508c34513ecac836fe33"
+      }
+    }
+  ]
+}

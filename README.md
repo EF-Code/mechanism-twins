@@ -2,6 +2,10 @@
 
 Mechanism Twins studies when two models with the same observed predictions can be distinguished by testing what their predictions depend on. It is a standalone experiment in the [Applied Machine Hermeneutics](https://github.com/EF-Code/applied-machine-hermeneutics) research program.
 
+## Blinded target experiment
+
+Two Colab runs tested prediction of signed logit changes on unseen synthetic targets with rotated activations. A 32-patch calibration set cut ridge error by roughly 45–47% relative to fitting only ordinary observations. A learned nonlinear correction did not consistently beat calibrated ridge. See the [methods and results](docs/blinded-interventions.md), [complete reports](results/rotated_targets_colab.json), and [Colab notebook](https://colab.research.google.com/github/EF-Code/mechanism-twins/blob/main/notebooks/blinded_interventions.ipynb).
+
 ## Controlled XOR pilot
 
 The model receives three bits: two inputs whose XOR is the target, and a shortcut bit. A fixed ReLU encoder exposes both signals. The classifiers share a fitted logistic readout scale; their access to the two signals is set by construction. When the shortcut equals XOR, all three models produce exactly the same logits on all four possible inputs in that regime.
@@ -27,4 +31,4 @@ See the [machine-readable results](results/controlled_xor.json) and [experimenta
 
 ## Scope
 
-This is a controlled validation fixture, not a benchmark of trained interpreters. The dependencies are intentionally built into the models and the patch locations are known. The next experiment will hide the routing, vary the representation, and test whether an interpreter can predict held-out intervention effects without being told where the relevant signal is stored.
+The XOR pilot is a controlled validation fixture, not a benchmark of trained interpreters. The dependencies are intentionally built into the models and the patch locations are known. The blinded target experiment above tests intervention prediction with hidden rotations, but does not validate recovery of an internal algorithm.
