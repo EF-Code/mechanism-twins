@@ -1,0 +1,591 @@
+{
+  "protocol": "joint-fourier-v0.8",
+  "targets": 12,
+  "queries": 10182,
+  "pooled": {
+    "unchanged": {
+      "count": 10182,
+      "expected": 0,
+      "opposite": 0,
+      "unchanged": 10182,
+      "circular_error_total": 29802
+    },
+    "whole_token": {
+      "count": 10182,
+      "expected": 10182,
+      "opposite": 0,
+      "unchanged": 0,
+      "circular_error_total": 0
+    },
+    "full_kv": {
+      "count": 10182,
+      "expected": 10182,
+      "opposite": 0,
+      "unchanged": 0,
+      "circular_error_total": 0
+    },
+    "fourier": {
+      "count": 10182,
+      "expected": 1989,
+      "opposite": 258,
+      "unchanged": 1282,
+      "circular_error_total": 58132
+    },
+    "interpolated_pca": {
+      "count": 10182,
+      "expected": 227,
+      "opposite": 249,
+      "unchanged": 4078,
+      "circular_error_total": 53704
+    },
+    "oracle_pca": {
+      "count": 10182,
+      "expected": 1896,
+      "opposite": 217,
+      "unchanged": 1326,
+      "circular_error_total": 58090
+    },
+    "predictive_match_fourier": {
+      "count": 10182,
+      "expected": 685,
+      "opposite": 139,
+      "unchanged": 3975,
+      "circular_error_total": 52818
+    },
+    "predictive_match_pca": {
+      "count": 10182,
+      "expected": 270,
+      "opposite": 240,
+      "unchanged": 4385,
+      "circular_error_total": 52294
+    },
+    "predictive_match_fourier_k_only": {
+      "count": 10182,
+      "expected": 98,
+      "opposite": 54,
+      "unchanged": 8268,
+      "circular_error_total": 37011
+    },
+    "predictive_match_fourier_v_only": {
+      "count": 10182,
+      "expected": 555,
+      "opposite": 104,
+      "unchanged": 5022,
+      "circular_error_total": 48975
+    },
+    "oracle_match_fourier": {
+      "count": 10182,
+      "expected": 1556,
+      "opposite": 200,
+      "unchanged": 1961,
+      "circular_error_total": 58203
+    },
+    "oracle_match_pca": {
+      "count": 10182,
+      "expected": 1688,
+      "opposite": 211,
+      "unchanged": 1828,
+      "circular_error_total": 58212
+    },
+    "direction_match_forward": {
+      "count": 10182,
+      "expected": 1887,
+      "opposite": 254,
+      "unchanged": 1543,
+      "circular_error_total": 57576
+    },
+    "direction_match_reverse": {
+      "count": 10182,
+      "expected": 231,
+      "opposite": 2126,
+      "unchanged": 1553,
+      "circular_error_total": 64093
+    }
+  },
+  "by_root_seed": {
+    "503": {
+      "unchanged": {
+        "count": 4944,
+        "expected": 0,
+        "opposite": 0,
+        "unchanged": 4944,
+        "circular_error_total": 14860
+      },
+      "whole_token": {
+        "count": 4944,
+        "expected": 4944,
+        "opposite": 0,
+        "unchanged": 0,
+        "circular_error_total": 0
+      },
+      "full_kv": {
+        "count": 4944,
+        "expected": 4944,
+        "opposite": 0,
+        "unchanged": 0,
+        "circular_error_total": 0
+      },
+      "fourier": {
+        "count": 4944,
+        "expected": 853,
+        "opposite": 154,
+        "unchanged": 872,
+        "circular_error_total": 28095
+      },
+      "interpolated_pca": {
+        "count": 4944,
+        "expected": 123,
+        "opposite": 129,
+        "unchanged": 2164,
+        "circular_error_total": 24512
+      },
+      "oracle_pca": {
+        "count": 4944,
+        "expected": 921,
+        "opposite": 101,
+        "unchanged": 833,
+        "circular_error_total": 26808
+      },
+      "predictive_match_fourier": {
+        "count": 4944,
+        "expected": 337,
+        "opposite": 77,
+        "unchanged": 2272,
+        "circular_error_total": 23168
+      },
+      "predictive_match_pca": {
+        "count": 4944,
+        "expected": 143,
+        "opposite": 151,
+        "unchanged": 2312,
+        "circular_error_total": 23914
+      },
+      "predictive_match_fourier_k_only": {
+        "count": 4944,
+        "expected": 38,
+        "opposite": 24,
+        "unchanged": 4101,
+        "circular_error_total": 18056
+      },
+      "predictive_match_fourier_v_only": {
+        "count": 4944,
+        "expected": 281,
+        "opposite": 60,
+        "unchanged": 2779,
+        "circular_error_total": 21422
+      },
+      "oracle_match_fourier": {
+        "count": 4944,
+        "expected": 747,
+        "opposite": 118,
+        "unchanged": 1332,
+        "circular_error_total": 25971
+      },
+      "oracle_match_pca": {
+        "count": 4944,
+        "expected": 834,
+        "opposite": 93,
+        "unchanged": 1151,
+        "circular_error_total": 26521
+      },
+      "direction_match_forward": {
+        "count": 4944,
+        "expected": 806,
+        "opposite": 155,
+        "unchanged": 1082,
+        "circular_error_total": 27271
+      },
+      "direction_match_reverse": {
+        "count": 4944,
+        "expected": 127,
+        "opposite": 936,
+        "unchanged": 1072,
+        "circular_error_total": 29177
+      }
+    },
+    "1201": {
+      "unchanged": {
+        "count": 5238,
+        "expected": 0,
+        "opposite": 0,
+        "unchanged": 5238,
+        "circular_error_total": 14942
+      },
+      "whole_token": {
+        "count": 5238,
+        "expected": 5238,
+        "opposite": 0,
+        "unchanged": 0,
+        "circular_error_total": 0
+      },
+      "full_kv": {
+        "count": 5238,
+        "expected": 5238,
+        "opposite": 0,
+        "unchanged": 0,
+        "circular_error_total": 0
+      },
+      "fourier": {
+        "count": 5238,
+        "expected": 1136,
+        "opposite": 104,
+        "unchanged": 410,
+        "circular_error_total": 30037
+      },
+      "interpolated_pca": {
+        "count": 5238,
+        "expected": 104,
+        "opposite": 120,
+        "unchanged": 1914,
+        "circular_error_total": 29192
+      },
+      "oracle_pca": {
+        "count": 5238,
+        "expected": 975,
+        "opposite": 116,
+        "unchanged": 493,
+        "circular_error_total": 31282
+      },
+      "predictive_match_fourier": {
+        "count": 5238,
+        "expected": 348,
+        "opposite": 62,
+        "unchanged": 1703,
+        "circular_error_total": 29650
+      },
+      "predictive_match_pca": {
+        "count": 5238,
+        "expected": 127,
+        "opposite": 89,
+        "unchanged": 2073,
+        "circular_error_total": 28380
+      },
+      "predictive_match_fourier_k_only": {
+        "count": 5238,
+        "expected": 60,
+        "opposite": 30,
+        "unchanged": 4167,
+        "circular_error_total": 18955
+      },
+      "predictive_match_fourier_v_only": {
+        "count": 5238,
+        "expected": 274,
+        "opposite": 44,
+        "unchanged": 2243,
+        "circular_error_total": 27553
+      },
+      "oracle_match_fourier": {
+        "count": 5238,
+        "expected": 809,
+        "opposite": 82,
+        "unchanged": 629,
+        "circular_error_total": 32232
+      },
+      "oracle_match_pca": {
+        "count": 5238,
+        "expected": 854,
+        "opposite": 118,
+        "unchanged": 677,
+        "circular_error_total": 31691
+      },
+      "direction_match_forward": {
+        "count": 5238,
+        "expected": 1081,
+        "opposite": 99,
+        "unchanged": 461,
+        "circular_error_total": 30305
+      },
+      "direction_match_reverse": {
+        "count": 5238,
+        "expected": 104,
+        "opposite": 1190,
+        "unchanged": 481,
+        "circular_error_total": 34916
+      }
+    }
+  },
+  "by_modulus": {
+    "23": {
+      "unchanged": {
+        "count": 2990,
+        "expected": 0,
+        "opposite": 0,
+        "unchanged": 2990,
+        "circular_error_total": 8970
+      },
+      "whole_token": {
+        "count": 2990,
+        "expected": 2990,
+        "opposite": 0,
+        "unchanged": 0,
+        "circular_error_total": 0
+      },
+      "full_kv": {
+        "count": 2990,
+        "expected": 2990,
+        "opposite": 0,
+        "unchanged": 0,
+        "circular_error_total": 0
+      },
+      "fourier": {
+        "count": 2990,
+        "expected": 872,
+        "opposite": 59,
+        "unchanged": 306,
+        "circular_error_total": 12273
+      },
+      "interpolated_pca": {
+        "count": 2990,
+        "expected": 140,
+        "opposite": 146,
+        "unchanged": 819,
+        "circular_error_total": 14377
+      },
+      "oracle_pca": {
+        "count": 2990,
+        "expected": 815,
+        "opposite": 64,
+        "unchanged": 349,
+        "circular_error_total": 12171
+      },
+      "predictive_match_fourier": {
+        "count": 2990,
+        "expected": 371,
+        "opposite": 41,
+        "unchanged": 853,
+        "circular_error_total": 13047
+      },
+      "predictive_match_pca": {
+        "count": 2990,
+        "expected": 184,
+        "opposite": 134,
+        "unchanged": 979,
+        "circular_error_total": 13535
+      },
+      "predictive_match_fourier_k_only": {
+        "count": 2990,
+        "expected": 53,
+        "opposite": 28,
+        "unchanged": 2239,
+        "circular_error_total": 10718
+      },
+      "predictive_match_fourier_v_only": {
+        "count": 2990,
+        "expected": 292,
+        "opposite": 35,
+        "unchanged": 1203,
+        "circular_error_total": 12735
+      },
+      "oracle_match_fourier": {
+        "count": 2990,
+        "expected": 742,
+        "opposite": 54,
+        "unchanged": 478,
+        "circular_error_total": 12656
+      },
+      "oracle_match_pca": {
+        "count": 2990,
+        "expected": 794,
+        "opposite": 63,
+        "unchanged": 503,
+        "circular_error_total": 12083
+      },
+      "direction_match_forward": {
+        "count": 2990,
+        "expected": 800,
+        "opposite": 62,
+        "unchanged": 350,
+        "circular_error_total": 12683
+      },
+      "direction_match_reverse": {
+        "count": 2990,
+        "expected": 52,
+        "opposite": 888,
+        "unchanged": 384,
+        "circular_error_total": 16288
+      }
+    },
+    "31": {
+      "unchanged": {
+        "count": 7192,
+        "expected": 0,
+        "opposite": 0,
+        "unchanged": 7192,
+        "circular_error_total": 20832
+      },
+      "whole_token": {
+        "count": 7192,
+        "expected": 7192,
+        "opposite": 0,
+        "unchanged": 0,
+        "circular_error_total": 0
+      },
+      "full_kv": {
+        "count": 7192,
+        "expected": 7192,
+        "opposite": 0,
+        "unchanged": 0,
+        "circular_error_total": 0
+      },
+      "fourier": {
+        "count": 7192,
+        "expected": 1117,
+        "opposite": 199,
+        "unchanged": 976,
+        "circular_error_total": 45859
+      },
+      "interpolated_pca": {
+        "count": 7192,
+        "expected": 87,
+        "opposite": 103,
+        "unchanged": 3259,
+        "circular_error_total": 39327
+      },
+      "oracle_pca": {
+        "count": 7192,
+        "expected": 1081,
+        "opposite": 153,
+        "unchanged": 977,
+        "circular_error_total": 45919
+      },
+      "predictive_match_fourier": {
+        "count": 7192,
+        "expected": 314,
+        "opposite": 98,
+        "unchanged": 3122,
+        "circular_error_total": 39771
+      },
+      "predictive_match_pca": {
+        "count": 7192,
+        "expected": 86,
+        "opposite": 106,
+        "unchanged": 3406,
+        "circular_error_total": 38759
+      },
+      "predictive_match_fourier_k_only": {
+        "count": 7192,
+        "expected": 45,
+        "opposite": 26,
+        "unchanged": 6029,
+        "circular_error_total": 26293
+      },
+      "predictive_match_fourier_v_only": {
+        "count": 7192,
+        "expected": 263,
+        "opposite": 69,
+        "unchanged": 3819,
+        "circular_error_total": 36240
+      },
+      "oracle_match_fourier": {
+        "count": 7192,
+        "expected": 814,
+        "opposite": 146,
+        "unchanged": 1483,
+        "circular_error_total": 45547
+      },
+      "oracle_match_pca": {
+        "count": 7192,
+        "expected": 894,
+        "opposite": 148,
+        "unchanged": 1325,
+        "circular_error_total": 46129
+      },
+      "direction_match_forward": {
+        "count": 7192,
+        "expected": 1087,
+        "opposite": 192,
+        "unchanged": 1193,
+        "circular_error_total": 44893
+      },
+      "direction_match_reverse": {
+        "count": 7192,
+        "expected": 179,
+        "opposite": 1238,
+        "unchanged": 1169,
+        "circular_error_total": 47805
+      }
+    }
+  },
+  "target_comparisons_win_tie_loss": {
+    "predictive_match_fourier__predictive_match_pca": {
+      "expected": [
+        10,
+        0,
+        2
+      ],
+      "circular_error_total": [
+        6,
+        0,
+        6
+      ]
+    },
+    "oracle_match_fourier__oracle_match_pca": {
+      "expected": [
+        6,
+        0,
+        6
+      ],
+      "circular_error_total": [
+        4,
+        0,
+        8
+      ]
+    },
+    "direction_match_forward__direction_match_reverse": {
+      "expected": [
+        11,
+        1,
+        0
+      ],
+      "circular_error_total": [
+        9,
+        0,
+        3
+      ]
+    },
+    "predictive_match_fourier__predictive_match_fourier_v_only": {
+      "expected": [
+        10,
+        0,
+        2
+      ],
+      "circular_error_total": [
+        2,
+        0,
+        10
+      ]
+    },
+    "fourier__interpolated_pca": {
+      "expected": [
+        11,
+        0,
+        1
+      ],
+      "circular_error_total": [
+        6,
+        0,
+        6
+      ]
+    }
+  },
+  "full_grid_accuracy": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "max_replay_logit_error": 0.000293731689453125,
+  "max_norm_error": 3.552713678800501e-15,
+  "validation_mse_means": {
+    "fourier": 0.6989085905075663,
+    "interpolated_pca": 1.6413452068360608
+  }
+}
