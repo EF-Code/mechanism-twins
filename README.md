@@ -2,6 +2,10 @@
 
 Mechanism Twins studies when two models with the same observed predictions can be distinguished by testing what their predictions depend on. It is a standalone experiment in the [Applied Machine Hermeneutics](https://github.com/EF-Code/applied-machine-hermeneutics) research program.
 
+## Calibration sweep
+
+Two Colab runs crossed task and architecture holdouts at six target-specific calibration budgets. The trained neural predictor improved pooled mean absolute error over two linear comparisons at every budget in both runs. See the [calibration sweep report](docs/calibration-sweep.md) for the comparison, scope, and reproduction instructions.
+
 ## Blinded target experiment
 
 Two Colab runs tested prediction of signed logit changes on unseen synthetic targets with rotated activations. A 32-patch calibration set cut ridge error by roughly 45–47% relative to fitting only ordinary observations. A learned nonlinear correction did not consistently beat calibrated ridge. See the [methods and results](docs/blinded-interventions.md), [complete reports](results/rotated_targets_colab.json), and [Colab notebook](https://colab.research.google.com/github/EF-Code/mechanism-twins/blob/main/notebooks/blinded_interventions.ipynb).
