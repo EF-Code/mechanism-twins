@@ -17,10 +17,12 @@ Mechanism Twins is a standalone project within [Applied Machine Hermeneutics](ht
 
 | [v0.11: Selective edits](error-calibration.md) | Can calibration reduce harmful edits? | The Fourier gate lowered pooled mean error by 5.1% versus no edit and edited 17.6% of probes, but improvements were concentrated and exact shifts remained rare. |
 
+| [v0.12: Output-risk training](intervention-aware.md) | Does direct output supervision improve compact edit directions? | At fixed dose, output-risk training increased exact hits from 4.67% to 6.28% but raised circular error. With dose tuning, all 48 primary exact hits came from one checkpoint. |
+
 ## Synthesis
 
 **What the experiments support.** Equal behavioral scores can conceal different causes in designed controls. Labeled interventions add information beyond ordinary examples; their value and the benefit of neural predictors depend on the target and evidence budget. In the learned modular-addition transformers, jointly replaying an operand's keys and values reproduces natural replacement. The corresponding isolated effects do not capture the joint effect.
 
 **What the experiments do not support.** The Fourier representation shows directional information and sometimes wins on exact shifts. This advantage does not translate into consistently smaller circular error or reliable counterfactual control. Fit-derived scaling retains the gap to actual donor directions, and matched non-Fourier edits often perform similarly. None of these results establishes a unique learned circuit or shows that humans make better intervention decisions with the explanation.
 
-**Decision.** Close the magnitude-matched direction comparison. A separate calibration test showed that abstention and dose selection reduce pooled error, but answer-aware selection within the same menu still has a low exact-hit ceiling. A new line of work should pose a different causal question, with independent task or architecture holdouts and an explicit evidence budget, rather than tune the compact edit repeatedly on similar grids.
+**Decision.** Close the magnitude-matched direction comparison. A separate calibration test showed that abstention and dose selection reduce pooled error, but answer-aware selection within the same menu still has a low exact-hit ceiling. The output-risk follow-up did not show a replicated reduction in circular error, so this line is complete without another sweep of the same four-feature edit. A new line of work should pose a different causal question, with independent task or architecture holdouts and an explicit evidence budget, rather than tune the compact edit repeatedly on similar grids.

@@ -1,0 +1,1565 @@
+{
+  "protocol": "intervention-aware-v0.12",
+  "target_count": 12,
+  "perfect_count": 10,
+  "pooled": {
+    "primary": {
+      "unchanged": {
+        "count": 6980,
+        "expected": 0,
+        "opposite": 1,
+        "unchanged": 6972,
+        "circular_error_total": 20110,
+        "improved": 0,
+        "harmed": 0,
+        "edited": 0
+      },
+      "full_replay": {
+        "count": 6980,
+        "expected": 6972,
+        "opposite": 0,
+        "unchanged": 0,
+        "circular_error_total": 56,
+        "improved": 6973,
+        "harmed": 6,
+        "edited": 6980
+      },
+      "activation_ls_fixed": {
+        "count": 6980,
+        "expected": 326,
+        "opposite": 212,
+        "unchanged": 1991,
+        "circular_error_total": 37476,
+        "improved": 1236,
+        "harmed": 3371,
+        "edited": 6980
+      },
+      "activation_ls_tuned": {
+        "count": 6980,
+        "expected": 11,
+        "opposite": 4,
+        "unchanged": 6745,
+        "circular_error_total": 20205,
+        "improved": 66,
+        "harmed": 66,
+        "edited": 874
+      },
+      "activation_angular_fixed": {
+        "count": 6980,
+        "expected": 307,
+        "opposite": 245,
+        "unchanged": 2068,
+        "circular_error_total": 37078,
+        "improved": 1191,
+        "harmed": 3409,
+        "edited": 6980
+      },
+      "activation_angular_tuned": {
+        "count": 6980,
+        "expected": 11,
+        "opposite": 3,
+        "unchanged": 6808,
+        "circular_error_total": 20063,
+        "improved": 56,
+        "harmed": 23,
+        "edited": 276
+      },
+      "output_risk_fixed": {
+        "count": 6980,
+        "expected": 438,
+        "opposite": 245,
+        "unchanged": 1595,
+        "circular_error_total": 38290,
+        "improved": 1383,
+        "harmed": 3640,
+        "edited": 6980
+      },
+      "output_risk_tuned": {
+        "count": 6980,
+        "expected": 48,
+        "opposite": 8,
+        "unchanged": 6750,
+        "circular_error_total": 19960,
+        "improved": 102,
+        "harmed": 37,
+        "edited": 460
+      },
+      "mixed_fixed": {
+        "count": 6980,
+        "expected": 422,
+        "opposite": 238,
+        "unchanged": 1602,
+        "circular_error_total": 38265,
+        "improved": 1365,
+        "harmed": 3644,
+        "edited": 6980
+      },
+      "mixed_tuned": {
+        "count": 6980,
+        "expected": 44,
+        "opposite": 6,
+        "unchanged": 6746,
+        "circular_error_total": 19978,
+        "improved": 102,
+        "harmed": 39,
+        "edited": 770
+      }
+    },
+    "extra_offsets": {
+      "unchanged": {
+        "count": 4198,
+        "expected": 0,
+        "opposite": 0,
+        "unchanged": 4194,
+        "circular_error_total": 13475,
+        "improved": 0,
+        "harmed": 0,
+        "edited": 0
+      },
+      "full_replay": {
+        "count": 4198,
+        "expected": 4194,
+        "opposite": 0,
+        "unchanged": 0,
+        "circular_error_total": 27,
+        "improved": 4195,
+        "harmed": 3,
+        "edited": 4198
+      },
+      "activation_ls_fixed": {
+        "count": 4198,
+        "expected": 191,
+        "opposite": 71,
+        "unchanged": 1103,
+        "circular_error_total": 23337,
+        "improved": 914,
+        "harmed": 2071,
+        "edited": 4198
+      },
+      "activation_ls_tuned": {
+        "count": 4198,
+        "expected": 37,
+        "opposite": 4,
+        "unchanged": 4060,
+        "circular_error_total": 13470,
+        "improved": 90,
+        "harmed": 40,
+        "edited": 552
+      },
+      "activation_angular_fixed": {
+        "count": 4198,
+        "expected": 182,
+        "opposite": 56,
+        "unchanged": 1051,
+        "circular_error_total": 23834,
+        "improved": 903,
+        "harmed": 2143,
+        "edited": 4198
+      },
+      "activation_angular_tuned": {
+        "count": 4198,
+        "expected": 36,
+        "opposite": 4,
+        "unchanged": 4083,
+        "circular_error_total": 13318,
+        "improved": 95,
+        "harmed": 12,
+        "edited": 184
+      },
+      "output_risk_fixed": {
+        "count": 4198,
+        "expected": 208,
+        "opposite": 92,
+        "unchanged": 830,
+        "circular_error_total": 24309,
+        "improved": 991,
+        "harmed": 2264,
+        "edited": 4198
+      },
+      "output_risk_tuned": {
+        "count": 4198,
+        "expected": 40,
+        "opposite": 1,
+        "unchanged": 4034,
+        "circular_error_total": 13241,
+        "improved": 134,
+        "harmed": 18,
+        "edited": 276
+      },
+      "mixed_fixed": {
+        "count": 4198,
+        "expected": 218,
+        "opposite": 88,
+        "unchanged": 809,
+        "circular_error_total": 24338,
+        "improved": 1007,
+        "harmed": 2262,
+        "edited": 4198
+      },
+      "mixed_tuned": {
+        "count": 4198,
+        "expected": 41,
+        "opposite": 2,
+        "unchanged": 4031,
+        "circular_error_total": 13249,
+        "improved": 135,
+        "harmed": 19,
+        "edited": 524
+      }
+    }
+  },
+  "by_seed": {
+    "4273": {
+      "primary": {
+        "unchanged": {
+          "count": 3800,
+          "expected": 0,
+          "opposite": 1,
+          "unchanged": 3792,
+          "circular_error_total": 11122,
+          "improved": 0,
+          "harmed": 0,
+          "edited": 0
+        },
+        "full_replay": {
+          "count": 3800,
+          "expected": 3792,
+          "opposite": 0,
+          "unchanged": 0,
+          "circular_error_total": 56,
+          "improved": 3793,
+          "harmed": 6,
+          "edited": 3800
+        },
+        "activation_ls_fixed": {
+          "count": 3800,
+          "expected": 111,
+          "opposite": 36,
+          "unchanged": 1184,
+          "circular_error_total": 19275,
+          "improved": 696,
+          "harmed": 1729,
+          "edited": 3800
+        },
+        "activation_ls_tuned": {
+          "count": 3800,
+          "expected": 1,
+          "opposite": 3,
+          "unchanged": 3726,
+          "circular_error_total": 11249,
+          "improved": 14,
+          "harmed": 41,
+          "edited": 184
+        },
+        "activation_angular_fixed": {
+          "count": 3800,
+          "expected": 91,
+          "opposite": 46,
+          "unchanged": 1177,
+          "circular_error_total": 19698,
+          "improved": 668,
+          "harmed": 1807,
+          "edited": 3800
+        },
+        "activation_angular_tuned": {
+          "count": 3800,
+          "expected": 0,
+          "opposite": 1,
+          "unchanged": 3792,
+          "circular_error_total": 11122,
+          "improved": 0,
+          "harmed": 0,
+          "edited": 0
+        },
+        "output_risk_fixed": {
+          "count": 3800,
+          "expected": 131,
+          "opposite": 57,
+          "unchanged": 1000,
+          "circular_error_total": 19892,
+          "improved": 740,
+          "harmed": 1886,
+          "edited": 3800
+        },
+        "output_risk_tuned": {
+          "count": 3800,
+          "expected": 0,
+          "opposite": 1,
+          "unchanged": 3792,
+          "circular_error_total": 11122,
+          "improved": 0,
+          "harmed": 0,
+          "edited": 184
+        },
+        "mixed_fixed": {
+          "count": 3800,
+          "expected": 125,
+          "opposite": 54,
+          "unchanged": 1008,
+          "circular_error_total": 19839,
+          "improved": 724,
+          "harmed": 1890,
+          "edited": 3800
+        },
+        "mixed_tuned": {
+          "count": 3800,
+          "expected": 0,
+          "opposite": 1,
+          "unchanged": 3790,
+          "circular_error_total": 11131,
+          "improved": 0,
+          "harmed": 2,
+          "edited": 494
+        }
+      },
+      "extra_offsets": {
+        "unchanged": {
+          "count": 1960,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 1956,
+          "circular_error_total": 6187,
+          "improved": 0,
+          "harmed": 0,
+          "edited": 0
+        },
+        "full_replay": {
+          "count": 1960,
+          "expected": 1956,
+          "opposite": 0,
+          "unchanged": 0,
+          "circular_error_total": 27,
+          "improved": 1957,
+          "harmed": 3,
+          "edited": 1960
+        },
+        "activation_ls_fixed": {
+          "count": 1960,
+          "expected": 80,
+          "opposite": 40,
+          "unchanged": 642,
+          "circular_error_total": 10122,
+          "improved": 366,
+          "harmed": 868,
+          "edited": 1960
+        },
+        "activation_ls_tuned": {
+          "count": 1960,
+          "expected": 1,
+          "opposite": 2,
+          "unchanged": 1929,
+          "circular_error_total": 6299,
+          "improved": 2,
+          "harmed": 25,
+          "edited": 92
+        },
+        "activation_angular_fixed": {
+          "count": 1960,
+          "expected": 71,
+          "opposite": 35,
+          "unchanged": 593,
+          "circular_error_total": 10476,
+          "improved": 377,
+          "harmed": 916,
+          "edited": 1960
+        },
+        "activation_angular_tuned": {
+          "count": 1960,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 1956,
+          "circular_error_total": 6187,
+          "improved": 0,
+          "harmed": 0,
+          "edited": 0
+        },
+        "output_risk_fixed": {
+          "count": 1960,
+          "expected": 112,
+          "opposite": 48,
+          "unchanged": 498,
+          "circular_error_total": 10169,
+          "improved": 465,
+          "harmed": 919,
+          "edited": 1960
+        },
+        "output_risk_tuned": {
+          "count": 1960,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 1956,
+          "circular_error_total": 6187,
+          "improved": 0,
+          "harmed": 0,
+          "edited": 92
+        },
+        "mixed_fixed": {
+          "count": 1960,
+          "expected": 111,
+          "opposite": 52,
+          "unchanged": 485,
+          "circular_error_total": 10252,
+          "improved": 465,
+          "harmed": 929,
+          "edited": 1960
+        },
+        "mixed_tuned": {
+          "count": 1960,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 1953,
+          "circular_error_total": 6192,
+          "improved": 1,
+          "harmed": 1,
+          "edited": 340
+        }
+      }
+    },
+    "4927": {
+      "primary": {
+        "unchanged": {
+          "count": 3180,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 3180,
+          "circular_error_total": 8988,
+          "improved": 0,
+          "harmed": 0,
+          "edited": 0
+        },
+        "full_replay": {
+          "count": 3180,
+          "expected": 3180,
+          "opposite": 0,
+          "unchanged": 0,
+          "circular_error_total": 0,
+          "improved": 3180,
+          "harmed": 0,
+          "edited": 3180
+        },
+        "activation_ls_fixed": {
+          "count": 3180,
+          "expected": 215,
+          "opposite": 176,
+          "unchanged": 807,
+          "circular_error_total": 18201,
+          "improved": 540,
+          "harmed": 1642,
+          "edited": 3180
+        },
+        "activation_ls_tuned": {
+          "count": 3180,
+          "expected": 10,
+          "opposite": 1,
+          "unchanged": 3019,
+          "circular_error_total": 8956,
+          "improved": 52,
+          "harmed": 25,
+          "edited": 690
+        },
+        "activation_angular_fixed": {
+          "count": 3180,
+          "expected": 216,
+          "opposite": 199,
+          "unchanged": 891,
+          "circular_error_total": 17380,
+          "improved": 523,
+          "harmed": 1602,
+          "edited": 3180
+        },
+        "activation_angular_tuned": {
+          "count": 3180,
+          "expected": 11,
+          "opposite": 2,
+          "unchanged": 3016,
+          "circular_error_total": 8941,
+          "improved": 56,
+          "harmed": 23,
+          "edited": 276
+        },
+        "output_risk_fixed": {
+          "count": 3180,
+          "expected": 307,
+          "opposite": 188,
+          "unchanged": 595,
+          "circular_error_total": 18398,
+          "improved": 643,
+          "harmed": 1754,
+          "edited": 3180
+        },
+        "output_risk_tuned": {
+          "count": 3180,
+          "expected": 48,
+          "opposite": 7,
+          "unchanged": 2958,
+          "circular_error_total": 8838,
+          "improved": 102,
+          "harmed": 37,
+          "edited": 276
+        },
+        "mixed_fixed": {
+          "count": 3180,
+          "expected": 297,
+          "opposite": 184,
+          "unchanged": 594,
+          "circular_error_total": 18426,
+          "improved": 641,
+          "harmed": 1754,
+          "edited": 3180
+        },
+        "mixed_tuned": {
+          "count": 3180,
+          "expected": 44,
+          "opposite": 5,
+          "unchanged": 2956,
+          "circular_error_total": 8847,
+          "improved": 102,
+          "harmed": 37,
+          "edited": 276
+        }
+      },
+      "extra_offsets": {
+        "unchanged": {
+          "count": 2238,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 2238,
+          "circular_error_total": 7288,
+          "improved": 0,
+          "harmed": 0,
+          "edited": 0
+        },
+        "full_replay": {
+          "count": 2238,
+          "expected": 2238,
+          "opposite": 0,
+          "unchanged": 0,
+          "circular_error_total": 0,
+          "improved": 2238,
+          "harmed": 0,
+          "edited": 2238
+        },
+        "activation_ls_fixed": {
+          "count": 2238,
+          "expected": 111,
+          "opposite": 31,
+          "unchanged": 461,
+          "circular_error_total": 13215,
+          "improved": 548,
+          "harmed": 1203,
+          "edited": 2238
+        },
+        "activation_ls_tuned": {
+          "count": 2238,
+          "expected": 36,
+          "opposite": 2,
+          "unchanged": 2131,
+          "circular_error_total": 7171,
+          "improved": 88,
+          "harmed": 15,
+          "edited": 460
+        },
+        "activation_angular_fixed": {
+          "count": 2238,
+          "expected": 111,
+          "opposite": 21,
+          "unchanged": 458,
+          "circular_error_total": 13358,
+          "improved": 526,
+          "harmed": 1227,
+          "edited": 2238
+        },
+        "activation_angular_tuned": {
+          "count": 2238,
+          "expected": 36,
+          "opposite": 4,
+          "unchanged": 2127,
+          "circular_error_total": 7131,
+          "improved": 95,
+          "harmed": 12,
+          "edited": 184
+        },
+        "output_risk_fixed": {
+          "count": 2238,
+          "expected": 96,
+          "opposite": 44,
+          "unchanged": 332,
+          "circular_error_total": 14140,
+          "improved": 526,
+          "harmed": 1345,
+          "edited": 2238
+        },
+        "output_risk_tuned": {
+          "count": 2238,
+          "expected": 40,
+          "opposite": 1,
+          "unchanged": 2078,
+          "circular_error_total": 7054,
+          "improved": 134,
+          "harmed": 18,
+          "edited": 184
+        },
+        "mixed_fixed": {
+          "count": 2238,
+          "expected": 107,
+          "opposite": 36,
+          "unchanged": 324,
+          "circular_error_total": 14086,
+          "improved": 542,
+          "harmed": 1333,
+          "edited": 2238
+        },
+        "mixed_tuned": {
+          "count": 2238,
+          "expected": 41,
+          "opposite": 2,
+          "unchanged": 2078,
+          "circular_error_total": 7057,
+          "improved": 134,
+          "harmed": 18,
+          "edited": 184
+        }
+      }
+    }
+  },
+  "by_modulus": {
+    "23": {
+      "primary": {
+        "unchanged": {
+          "count": 2392,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 2392,
+          "circular_error_total": 6440,
+          "improved": 0,
+          "harmed": 0,
+          "edited": 0
+        },
+        "full_replay": {
+          "count": 2392,
+          "expected": 2392,
+          "opposite": 0,
+          "unchanged": 0,
+          "circular_error_total": 0,
+          "improved": 2392,
+          "harmed": 0,
+          "edited": 2392
+        },
+        "activation_ls_fixed": {
+          "count": 2392,
+          "expected": 59,
+          "opposite": 19,
+          "unchanged": 738,
+          "circular_error_total": 10646,
+          "improved": 429,
+          "harmed": 981,
+          "edited": 2392
+        },
+        "activation_ls_tuned": {
+          "count": 2392,
+          "expected": 11,
+          "opposite": 3,
+          "unchanged": 2165,
+          "circular_error_total": 6535,
+          "improved": 66,
+          "harmed": 66,
+          "edited": 874
+        },
+        "activation_angular_fixed": {
+          "count": 2392,
+          "expected": 56,
+          "opposite": 30,
+          "unchanged": 742,
+          "circular_error_total": 10754,
+          "improved": 412,
+          "harmed": 1022,
+          "edited": 2392
+        },
+        "activation_angular_tuned": {
+          "count": 2392,
+          "expected": 11,
+          "opposite": 2,
+          "unchanged": 2228,
+          "circular_error_total": 6393,
+          "improved": 56,
+          "harmed": 23,
+          "edited": 276
+        },
+        "output_risk_fixed": {
+          "count": 2392,
+          "expected": 116,
+          "opposite": 33,
+          "unchanged": 566,
+          "circular_error_total": 11317,
+          "improved": 484,
+          "harmed": 1126,
+          "edited": 2392
+        },
+        "output_risk_tuned": {
+          "count": 2392,
+          "expected": 48,
+          "opposite": 7,
+          "unchanged": 2170,
+          "circular_error_total": 6290,
+          "improved": 102,
+          "harmed": 37,
+          "edited": 460
+        },
+        "mixed_fixed": {
+          "count": 2392,
+          "expected": 107,
+          "opposite": 27,
+          "unchanged": 566,
+          "circular_error_total": 11360,
+          "improved": 473,
+          "harmed": 1126,
+          "edited": 2392
+        },
+        "mixed_tuned": {
+          "count": 2392,
+          "expected": 44,
+          "opposite": 5,
+          "unchanged": 2168,
+          "circular_error_total": 6299,
+          "improved": 102,
+          "harmed": 37,
+          "edited": 460
+        }
+      },
+      "extra_offsets": {
+        "unchanged": {
+          "count": 1656,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 1656,
+          "circular_error_total": 4784,
+          "improved": 0,
+          "harmed": 0,
+          "edited": 0
+        },
+        "full_replay": {
+          "count": 1656,
+          "expected": 1656,
+          "opposite": 0,
+          "unchanged": 0,
+          "circular_error_total": 0,
+          "improved": 1656,
+          "harmed": 0,
+          "edited": 1656
+        },
+        "activation_ls_fixed": {
+          "count": 1656,
+          "expected": 135,
+          "opposite": 39,
+          "unchanged": 530,
+          "circular_error_total": 7671,
+          "improved": 410,
+          "harmed": 697,
+          "edited": 1656
+        },
+        "activation_ls_tuned": {
+          "count": 1656,
+          "expected": 37,
+          "opposite": 4,
+          "unchanged": 1522,
+          "circular_error_total": 4779,
+          "improved": 90,
+          "harmed": 40,
+          "edited": 552
+        },
+        "activation_angular_fixed": {
+          "count": 1656,
+          "expected": 116,
+          "opposite": 28,
+          "unchanged": 518,
+          "circular_error_total": 7989,
+          "improved": 387,
+          "harmed": 726,
+          "edited": 1656
+        },
+        "activation_angular_tuned": {
+          "count": 1656,
+          "expected": 36,
+          "opposite": 4,
+          "unchanged": 1545,
+          "circular_error_total": 4627,
+          "improved": 95,
+          "harmed": 12,
+          "edited": 184
+        },
+        "output_risk_fixed": {
+          "count": 1656,
+          "expected": 126,
+          "opposite": 33,
+          "unchanged": 343,
+          "circular_error_total": 8426,
+          "improved": 444,
+          "harmed": 837,
+          "edited": 1656
+        },
+        "output_risk_tuned": {
+          "count": 1656,
+          "expected": 40,
+          "opposite": 1,
+          "unchanged": 1496,
+          "circular_error_total": 4550,
+          "improved": 134,
+          "harmed": 18,
+          "edited": 276
+        },
+        "mixed_fixed": {
+          "count": 1656,
+          "expected": 130,
+          "opposite": 32,
+          "unchanged": 334,
+          "circular_error_total": 8381,
+          "improved": 458,
+          "harmed": 827,
+          "edited": 1656
+        },
+        "mixed_tuned": {
+          "count": 1656,
+          "expected": 41,
+          "opposite": 2,
+          "unchanged": 1496,
+          "circular_error_total": 4553,
+          "improved": 134,
+          "harmed": 18,
+          "edited": 276
+        }
+      }
+    },
+    "31": {
+      "primary": {
+        "unchanged": {
+          "count": 4588,
+          "expected": 0,
+          "opposite": 1,
+          "unchanged": 4580,
+          "circular_error_total": 13670,
+          "improved": 0,
+          "harmed": 0,
+          "edited": 0
+        },
+        "full_replay": {
+          "count": 4588,
+          "expected": 4580,
+          "opposite": 0,
+          "unchanged": 0,
+          "circular_error_total": 56,
+          "improved": 4581,
+          "harmed": 6,
+          "edited": 4588
+        },
+        "activation_ls_fixed": {
+          "count": 4588,
+          "expected": 267,
+          "opposite": 193,
+          "unchanged": 1253,
+          "circular_error_total": 26830,
+          "improved": 807,
+          "harmed": 2390,
+          "edited": 4588
+        },
+        "activation_ls_tuned": {
+          "count": 4588,
+          "expected": 0,
+          "opposite": 1,
+          "unchanged": 4580,
+          "circular_error_total": 13670,
+          "improved": 0,
+          "harmed": 0,
+          "edited": 0
+        },
+        "activation_angular_fixed": {
+          "count": 4588,
+          "expected": 251,
+          "opposite": 215,
+          "unchanged": 1326,
+          "circular_error_total": 26324,
+          "improved": 779,
+          "harmed": 2387,
+          "edited": 4588
+        },
+        "activation_angular_tuned": {
+          "count": 4588,
+          "expected": 0,
+          "opposite": 1,
+          "unchanged": 4580,
+          "circular_error_total": 13670,
+          "improved": 0,
+          "harmed": 0,
+          "edited": 0
+        },
+        "output_risk_fixed": {
+          "count": 4588,
+          "expected": 322,
+          "opposite": 212,
+          "unchanged": 1029,
+          "circular_error_total": 26973,
+          "improved": 899,
+          "harmed": 2514,
+          "edited": 4588
+        },
+        "output_risk_tuned": {
+          "count": 4588,
+          "expected": 0,
+          "opposite": 1,
+          "unchanged": 4580,
+          "circular_error_total": 13670,
+          "improved": 0,
+          "harmed": 0,
+          "edited": 0
+        },
+        "mixed_fixed": {
+          "count": 4588,
+          "expected": 315,
+          "opposite": 211,
+          "unchanged": 1036,
+          "circular_error_total": 26905,
+          "improved": 892,
+          "harmed": 2518,
+          "edited": 4588
+        },
+        "mixed_tuned": {
+          "count": 4588,
+          "expected": 0,
+          "opposite": 1,
+          "unchanged": 4578,
+          "circular_error_total": 13679,
+          "improved": 0,
+          "harmed": 2,
+          "edited": 310
+        }
+      },
+      "extra_offsets": {
+        "unchanged": {
+          "count": 2542,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 2538,
+          "circular_error_total": 8691,
+          "improved": 0,
+          "harmed": 0,
+          "edited": 0
+        },
+        "full_replay": {
+          "count": 2542,
+          "expected": 2538,
+          "opposite": 0,
+          "unchanged": 0,
+          "circular_error_total": 27,
+          "improved": 2539,
+          "harmed": 3,
+          "edited": 2542
+        },
+        "activation_ls_fixed": {
+          "count": 2542,
+          "expected": 56,
+          "opposite": 32,
+          "unchanged": 573,
+          "circular_error_total": 15666,
+          "improved": 504,
+          "harmed": 1374,
+          "edited": 2542
+        },
+        "activation_ls_tuned": {
+          "count": 2542,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 2538,
+          "circular_error_total": 8691,
+          "improved": 0,
+          "harmed": 0,
+          "edited": 0
+        },
+        "activation_angular_fixed": {
+          "count": 2542,
+          "expected": 66,
+          "opposite": 28,
+          "unchanged": 533,
+          "circular_error_total": 15845,
+          "improved": 516,
+          "harmed": 1417,
+          "edited": 2542
+        },
+        "activation_angular_tuned": {
+          "count": 2542,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 2538,
+          "circular_error_total": 8691,
+          "improved": 0,
+          "harmed": 0,
+          "edited": 0
+        },
+        "output_risk_fixed": {
+          "count": 2542,
+          "expected": 82,
+          "opposite": 59,
+          "unchanged": 487,
+          "circular_error_total": 15883,
+          "improved": 547,
+          "harmed": 1427,
+          "edited": 2542
+        },
+        "output_risk_tuned": {
+          "count": 2542,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 2538,
+          "circular_error_total": 8691,
+          "improved": 0,
+          "harmed": 0,
+          "edited": 0
+        },
+        "mixed_fixed": {
+          "count": 2542,
+          "expected": 88,
+          "opposite": 56,
+          "unchanged": 475,
+          "circular_error_total": 15957,
+          "improved": 549,
+          "harmed": 1435,
+          "edited": 2542
+        },
+        "mixed_tuned": {
+          "count": 2542,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 2535,
+          "circular_error_total": 8696,
+          "improved": 1,
+          "harmed": 1,
+          "edited": 248
+        }
+      }
+    }
+  },
+  "perfect_grid": {
+    "primary": {
+      "unchanged": {
+        "count": 5306,
+        "expected": 0,
+        "opposite": 0,
+        "unchanged": 5306,
+        "circular_error_total": 15306,
+        "improved": 0,
+        "harmed": 0,
+        "edited": 0
+      },
+      "full_replay": {
+        "count": 5306,
+        "expected": 5306,
+        "opposite": 0,
+        "unchanged": 0,
+        "circular_error_total": 0,
+        "improved": 5306,
+        "harmed": 0,
+        "edited": 5306
+      },
+      "activation_ls_fixed": {
+        "count": 5306,
+        "expected": 240,
+        "opposite": 190,
+        "unchanged": 1412,
+        "circular_error_total": 30258,
+        "improved": 874,
+        "harmed": 2731,
+        "edited": 5306
+      },
+      "activation_ls_tuned": {
+        "count": 5306,
+        "expected": 11,
+        "opposite": 3,
+        "unchanged": 5079,
+        "circular_error_total": 15401,
+        "improved": 66,
+        "harmed": 66,
+        "edited": 874
+      },
+      "activation_angular_fixed": {
+        "count": 5306,
+        "expected": 238,
+        "opposite": 220,
+        "unchanged": 1421,
+        "circular_error_total": 29790,
+        "improved": 848,
+        "harmed": 2787,
+        "edited": 5306
+      },
+      "activation_angular_tuned": {
+        "count": 5306,
+        "expected": 11,
+        "opposite": 2,
+        "unchanged": 5142,
+        "circular_error_total": 15259,
+        "improved": 56,
+        "harmed": 23,
+        "edited": 276
+      },
+      "output_risk_fixed": {
+        "count": 5306,
+        "expected": 353,
+        "opposite": 211,
+        "unchanged": 1022,
+        "circular_error_total": 31193,
+        "improved": 1013,
+        "harmed": 2999,
+        "edited": 5306
+      },
+      "output_risk_tuned": {
+        "count": 5306,
+        "expected": 48,
+        "opposite": 7,
+        "unchanged": 5084,
+        "circular_error_total": 15156,
+        "improved": 102,
+        "harmed": 37,
+        "edited": 460
+      },
+      "mixed_fixed": {
+        "count": 5306,
+        "expected": 341,
+        "opposite": 206,
+        "unchanged": 1026,
+        "circular_error_total": 31244,
+        "improved": 992,
+        "harmed": 3009,
+        "edited": 5306
+      },
+      "mixed_tuned": {
+        "count": 5306,
+        "expected": 44,
+        "opposite": 5,
+        "unchanged": 5082,
+        "circular_error_total": 15165,
+        "improved": 102,
+        "harmed": 37,
+        "edited": 460
+      }
+    },
+    "extra_offsets": {
+      "unchanged": {
+        "count": 3392,
+        "expected": 0,
+        "opposite": 0,
+        "unchanged": 3392,
+        "circular_error_total": 10612,
+        "improved": 0,
+        "harmed": 0,
+        "edited": 0
+      },
+      "full_replay": {
+        "count": 3392,
+        "expected": 3392,
+        "opposite": 0,
+        "unchanged": 0,
+        "circular_error_total": 0,
+        "improved": 3392,
+        "harmed": 0,
+        "edited": 3392
+      },
+      "activation_ls_fixed": {
+        "count": 3392,
+        "expected": 155,
+        "opposite": 60,
+        "unchanged": 881,
+        "circular_error_total": 19608,
+        "improved": 682,
+        "harmed": 1787,
+        "edited": 3392
+      },
+      "activation_ls_tuned": {
+        "count": 3392,
+        "expected": 37,
+        "opposite": 4,
+        "unchanged": 3258,
+        "circular_error_total": 10607,
+        "improved": 90,
+        "harmed": 40,
+        "edited": 552
+      },
+      "activation_angular_fixed": {
+        "count": 3392,
+        "expected": 146,
+        "opposite": 52,
+        "unchanged": 808,
+        "circular_error_total": 20179,
+        "improved": 664,
+        "harmed": 1876,
+        "edited": 3392
+      },
+      "activation_angular_tuned": {
+        "count": 3392,
+        "expected": 36,
+        "opposite": 4,
+        "unchanged": 3281,
+        "circular_error_total": 10455,
+        "improved": 95,
+        "harmed": 12,
+        "edited": 184
+      },
+      "output_risk_fixed": {
+        "count": 3392,
+        "expected": 155,
+        "opposite": 88,
+        "unchanged": 589,
+        "circular_error_total": 20920,
+        "improved": 726,
+        "harmed": 2021,
+        "edited": 3392
+      },
+      "output_risk_tuned": {
+        "count": 3392,
+        "expected": 40,
+        "opposite": 1,
+        "unchanged": 3232,
+        "circular_error_total": 10378,
+        "improved": 134,
+        "harmed": 18,
+        "edited": 276
+      },
+      "mixed_fixed": {
+        "count": 3392,
+        "expected": 165,
+        "opposite": 83,
+        "unchanged": 574,
+        "circular_error_total": 20900,
+        "improved": 745,
+        "harmed": 2014,
+        "edited": 3392
+      },
+      "mixed_tuned": {
+        "count": 3392,
+        "expected": 41,
+        "opposite": 2,
+        "unchanged": 3232,
+        "circular_error_total": 10381,
+        "improved": 134,
+        "harmed": 18,
+        "edited": 276
+      }
+    }
+  },
+  "paired_wins_ties_losses": {
+    "primary": {
+      "output_risk_fixed__activation_ls_fixed": {
+        "expected": [
+          9,
+          0,
+          3
+        ],
+        "circular_error_total": [
+          2,
+          0,
+          10
+        ]
+      },
+      "output_risk_fixed__activation_angular_fixed": {
+        "expected": [
+          10,
+          0,
+          2
+        ],
+        "circular_error_total": [
+          4,
+          0,
+          8
+        ]
+      },
+      "output_risk_fixed__unchanged": {
+        "expected": [
+          12,
+          0,
+          0
+        ],
+        "circular_error_total": [
+          1,
+          0,
+          11
+        ]
+      },
+      "output_risk_tuned__activation_ls_tuned": {
+        "expected": [
+          1,
+          9,
+          2
+        ],
+        "circular_error_total": [
+          3,
+          9,
+          0
+        ]
+      },
+      "output_risk_tuned__activation_angular_tuned": {
+        "expected": [
+          1,
+          11,
+          0
+        ],
+        "circular_error_total": [
+          1,
+          11,
+          0
+        ]
+      },
+      "output_risk_tuned__unchanged": {
+        "expected": [
+          1,
+          11,
+          0
+        ],
+        "circular_error_total": [
+          1,
+          11,
+          0
+        ]
+      },
+      "mixed_fixed__activation_ls_fixed": {
+        "expected": [
+          9,
+          0,
+          3
+        ],
+        "circular_error_total": [
+          3,
+          0,
+          9
+        ]
+      },
+      "mixed_fixed__activation_angular_fixed": {
+        "expected": [
+          10,
+          0,
+          2
+        ],
+        "circular_error_total": [
+          4,
+          0,
+          8
+        ]
+      },
+      "mixed_fixed__unchanged": {
+        "expected": [
+          12,
+          0,
+          0
+        ],
+        "circular_error_total": [
+          1,
+          0,
+          11
+        ]
+      },
+      "mixed_tuned__activation_ls_tuned": {
+        "expected": [
+          1,
+          9,
+          2
+        ],
+        "circular_error_total": [
+          3,
+          8,
+          1
+        ]
+      },
+      "mixed_tuned__activation_angular_tuned": {
+        "expected": [
+          1,
+          11,
+          0
+        ],
+        "circular_error_total": [
+          1,
+          10,
+          1
+        ]
+      },
+      "mixed_tuned__unchanged": {
+        "expected": [
+          1,
+          11,
+          0
+        ],
+        "circular_error_total": [
+          1,
+          10,
+          1
+        ]
+      }
+    },
+    "extra_offsets": {
+      "output_risk_fixed__activation_ls_fixed": {
+        "expected": [
+          8,
+          1,
+          3
+        ],
+        "circular_error_total": [
+          3,
+          0,
+          9
+        ]
+      },
+      "output_risk_fixed__activation_angular_fixed": {
+        "expected": [
+          6,
+          2,
+          4
+        ],
+        "circular_error_total": [
+          5,
+          0,
+          7
+        ]
+      },
+      "output_risk_fixed__unchanged": {
+        "expected": [
+          12,
+          0,
+          0
+        ],
+        "circular_error_total": [
+          1,
+          0,
+          11
+        ]
+      },
+      "output_risk_tuned__activation_ls_tuned": {
+        "expected": [
+          1,
+          10,
+          1
+        ],
+        "circular_error_total": [
+          3,
+          9,
+          0
+        ]
+      },
+      "output_risk_tuned__activation_angular_tuned": {
+        "expected": [
+          1,
+          11,
+          0
+        ],
+        "circular_error_total": [
+          1,
+          11,
+          0
+        ]
+      },
+      "output_risk_tuned__unchanged": {
+        "expected": [
+          1,
+          11,
+          0
+        ],
+        "circular_error_total": [
+          1,
+          11,
+          0
+        ]
+      },
+      "mixed_fixed__activation_ls_fixed": {
+        "expected": [
+          9,
+          0,
+          3
+        ],
+        "circular_error_total": [
+          3,
+          0,
+          9
+        ]
+      },
+      "mixed_fixed__activation_angular_fixed": {
+        "expected": [
+          7,
+          1,
+          4
+        ],
+        "circular_error_total": [
+          5,
+          0,
+          7
+        ]
+      },
+      "mixed_fixed__unchanged": {
+        "expected": [
+          12,
+          0,
+          0
+        ],
+        "circular_error_total": [
+          1,
+          0,
+          11
+        ]
+      },
+      "mixed_tuned__activation_ls_tuned": {
+        "expected": [
+          1,
+          10,
+          1
+        ],
+        "circular_error_total": [
+          3,
+          8,
+          1
+        ]
+      },
+      "mixed_tuned__activation_angular_tuned": {
+        "expected": [
+          1,
+          11,
+          0
+        ],
+        "circular_error_total": [
+          1,
+          10,
+          1
+        ]
+      },
+      "mixed_tuned__unchanged": {
+        "expected": [
+          1,
+          11,
+          0
+        ],
+        "circular_error_total": [
+          1,
+          10,
+          1
+        ]
+      }
+    }
+  },
+  "fit_probes": 24508,
+  "tuning_probes": 6808,
+  "max_replay_error": 0.0001392364501953125,
+  "doses": {
+    "activation_ls": {
+      "0.0": 20,
+      "0.25": 2,
+      "0.5": 1,
+      "0.125": 1
+    },
+    "activation_angular": {
+      "0.0": 22,
+      "0.25": 1,
+      "0.5": 1
+    },
+    "output_risk": {
+      "0.0": 21,
+      "0.0625": 1,
+      "0.5": 2
+    },
+    "mixed": {
+      "0.0": 20,
+      "0.0625": 2,
+      "0.5": 2
+    }
+  }
+}
