@@ -1,0 +1,2614 @@
+{
+  "protocol": "rank-evidence-v0.14",
+  "checkpoint_count": 12,
+  "perfect_fit_count": 10,
+  "pooled": {
+    "controls": {
+      "no_edit": {
+        "count": 7008,
+        "expected": 0,
+        "opposite": 0,
+        "unchanged": 6884,
+        "circular_error_total": 20977
+      },
+      "full_replay": {
+        "count": 7008,
+        "expected": 6884,
+        "opposite": 0,
+        "unchanged": 0,
+        "circular_error_total": 1129
+      }
+    },
+    "small": {
+      "4": {
+        "metrics": {
+          "donor_native": {
+            "count": 7008,
+            "expected": 1693,
+            "opposite": 127,
+            "unchanged": 810,
+            "circular_error_total": 33859
+          },
+          "fit_native": {
+            "count": 7008,
+            "expected": 194,
+            "opposite": 111,
+            "unchanged": 3337,
+            "circular_error_total": 32783
+          },
+          "donor_fixed": {
+            "count": 7008,
+            "expected": 908,
+            "opposite": 135,
+            "unchanged": 933,
+            "circular_error_total": 37246
+          },
+          "fit_fixed": {
+            "count": 7008,
+            "expected": 225,
+            "opposite": 155,
+            "unchanged": 1774,
+            "circular_error_total": 38390
+          }
+        },
+        "mean_retained_energy_per_site": 0.5807319413593224,
+        "mean_block_norms_per_site": {
+          "native_norms": {
+            "donor": [
+              9.498303494080284,
+              7.863944938531847
+            ],
+            "predictor": [
+              4.586354270737507,
+              4.139877450496845
+            ]
+          },
+          "fixed_norms": {
+            "donor": [
+              5.496661303269377,
+              6.495995762895922
+            ],
+            "predictor": [
+              5.496661303269377,
+              6.495995762895922
+            ]
+          }
+        }
+      },
+      "8": {
+        "metrics": {
+          "donor_native": {
+            "count": 7008,
+            "expected": 2544,
+            "opposite": 126,
+            "unchanged": 537,
+            "circular_error_total": 28100
+          },
+          "fit_native": {
+            "count": 7008,
+            "expected": 182,
+            "opposite": 100,
+            "unchanged": 3336,
+            "circular_error_total": 32748
+          },
+          "donor_fixed": {
+            "count": 7008,
+            "expected": 972,
+            "opposite": 153,
+            "unchanged": 1009,
+            "circular_error_total": 36579
+          },
+          "fit_fixed": {
+            "count": 7008,
+            "expected": 254,
+            "opposite": 140,
+            "unchanged": 1814,
+            "circular_error_total": 38428
+          }
+        },
+        "mean_retained_energy_per_site": 0.6855704835532438,
+        "mean_block_norms_per_site": {
+          "native_norms": {
+            "donor": [
+              9.9610874666991,
+              9.218745060506071
+            ],
+            "predictor": [
+              4.5417926100384385,
+              4.394355107112504
+            ]
+          },
+          "fixed_norms": {
+            "donor": [
+              5.496661303269377,
+              6.495995762895922
+            ],
+            "predictor": [
+              5.496661303269377,
+              6.495995762895922
+            ]
+          }
+        }
+      },
+      "16": {
+        "metrics": {
+          "donor_native": {
+            "count": 7008,
+            "expected": 3436,
+            "opposite": 86,
+            "unchanged": 329,
+            "circular_error_total": 22529
+          },
+          "fit_native": {
+            "count": 7008,
+            "expected": 181,
+            "opposite": 101,
+            "unchanged": 3339,
+            "circular_error_total": 32751
+          },
+          "donor_fixed": {
+            "count": 7008,
+            "expected": 1113,
+            "opposite": 100,
+            "unchanged": 964,
+            "circular_error_total": 35501
+          },
+          "fit_fixed": {
+            "count": 7008,
+            "expected": 252,
+            "opposite": 141,
+            "unchanged": 1817,
+            "circular_error_total": 38425
+          }
+        },
+        "mean_retained_energy_per_site": 0.7666196938892387,
+        "mean_block_norms_per_site": {
+          "native_norms": {
+            "donor": [
+              10.461025797210723,
+              9.668076032640254
+            ],
+            "predictor": [
+              4.541852735390911,
+              4.394395219529901
+            ]
+          },
+          "fixed_norms": {
+            "donor": [
+              5.496661303269377,
+              6.495995762895922
+            ],
+            "predictor": [
+              5.496661303269377,
+              6.495995762895922
+            ]
+          }
+        }
+      },
+      "64": {
+        "metrics": {
+          "donor_native": {
+            "count": 7008,
+            "expected": 6884,
+            "opposite": 0,
+            "unchanged": 0,
+            "circular_error_total": 1129
+          },
+          "fit_native": {
+            "count": 7008,
+            "expected": 181,
+            "opposite": 101,
+            "unchanged": 3339,
+            "circular_error_total": 32751
+          },
+          "donor_fixed": {
+            "count": 7008,
+            "expected": 1489,
+            "opposite": 64,
+            "unchanged": 895,
+            "circular_error_total": 33627
+          },
+          "fit_fixed": {
+            "count": 7008,
+            "expected": 252,
+            "opposite": 141,
+            "unchanged": 1817,
+            "circular_error_total": 38425
+          }
+        },
+        "mean_retained_energy_per_site": 1.0,
+        "mean_block_norms_per_site": {
+          "native_norms": {
+            "donor": [
+              11.09439693989628,
+              12.251242096314725
+            ],
+            "predictor": [
+              4.54185273539103,
+              4.394395219529887
+            ]
+          },
+          "fixed_norms": {
+            "donor": [
+              5.496661303269377,
+              6.495995762895922
+            ],
+            "predictor": [
+              5.496661303269377,
+              6.495995762895922
+            ]
+          }
+        }
+      }
+    },
+    "large": {
+      "4": {
+        "metrics": {
+          "donor_native": {
+            "count": 7008,
+            "expected": 1775,
+            "opposite": 133,
+            "unchanged": 749,
+            "circular_error_total": 33015
+          },
+          "fit_native": {
+            "count": 7008,
+            "expected": 229,
+            "opposite": 98,
+            "unchanged": 2466,
+            "circular_error_total": 35687
+          },
+          "donor_fixed": {
+            "count": 7008,
+            "expected": 843,
+            "opposite": 111,
+            "unchanged": 1034,
+            "circular_error_total": 37644
+          },
+          "fit_fixed": {
+            "count": 7008,
+            "expected": 382,
+            "opposite": 150,
+            "unchanged": 1640,
+            "circular_error_total": 37717
+          }
+        },
+        "mean_retained_energy_per_site": 0.6093829507011306,
+        "mean_block_norms_per_site": {
+          "native_norms": {
+            "donor": [
+              9.634740341332476,
+              8.10110012597264
+            ],
+            "predictor": [
+              5.7945453993321845,
+              5.0487908966313055
+            ]
+          },
+          "fixed_norms": {
+            "donor": [
+              5.536318923986173,
+              6.203411064654984
+            ],
+            "predictor": [
+              5.536318923986173,
+              6.203411064654984
+            ]
+          }
+        }
+      },
+      "8": {
+        "metrics": {
+          "donor_native": {
+            "count": 7008,
+            "expected": 2957,
+            "opposite": 86,
+            "unchanged": 420,
+            "circular_error_total": 26387
+          },
+          "fit_native": {
+            "count": 7008,
+            "expected": 271,
+            "opposite": 90,
+            "unchanged": 2248,
+            "circular_error_total": 35998
+          },
+          "donor_fixed": {
+            "count": 7008,
+            "expected": 877,
+            "opposite": 93,
+            "unchanged": 1155,
+            "circular_error_total": 35987
+          },
+          "fit_fixed": {
+            "count": 7008,
+            "expected": 317,
+            "opposite": 113,
+            "unchanged": 1744,
+            "circular_error_total": 38313
+          }
+        },
+        "mean_retained_energy_per_site": 0.7250247367364495,
+        "mean_block_norms_per_site": {
+          "native_norms": {
+            "donor": [
+              10.076358736781923,
+              9.526352395744507
+            ],
+            "predictor": [
+              5.753583426989677,
+              5.465118612464264
+            ]
+          },
+          "fixed_norms": {
+            "donor": [
+              5.536318923986173,
+              6.203411064654984
+            ],
+            "predictor": [
+              5.536318923986173,
+              6.203411064654984
+            ]
+          }
+        }
+      },
+      "16": {
+        "metrics": {
+          "donor_native": {
+            "count": 7008,
+            "expected": 4276,
+            "opposite": 64,
+            "unchanged": 206,
+            "circular_error_total": 17176
+          },
+          "fit_native": {
+            "count": 7008,
+            "expected": 260,
+            "opposite": 89,
+            "unchanged": 2357,
+            "circular_error_total": 35784
+          },
+          "donor_fixed": {
+            "count": 7008,
+            "expected": 990,
+            "opposite": 74,
+            "unchanged": 1197,
+            "circular_error_total": 35900
+          },
+          "fit_fixed": {
+            "count": 7008,
+            "expected": 302,
+            "opposite": 115,
+            "unchanged": 1941,
+            "circular_error_total": 37435
+          }
+        },
+        "mean_retained_energy_per_site": 0.8374357005433283,
+        "mean_block_norms_per_site": {
+          "native_norms": {
+            "donor": [
+              10.635945683381177,
+              10.582160127974404
+            ],
+            "predictor": [
+              5.882224398421178,
+              5.630982020984664
+            ]
+          },
+          "fixed_norms": {
+            "donor": [
+              5.536318923986173,
+              6.203411064654984
+            ],
+            "predictor": [
+              5.536318923986174,
+              6.203411064654984
+            ]
+          }
+        }
+      },
+      "64": {
+        "metrics": {
+          "donor_native": {
+            "count": 7008,
+            "expected": 6884,
+            "opposite": 0,
+            "unchanged": 0,
+            "circular_error_total": 1129
+          },
+          "fit_native": {
+            "count": 7008,
+            "expected": 261,
+            "opposite": 89,
+            "unchanged": 2356,
+            "circular_error_total": 35779
+          },
+          "donor_fixed": {
+            "count": 7008,
+            "expected": 1144,
+            "opposite": 61,
+            "unchanged": 1224,
+            "circular_error_total": 34913
+          },
+          "fit_fixed": {
+            "count": 7008,
+            "expected": 301,
+            "opposite": 115,
+            "unchanged": 1945,
+            "circular_error_total": 37414
+          }
+        },
+        "mean_retained_energy_per_site": 1.0,
+        "mean_block_norms_per_site": {
+          "native_norms": {
+            "donor": [
+              11.09439693989628,
+              12.251242096314725
+            ],
+            "predictor": [
+              5.88212019855172,
+              5.631027390187185
+            ]
+          },
+          "fixed_norms": {
+            "donor": [
+              5.536318923986173,
+              6.203411064654984
+            ],
+            "predictor": [
+              5.536318923986173,
+              6.203411064654984
+            ]
+          }
+        }
+      }
+    }
+  },
+  "by_seed": {
+    "7307": {
+      "controls": {
+        "no_edit": {
+          "count": 3364,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 3355,
+          "circular_error_total": 9868
+        },
+        "full_replay": {
+          "count": 3364,
+          "expected": 3355,
+          "opposite": 0,
+          "unchanged": 0,
+          "circular_error_total": 126
+        }
+      },
+      "small": {
+        "4": {
+          "metrics": {
+            "donor_native": {
+              "count": 3364,
+              "expected": 793,
+              "opposite": 103,
+              "unchanged": 436,
+              "circular_error_total": 14536
+            },
+            "fit_native": {
+              "count": 3364,
+              "expected": 116,
+              "opposite": 69,
+              "unchanged": 1665,
+              "circular_error_total": 14952
+            },
+            "donor_fixed": {
+              "count": 3364,
+              "expected": 548,
+              "opposite": 93,
+              "unchanged": 641,
+              "circular_error_total": 15586
+            },
+            "fit_fixed": {
+              "count": 3364,
+              "expected": 163,
+              "opposite": 103,
+              "unchanged": 835,
+              "circular_error_total": 17518
+            }
+          },
+          "mean_retained_energy_per_site": 0.5450629192934102,
+          "mean_block_norms_per_site": {
+            "native_norms": {
+              "donor": [
+                10.211567266913113,
+                7.489338208117101
+              ],
+              "predictor": [
+                3.768741801963516,
+                4.125109665813321
+              ]
+            },
+            "fixed_norms": {
+              "donor": [
+                4.8104023769946584,
+                6.3912385583269575
+              ],
+              "predictor": [
+                4.8104023769946584,
+                6.3912385583269575
+              ]
+            }
+          }
+        },
+        "8": {
+          "metrics": {
+            "donor_native": {
+              "count": 3364,
+              "expected": 1019,
+              "opposite": 96,
+              "unchanged": 294,
+              "circular_error_total": 13725
+            },
+            "fit_native": {
+              "count": 3364,
+              "expected": 120,
+              "opposite": 62,
+              "unchanged": 1590,
+              "circular_error_total": 15288
+            },
+            "donor_fixed": {
+              "count": 3364,
+              "expected": 578,
+              "opposite": 125,
+              "unchanged": 659,
+              "circular_error_total": 15615
+            },
+            "fit_fixed": {
+              "count": 3364,
+              "expected": 172,
+              "opposite": 101,
+              "unchanged": 916,
+              "circular_error_total": 16987
+            }
+          },
+          "mean_retained_energy_per_site": 0.6548263610817132,
+          "mean_block_norms_per_site": {
+            "native_norms": {
+              "donor": [
+                10.733566658354832,
+                8.96455418612969
+              ],
+              "predictor": [
+                3.92180792272537,
+                4.620122069119746
+              ]
+            },
+            "fixed_norms": {
+              "donor": [
+                4.8104023769946584,
+                6.3912385583269575
+              ],
+              "predictor": [
+                4.8104023769946584,
+                6.3912385583269575
+              ]
+            }
+          }
+        },
+        "16": {
+          "metrics": {
+            "donor_native": {
+              "count": 3364,
+              "expected": 1545,
+              "opposite": 60,
+              "unchanged": 154,
+              "circular_error_total": 10999
+            },
+            "fit_native": {
+              "count": 3364,
+              "expected": 119,
+              "opposite": 62,
+              "unchanged": 1592,
+              "circular_error_total": 15290
+            },
+            "donor_fixed": {
+              "count": 3364,
+              "expected": 614,
+              "opposite": 62,
+              "unchanged": 630,
+              "circular_error_total": 14906
+            },
+            "fit_fixed": {
+              "count": 3364,
+              "expected": 170,
+              "opposite": 102,
+              "unchanged": 917,
+              "circular_error_total": 16984
+            }
+          },
+          "mean_retained_energy_per_site": 0.7590552569975786,
+          "mean_block_norms_per_site": {
+            "native_norms": {
+              "donor": [
+                11.652846470450436,
+                9.404920837511847
+              ],
+              "predictor": [
+                3.921776270617183,
+                4.6201965244465795
+              ]
+            },
+            "fixed_norms": {
+              "donor": [
+                4.8104023769946584,
+                6.3912385583269575
+              ],
+              "predictor": [
+                4.8104023769946584,
+                6.3912385583269575
+              ]
+            }
+          }
+        },
+        "64": {
+          "metrics": {
+            "donor_native": {
+              "count": 3364,
+              "expected": 3355,
+              "opposite": 0,
+              "unchanged": 0,
+              "circular_error_total": 126
+            },
+            "fit_native": {
+              "count": 3364,
+              "expected": 119,
+              "opposite": 62,
+              "unchanged": 1592,
+              "circular_error_total": 15290
+            },
+            "donor_fixed": {
+              "count": 3364,
+              "expected": 841,
+              "opposite": 38,
+              "unchanged": 627,
+              "circular_error_total": 13955
+            },
+            "fit_fixed": {
+              "count": 3364,
+              "expected": 170,
+              "opposite": 102,
+              "unchanged": 917,
+              "circular_error_total": 16984
+            }
+          },
+          "mean_retained_energy_per_site": 1.0,
+          "mean_block_norms_per_site": {
+            "native_norms": {
+              "donor": [
+                12.26436705058192,
+                12.179647342375176
+              ],
+              "predictor": [
+                3.9217762706174195,
+                4.620196524446551
+              ]
+            },
+            "fixed_norms": {
+              "donor": [
+                4.8104023769946584,
+                6.3912385583269575
+              ],
+              "predictor": [
+                4.8104023769946584,
+                6.3912385583269575
+              ]
+            }
+          }
+        }
+      },
+      "large": {
+        "4": {
+          "metrics": {
+            "donor_native": {
+              "count": 3364,
+              "expected": 761,
+              "opposite": 104,
+              "unchanged": 411,
+              "circular_error_total": 15364
+            },
+            "fit_native": {
+              "count": 3364,
+              "expected": 123,
+              "opposite": 50,
+              "unchanged": 1322,
+              "circular_error_total": 15999
+            },
+            "donor_fixed": {
+              "count": 3364,
+              "expected": 434,
+              "opposite": 70,
+              "unchanged": 684,
+              "circular_error_total": 16151
+            },
+            "fit_fixed": {
+              "count": 3364,
+              "expected": 212,
+              "opposite": 83,
+              "unchanged": 777,
+              "circular_error_total": 16914
+            }
+          },
+          "mean_retained_energy_per_site": 0.5908542222229123,
+          "mean_block_norms_per_site": {
+            "native_norms": {
+              "donor": [
+                10.435339796033873,
+                7.877604358982373
+              ],
+              "predictor": [
+                4.979738166189788,
+                4.840022527170955
+              ]
+            },
+            "fixed_norms": {
+              "donor": [
+                4.862874995177171,
+                6.188086760415288
+              ],
+              "predictor": [
+                4.862874995177171,
+                6.188086760415288
+              ]
+            }
+          }
+        },
+        "8": {
+          "metrics": {
+            "donor_native": {
+              "count": 3364,
+              "expected": 1128,
+              "opposite": 63,
+              "unchanged": 221,
+              "circular_error_total": 13891
+            },
+            "fit_native": {
+              "count": 3364,
+              "expected": 173,
+              "opposite": 51,
+              "unchanged": 1183,
+              "circular_error_total": 16154
+            },
+            "donor_fixed": {
+              "count": 3364,
+              "expected": 492,
+              "opposite": 52,
+              "unchanged": 712,
+              "circular_error_total": 15408
+            },
+            "fit_fixed": {
+              "count": 3364,
+              "expected": 174,
+              "opposite": 59,
+              "unchanged": 864,
+              "circular_error_total": 17219
+            }
+          },
+          "mean_retained_energy_per_site": 0.7124054934281758,
+          "mean_block_norms_per_site": {
+            "native_norms": {
+              "donor": [
+                11.120290178815067,
+                9.201560579920594
+              ],
+              "predictor": [
+                5.049797825341047,
+                5.446769582464532
+              ]
+            },
+            "fixed_norms": {
+              "donor": [
+                4.862874995177171,
+                6.188086760415288
+              ],
+              "predictor": [
+                4.862874995177171,
+                6.188086760415288
+              ]
+            }
+          }
+        },
+        "16": {
+          "metrics": {
+            "donor_native": {
+              "count": 3364,
+              "expected": 1911,
+              "opposite": 53,
+              "unchanged": 91,
+              "circular_error_total": 8879
+            },
+            "fit_native": {
+              "count": 3364,
+              "expected": 150,
+              "opposite": 54,
+              "unchanged": 1270,
+              "circular_error_total": 15780
+            },
+            "donor_fixed": {
+              "count": 3364,
+              "expected": 624,
+              "opposite": 46,
+              "unchanged": 744,
+              "circular_error_total": 14360
+            },
+            "fit_fixed": {
+              "count": 3364,
+              "expected": 160,
+              "opposite": 62,
+              "unchanged": 990,
+              "circular_error_total": 16677
+            }
+          },
+          "mean_retained_energy_per_site": 0.8511814912283074,
+          "mean_block_norms_per_site": {
+            "native_norms": {
+              "donor": [
+                11.796591915438553,
+                10.51273388943966
+              ],
+              "predictor": [
+                5.193340138379281,
+                5.649572090706826
+              ]
+            },
+            "fixed_norms": {
+              "donor": [
+                4.862874995177171,
+                6.188086760415288
+              ],
+              "predictor": [
+                4.862874995177171,
+                6.188086760415288
+              ]
+            }
+          }
+        },
+        "64": {
+          "metrics": {
+            "donor_native": {
+              "count": 3364,
+              "expected": 3355,
+              "opposite": 0,
+              "unchanged": 0,
+              "circular_error_total": 126
+            },
+            "fit_native": {
+              "count": 3364,
+              "expected": 150,
+              "opposite": 54,
+              "unchanged": 1270,
+              "circular_error_total": 15782
+            },
+            "donor_fixed": {
+              "count": 3364,
+              "expected": 720,
+              "opposite": 31,
+              "unchanged": 755,
+              "circular_error_total": 14382
+            },
+            "fit_fixed": {
+              "count": 3364,
+              "expected": 159,
+              "opposite": 62,
+              "unchanged": 991,
+              "circular_error_total": 16681
+            }
+          },
+          "mean_retained_energy_per_site": 1.0,
+          "mean_block_norms_per_site": {
+            "native_norms": {
+              "donor": [
+                12.26436705058192,
+                12.179647342375176
+              ],
+              "predictor": [
+                5.1932770898673,
+                5.6496047093371
+              ]
+            },
+            "fixed_norms": {
+              "donor": [
+                4.862874995177171,
+                6.188086760415288
+              ],
+              "predictor": [
+                4.862874995177171,
+                6.188086760415288
+              ]
+            }
+          }
+        }
+      }
+    },
+    "8111": {
+      "controls": {
+        "no_edit": {
+          "count": 3644,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 3529,
+          "circular_error_total": 11109
+        },
+        "full_replay": {
+          "count": 3644,
+          "expected": 3529,
+          "opposite": 0,
+          "unchanged": 0,
+          "circular_error_total": 1003
+        }
+      },
+      "small": {
+        "4": {
+          "metrics": {
+            "donor_native": {
+              "count": 3644,
+              "expected": 900,
+              "opposite": 24,
+              "unchanged": 374,
+              "circular_error_total": 19323
+            },
+            "fit_native": {
+              "count": 3644,
+              "expected": 78,
+              "opposite": 42,
+              "unchanged": 1672,
+              "circular_error_total": 17831
+            },
+            "donor_fixed": {
+              "count": 3644,
+              "expected": 360,
+              "opposite": 42,
+              "unchanged": 292,
+              "circular_error_total": 21660
+            },
+            "fit_fixed": {
+              "count": 3644,
+              "expected": 62,
+              "opposite": 52,
+              "unchanged": 939,
+              "circular_error_total": 20872
+            }
+          },
+          "mean_retained_energy_per_site": 0.6164009634252344,
+          "mean_block_norms_per_site": {
+            "native_norms": {
+              "donor": [
+                8.785039721247454,
+                8.238551668946593
+              ],
+              "predictor": [
+                5.403966739511498,
+                4.154645235180369
+              ]
+            },
+            "fixed_norms": {
+              "donor": [
+                6.182920229544095,
+                6.600752967464888
+              ],
+              "predictor": [
+                6.182920229544095,
+                6.600752967464888
+              ]
+            }
+          }
+        },
+        "8": {
+          "metrics": {
+            "donor_native": {
+              "count": 3644,
+              "expected": 1525,
+              "opposite": 30,
+              "unchanged": 243,
+              "circular_error_total": 14375
+            },
+            "fit_native": {
+              "count": 3644,
+              "expected": 62,
+              "opposite": 38,
+              "unchanged": 1746,
+              "circular_error_total": 17460
+            },
+            "donor_fixed": {
+              "count": 3644,
+              "expected": 394,
+              "opposite": 28,
+              "unchanged": 350,
+              "circular_error_total": 20964
+            },
+            "fit_fixed": {
+              "count": 3644,
+              "expected": 82,
+              "opposite": 39,
+              "unchanged": 898,
+              "circular_error_total": 21441
+            }
+          },
+          "mean_retained_energy_per_site": 0.7163146060247745,
+          "mean_block_norms_per_site": {
+            "native_norms": {
+              "donor": [
+                9.188608275043368,
+                9.472935934882454
+              ],
+              "predictor": [
+                5.161777297351506,
+                4.168588145105263
+              ]
+            },
+            "fixed_norms": {
+              "donor": [
+                6.182920229544095,
+                6.600752967464888
+              ],
+              "predictor": [
+                6.182920229544095,
+                6.600752967464888
+              ]
+            }
+          }
+        },
+        "16": {
+          "metrics": {
+            "donor_native": {
+              "count": 3644,
+              "expected": 1891,
+              "opposite": 26,
+              "unchanged": 175,
+              "circular_error_total": 11530
+            },
+            "fit_native": {
+              "count": 3644,
+              "expected": 62,
+              "opposite": 39,
+              "unchanged": 1747,
+              "circular_error_total": 17461
+            },
+            "donor_fixed": {
+              "count": 3644,
+              "expected": 499,
+              "opposite": 38,
+              "unchanged": 334,
+              "circular_error_total": 20595
+            },
+            "fit_fixed": {
+              "count": 3644,
+              "expected": 82,
+              "opposite": 39,
+              "unchanged": 900,
+              "circular_error_total": 21441
+            }
+          },
+          "mean_retained_energy_per_site": 0.7741841307808988,
+          "mean_block_norms_per_site": {
+            "native_norms": {
+              "donor": [
+                9.269205123971012,
+                9.93123122776866
+              ],
+              "predictor": [
+                5.16192920016464,
+                4.168593914613224
+              ]
+            },
+            "fixed_norms": {
+              "donor": [
+                6.182920229544095,
+                6.600752967464888
+              ],
+              "predictor": [
+                6.182920229544095,
+                6.600752967464888
+              ]
+            }
+          }
+        },
+        "64": {
+          "metrics": {
+            "donor_native": {
+              "count": 3644,
+              "expected": 3529,
+              "opposite": 0,
+              "unchanged": 0,
+              "circular_error_total": 1003
+            },
+            "fit_native": {
+              "count": 3644,
+              "expected": 62,
+              "opposite": 39,
+              "unchanged": 1747,
+              "circular_error_total": 17461
+            },
+            "donor_fixed": {
+              "count": 3644,
+              "expected": 648,
+              "opposite": 26,
+              "unchanged": 268,
+              "circular_error_total": 19672
+            },
+            "fit_fixed": {
+              "count": 3644,
+              "expected": 82,
+              "opposite": 39,
+              "unchanged": 900,
+              "circular_error_total": 21441
+            }
+          },
+          "mean_retained_energy_per_site": 1.0,
+          "mean_block_norms_per_site": {
+            "native_norms": {
+              "donor": [
+                9.924426829210642,
+                12.322836850254273
+              ],
+              "predictor": [
+                5.161929200164641,
+                4.168593914613224
+              ]
+            },
+            "fixed_norms": {
+              "donor": [
+                6.182920229544095,
+                6.600752967464888
+              ],
+              "predictor": [
+                6.182920229544095,
+                6.600752967464888
+              ]
+            }
+          }
+        }
+      },
+      "large": {
+        "4": {
+          "metrics": {
+            "donor_native": {
+              "count": 3644,
+              "expected": 1014,
+              "opposite": 29,
+              "unchanged": 338,
+              "circular_error_total": 17651
+            },
+            "fit_native": {
+              "count": 3644,
+              "expected": 106,
+              "opposite": 48,
+              "unchanged": 1144,
+              "circular_error_total": 19688
+            },
+            "donor_fixed": {
+              "count": 3644,
+              "expected": 409,
+              "opposite": 41,
+              "unchanged": 350,
+              "circular_error_total": 21493
+            },
+            "fit_fixed": {
+              "count": 3644,
+              "expected": 170,
+              "opposite": 67,
+              "unchanged": 863,
+              "circular_error_total": 20803
+            }
+          },
+          "mean_retained_energy_per_site": 0.6279116791793489,
+          "mean_block_norms_per_site": {
+            "native_norms": {
+              "donor": [
+                8.83414088663108,
+                8.324595892962904
+              ],
+              "predictor": [
+                6.60935263247458,
+                5.257559266091655
+              ]
+            },
+            "fixed_norms": {
+              "donor": [
+                6.209762852795176,
+                6.218735368894679
+              ],
+              "predictor": [
+                6.209762852795176,
+                6.218735368894679
+              ]
+            }
+          }
+        },
+        "8": {
+          "metrics": {
+            "donor_native": {
+              "count": 3644,
+              "expected": 1829,
+              "opposite": 23,
+              "unchanged": 199,
+              "circular_error_total": 12496
+            },
+            "fit_native": {
+              "count": 3644,
+              "expected": 98,
+              "opposite": 39,
+              "unchanged": 1065,
+              "circular_error_total": 19844
+            },
+            "donor_fixed": {
+              "count": 3644,
+              "expected": 385,
+              "opposite": 41,
+              "unchanged": 443,
+              "circular_error_total": 20579
+            },
+            "fit_fixed": {
+              "count": 3644,
+              "expected": 143,
+              "opposite": 54,
+              "unchanged": 880,
+              "circular_error_total": 21094
+            }
+          },
+          "mean_retained_energy_per_site": 0.7376439800447232,
+          "mean_block_norms_per_site": {
+            "native_norms": {
+              "donor": [
+                9.03242729474878,
+                9.851144211568421
+              ],
+              "predictor": [
+                6.457369028638308,
+                5.483467642463996
+              ]
+            },
+            "fixed_norms": {
+              "donor": [
+                6.209762852795177,
+                6.218735368894679
+              ],
+              "predictor": [
+                6.209762852795177,
+                6.218735368894679
+              ]
+            }
+          }
+        },
+        "16": {
+          "metrics": {
+            "donor_native": {
+              "count": 3644,
+              "expected": 2365,
+              "opposite": 11,
+              "unchanged": 115,
+              "circular_error_total": 8297
+            },
+            "fit_native": {
+              "count": 3644,
+              "expected": 110,
+              "opposite": 35,
+              "unchanged": 1087,
+              "circular_error_total": 20004
+            },
+            "donor_fixed": {
+              "count": 3644,
+              "expected": 366,
+              "opposite": 28,
+              "unchanged": 453,
+              "circular_error_total": 21540
+            },
+            "fit_fixed": {
+              "count": 3644,
+              "expected": 142,
+              "opposite": 53,
+              "unchanged": 951,
+              "circular_error_total": 20758
+            }
+          },
+          "mean_retained_energy_per_site": 0.8236899098583491,
+          "mean_block_norms_per_site": {
+            "native_norms": {
+              "donor": [
+                9.475299451323801,
+                10.65158636650915
+              ],
+              "predictor": [
+                6.571108658463075,
+                5.612391951262502
+              ]
+            },
+            "fixed_norms": {
+              "donor": [
+                6.209762852795177,
+                6.218735368894679
+              ],
+              "predictor": [
+                6.209762852795177,
+                6.218735368894679
+              ]
+            }
+          }
+        },
+        "64": {
+          "metrics": {
+            "donor_native": {
+              "count": 3644,
+              "expected": 3529,
+              "opposite": 0,
+              "unchanged": 0,
+              "circular_error_total": 1003
+            },
+            "fit_native": {
+              "count": 3644,
+              "expected": 111,
+              "opposite": 35,
+              "unchanged": 1086,
+              "circular_error_total": 19997
+            },
+            "donor_fixed": {
+              "count": 3644,
+              "expected": 424,
+              "opposite": 30,
+              "unchanged": 469,
+              "circular_error_total": 20531
+            },
+            "fit_fixed": {
+              "count": 3644,
+              "expected": 142,
+              "opposite": 53,
+              "unchanged": 954,
+              "circular_error_total": 20733
+            }
+          },
+          "mean_retained_energy_per_site": 1.0,
+          "mean_block_norms_per_site": {
+            "native_norms": {
+              "donor": [
+                9.924426829210642,
+                12.322836850254273
+              ],
+              "predictor": [
+                6.57096330723614,
+                5.612450071037269
+              ]
+            },
+            "fixed_norms": {
+              "donor": [
+                6.209762852795176,
+                6.218735368894679
+              ],
+              "predictor": [
+                6.209762852795176,
+                6.218735368894679
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "by_modulus": {
+    "23": {
+      "controls": {
+        "no_edit": {
+          "count": 2668,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 2668,
+          "circular_error_total": 7636
+        },
+        "full_replay": {
+          "count": 2668,
+          "expected": 2668,
+          "opposite": 0,
+          "unchanged": 0,
+          "circular_error_total": 0
+        }
+      },
+      "small": {
+        "4": {
+          "metrics": {
+            "donor_native": {
+              "count": 2668,
+              "expected": 513,
+              "opposite": 40,
+              "unchanged": 579,
+              "circular_error_total": 11276
+            },
+            "fit_native": {
+              "count": 2668,
+              "expected": 80,
+              "opposite": 58,
+              "unchanged": 1534,
+              "circular_error_total": 10716
+            },
+            "donor_fixed": {
+              "count": 2668,
+              "expected": 319,
+              "opposite": 44,
+              "unchanged": 529,
+              "circular_error_total": 12894
+            },
+            "fit_fixed": {
+              "count": 2668,
+              "expected": 111,
+              "opposite": 93,
+              "unchanged": 667,
+              "circular_error_total": 13753
+            }
+          },
+          "mean_retained_energy_per_site": 0.4887526321402324,
+          "mean_block_norms_per_site": {
+            "native_norms": {
+              "donor": [
+                7.929917549006099,
+                7.110597172873699
+              ],
+              "predictor": [
+                2.8663390960126853,
+                3.3185164524981725
+              ]
+            },
+            "fixed_norms": {
+              "donor": [
+                4.728568910343222,
+                6.4411699766236765
+              ],
+              "predictor": [
+                4.728568910343222,
+                6.4411699766236765
+              ]
+            }
+          }
+        },
+        "8": {
+          "metrics": {
+            "donor_native": {
+              "count": 2668,
+              "expected": 708,
+              "opposite": 42,
+              "unchanged": 423,
+              "circular_error_total": 10352
+            },
+            "fit_native": {
+              "count": 2668,
+              "expected": 83,
+              "opposite": 57,
+              "unchanged": 1471,
+              "circular_error_total": 11134
+            },
+            "donor_fixed": {
+              "count": 2668,
+              "expected": 393,
+              "opposite": 53,
+              "unchanged": 581,
+              "circular_error_total": 12349
+            },
+            "fit_fixed": {
+              "count": 2668,
+              "expected": 124,
+              "opposite": 87,
+              "unchanged": 710,
+              "circular_error_total": 13552
+            }
+          },
+          "mean_retained_energy_per_site": 0.6024355874211201,
+          "mean_block_norms_per_site": {
+            "native_norms": {
+              "donor": [
+                8.492564553943266,
+                8.667753565407025
+              ],
+              "predictor": [
+                3.011921931334588,
+                3.789574293252808
+              ]
+            },
+            "fixed_norms": {
+              "donor": [
+                4.728568910343222,
+                6.4411699766236765
+              ],
+              "predictor": [
+                4.728568910343222,
+                6.4411699766236765
+              ]
+            }
+          }
+        },
+        "16": {
+          "metrics": {
+            "donor_native": {
+              "count": 2668,
+              "expected": 1008,
+              "opposite": 47,
+              "unchanged": 268,
+              "circular_error_total": 8786
+            },
+            "fit_native": {
+              "count": 2668,
+              "expected": 83,
+              "opposite": 57,
+              "unchanged": 1472,
+              "circular_error_total": 11128
+            },
+            "donor_fixed": {
+              "count": 2668,
+              "expected": 469,
+              "opposite": 55,
+              "unchanged": 594,
+              "circular_error_total": 11873
+            },
+            "fit_fixed": {
+              "count": 2668,
+              "expected": 124,
+              "opposite": 87,
+              "unchanged": 710,
+              "circular_error_total": 13552
+            }
+          },
+          "mean_retained_energy_per_site": 0.69552231029615,
+          "mean_block_norms_per_site": {
+            "native_norms": {
+              "donor": [
+                9.250917009000966,
+                9.087823942563954
+              ],
+              "predictor": [
+                3.0119261450514747,
+                3.7895764372292384
+              ]
+            },
+            "fixed_norms": {
+              "donor": [
+                4.728568910343223,
+                6.4411699766236765
+              ],
+              "predictor": [
+                4.728568910343222,
+                6.4411699766236765
+              ]
+            }
+          }
+        },
+        "64": {
+          "metrics": {
+            "donor_native": {
+              "count": 2668,
+              "expected": 2668,
+              "opposite": 0,
+              "unchanged": 0,
+              "circular_error_total": 0
+            },
+            "fit_native": {
+              "count": 2668,
+              "expected": 83,
+              "opposite": 57,
+              "unchanged": 1472,
+              "circular_error_total": 11128
+            },
+            "donor_fixed": {
+              "count": 2668,
+              "expected": 744,
+              "opposite": 39,
+              "unchanged": 542,
+              "circular_error_total": 10576
+            },
+            "fit_fixed": {
+              "count": 2668,
+              "expected": 124,
+              "opposite": 87,
+              "unchanged": 710,
+              "circular_error_total": 13552
+            }
+          },
+          "mean_retained_energy_per_site": 1.0,
+          "mean_block_norms_per_site": {
+            "native_norms": {
+              "donor": [
+                10.085117137263005,
+                12.336822809701609
+              ],
+              "predictor": [
+                3.011926145051475,
+                3.789576437229239
+              ]
+            },
+            "fixed_norms": {
+              "donor": [
+                4.728568910343222,
+                6.4411699766236765
+              ],
+              "predictor": [
+                4.728568910343222,
+                6.4411699766236765
+              ]
+            }
+          }
+        }
+      },
+      "large": {
+        "4": {
+          "metrics": {
+            "donor_native": {
+              "count": 2668,
+              "expected": 474,
+              "opposite": 46,
+              "unchanged": 515,
+              "circular_error_total": 11814
+            },
+            "fit_native": {
+              "count": 2668,
+              "expected": 88,
+              "opposite": 65,
+              "unchanged": 1163,
+              "circular_error_total": 12332
+            },
+            "donor_fixed": {
+              "count": 2668,
+              "expected": 391,
+              "opposite": 50,
+              "unchanged": 579,
+              "circular_error_total": 12163
+            },
+            "fit_fixed": {
+              "count": 2668,
+              "expected": 173,
+              "opposite": 118,
+              "unchanged": 658,
+              "circular_error_total": 13198
+            }
+          },
+          "mean_retained_energy_per_site": 0.5167935569057223,
+          "mean_block_norms_per_site": {
+            "native_norms": {
+              "donor": [
+                8.12974789743821,
+                7.39775976824551
+              ],
+              "predictor": [
+                3.6511460620676712,
+                4.757229146025009
+              ]
+            },
+            "fixed_norms": {
+              "donor": [
+                4.24946748033882,
+                6.1475128360392866
+              ],
+              "predictor": [
+                4.24946748033882,
+                6.1475128360392866
+              ]
+            }
+          }
+        },
+        "8": {
+          "metrics": {
+            "donor_native": {
+              "count": 2668,
+              "expected": 703,
+              "opposite": 47,
+              "unchanged": 331,
+              "circular_error_total": 10786
+            },
+            "fit_native": {
+              "count": 2668,
+              "expected": 113,
+              "opposite": 55,
+              "unchanged": 1108,
+              "circular_error_total": 12105
+            },
+            "donor_fixed": {
+              "count": 2668,
+              "expected": 348,
+              "opposite": 52,
+              "unchanged": 715,
+              "circular_error_total": 12208
+            },
+            "fit_fixed": {
+              "count": 2668,
+              "expected": 156,
+              "opposite": 81,
+              "unchanged": 726,
+              "circular_error_total": 13515
+            }
+          },
+          "mean_retained_energy_per_site": 0.656072641293614,
+          "mean_block_norms_per_site": {
+            "native_norms": {
+              "donor": [
+                8.802381951854242,
+                9.10311562451949
+              ],
+              "predictor": [
+                3.4777772423182025,
+                4.872639344822113
+              ]
+            },
+            "fixed_norms": {
+              "donor": [
+                4.249467480338821,
+                6.1475128360392866
+              ],
+              "predictor": [
+                4.249467480338821,
+                6.1475128360392866
+              ]
+            }
+          }
+        },
+        "16": {
+          "metrics": {
+            "donor_native": {
+              "count": 2668,
+              "expected": 1325,
+              "opposite": 47,
+              "unchanged": 161,
+              "circular_error_total": 7155
+            },
+            "fit_native": {
+              "count": 2668,
+              "expected": 120,
+              "opposite": 50,
+              "unchanged": 1134,
+              "circular_error_total": 11968
+            },
+            "donor_fixed": {
+              "count": 2668,
+              "expected": 433,
+              "opposite": 50,
+              "unchanged": 714,
+              "circular_error_total": 11727
+            },
+            "fit_fixed": {
+              "count": 2668,
+              "expected": 163,
+              "opposite": 90,
+              "unchanged": 783,
+              "circular_error_total": 13194
+            }
+          },
+          "mean_retained_energy_per_site": 0.7762294544285284,
+          "mean_block_norms_per_site": {
+            "native_norms": {
+              "donor": [
+                9.482458499136788,
+                10.00535920719269
+              ],
+              "predictor": [
+                3.5470050097627746,
+                4.984546512629555
+              ]
+            },
+            "fixed_norms": {
+              "donor": [
+                4.249467480338821,
+                6.1475128360392866
+              ],
+              "predictor": [
+                4.249467480338822,
+                6.1475128360392866
+              ]
+            }
+          }
+        },
+        "64": {
+          "metrics": {
+            "donor_native": {
+              "count": 2668,
+              "expected": 2668,
+              "opposite": 0,
+              "unchanged": 0,
+              "circular_error_total": 0
+            },
+            "fit_native": {
+              "count": 2668,
+              "expected": 120,
+              "opposite": 50,
+              "unchanged": 1134,
+              "circular_error_total": 11968
+            },
+            "donor_fixed": {
+              "count": 2668,
+              "expected": 566,
+              "opposite": 34,
+              "unchanged": 719,
+              "circular_error_total": 11461
+            },
+            "fit_fixed": {
+              "count": 2668,
+              "expected": 162,
+              "opposite": 90,
+              "unchanged": 784,
+              "circular_error_total": 13197
+            }
+          },
+          "mean_retained_energy_per_site": 1.0,
+          "mean_block_norms_per_site": {
+            "native_norms": {
+              "donor": [
+                10.085117137263005,
+                12.336822809701609
+              ],
+              "predictor": [
+                3.5470046162309625,
+                4.98454672229997
+              ]
+            },
+            "fixed_norms": {
+              "donor": [
+                4.24946748033882,
+                6.1475128360392866
+              ],
+              "predictor": [
+                4.24946748033882,
+                6.1475128360392866
+              ]
+            }
+          }
+        }
+      }
+    },
+    "31": {
+      "controls": {
+        "no_edit": {
+          "count": 4340,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 4216,
+          "circular_error_total": 13341
+        },
+        "full_replay": {
+          "count": 4340,
+          "expected": 4216,
+          "opposite": 0,
+          "unchanged": 0,
+          "circular_error_total": 1129
+        }
+      },
+      "small": {
+        "4": {
+          "metrics": {
+            "donor_native": {
+              "count": 4340,
+              "expected": 1180,
+              "opposite": 87,
+              "unchanged": 231,
+              "circular_error_total": 22583
+            },
+            "fit_native": {
+              "count": 4340,
+              "expected": 114,
+              "opposite": 53,
+              "unchanged": 1803,
+              "circular_error_total": 22067
+            },
+            "donor_fixed": {
+              "count": 4340,
+              "expected": 589,
+              "opposite": 91,
+              "unchanged": 404,
+              "circular_error_total": 24352
+            },
+            "fit_fixed": {
+              "count": 4340,
+              "expected": 114,
+              "opposite": 62,
+              "unchanged": 1107,
+              "circular_error_total": 24637
+            }
+          },
+          "mean_retained_energy_per_site": 0.6727112505784123,
+          "mean_block_norms_per_site": {
+            "native_norms": {
+              "donor": [
+                11.066689439154468,
+                8.617292704189996
+              ],
+              "predictor": [
+                6.3063694454623285,
+                4.961238448495518
+              ]
+            },
+            "fixed_norms": {
+              "donor": [
+                6.264753696195531,
+                6.550821549168168
+              ],
+              "predictor": [
+                6.264753696195531,
+                6.550821549168168
+              ]
+            }
+          }
+        },
+        "8": {
+          "metrics": {
+            "donor_native": {
+              "count": 4340,
+              "expected": 1836,
+              "opposite": 84,
+              "unchanged": 114,
+              "circular_error_total": 17748
+            },
+            "fit_native": {
+              "count": 4340,
+              "expected": 99,
+              "opposite": 43,
+              "unchanged": 1865,
+              "circular_error_total": 21614
+            },
+            "donor_fixed": {
+              "count": 4340,
+              "expected": 579,
+              "opposite": 100,
+              "unchanged": 428,
+              "circular_error_total": 24230
+            },
+            "fit_fixed": {
+              "count": 4340,
+              "expected": 130,
+              "opposite": 53,
+              "unchanged": 1104,
+              "circular_error_total": 24876
+            }
+          },
+          "mean_retained_energy_per_site": 0.7687053796853675,
+          "mean_block_norms_per_site": {
+            "native_norms": {
+              "donor": [
+                11.429610379454934,
+                9.769736555605116
+              ],
+              "predictor": [
+                6.071663288742288,
+                4.9991359209722
+              ]
+            },
+            "fixed_norms": {
+              "donor": [
+                6.264753696195531,
+                6.550821549168168
+              ],
+              "predictor": [
+                6.264753696195531,
+                6.550821549168168
+              ]
+            }
+          }
+        },
+        "16": {
+          "metrics": {
+            "donor_native": {
+              "count": 4340,
+              "expected": 2428,
+              "opposite": 39,
+              "unchanged": 61,
+              "circular_error_total": 13743
+            },
+            "fit_native": {
+              "count": 4340,
+              "expected": 98,
+              "opposite": 44,
+              "unchanged": 1867,
+              "circular_error_total": 21623
+            },
+            "donor_fixed": {
+              "count": 4340,
+              "expected": 644,
+              "opposite": 45,
+              "unchanged": 370,
+              "circular_error_total": 23628
+            },
+            "fit_fixed": {
+              "count": 4340,
+              "expected": 128,
+              "opposite": 54,
+              "unchanged": 1107,
+              "circular_error_total": 24873
+            }
+          },
+          "mean_retained_energy_per_site": 0.8377170774823275,
+          "mean_block_norms_per_site": {
+            "native_norms": {
+              "donor": [
+                11.671134585420482,
+                10.248328122716554
+              ],
+              "predictor": [
+                6.071779325730348,
+                4.999214001830564
+              ]
+            },
+            "fixed_norms": {
+              "donor": [
+                6.264753696195531,
+                6.550821549168168
+              ],
+              "predictor": [
+                6.264753696195531,
+                6.550821549168168
+              ]
+            }
+          }
+        },
+        "64": {
+          "metrics": {
+            "donor_native": {
+              "count": 4340,
+              "expected": 4216,
+              "opposite": 0,
+              "unchanged": 0,
+              "circular_error_total": 1129
+            },
+            "fit_native": {
+              "count": 4340,
+              "expected": 98,
+              "opposite": 44,
+              "unchanged": 1867,
+              "circular_error_total": 21623
+            },
+            "donor_fixed": {
+              "count": 4340,
+              "expected": 745,
+              "opposite": 25,
+              "unchanged": 353,
+              "circular_error_total": 23051
+            },
+            "fit_fixed": {
+              "count": 4340,
+              "expected": 128,
+              "opposite": 54,
+              "unchanged": 1107,
+              "circular_error_total": 24873
+            }
+          },
+          "mean_retained_energy_per_site": 1.0,
+          "mean_block_norms_per_site": {
+            "native_norms": {
+              "donor": [
+                12.103676742529556,
+                12.165661382927839
+              ],
+              "predictor": [
+                6.071779325730585,
+                4.999214001830535
+              ]
+            },
+            "fixed_norms": {
+              "donor": [
+                6.264753696195531,
+                6.550821549168168
+              ],
+              "predictor": [
+                6.264753696195531,
+                6.550821549168168
+              ]
+            }
+          }
+        }
+      },
+      "large": {
+        "4": {
+          "metrics": {
+            "donor_native": {
+              "count": 4340,
+              "expected": 1301,
+              "opposite": 87,
+              "unchanged": 234,
+              "circular_error_total": 21201
+            },
+            "fit_native": {
+              "count": 4340,
+              "expected": 141,
+              "opposite": 33,
+              "unchanged": 1303,
+              "circular_error_total": 23355
+            },
+            "donor_fixed": {
+              "count": 4340,
+              "expected": 452,
+              "opposite": 61,
+              "unchanged": 455,
+              "circular_error_total": 25481
+            },
+            "fit_fixed": {
+              "count": 4340,
+              "expected": 209,
+              "opposite": 32,
+              "unchanged": 982,
+              "circular_error_total": 24519
+            }
+          },
+          "mean_retained_energy_per_site": 0.7019723444965389,
+          "mean_block_norms_per_site": {
+            "native_norms": {
+              "donor": [
+                11.139732785226743,
+                8.804440483699768
+              ],
+              "predictor": [
+                7.937944736596697,
+                5.3403526472376015
+              ]
+            },
+            "fixed_norms": {
+              "donor": [
+                6.823170367633526,
+                6.259309293270681
+              ],
+              "predictor": [
+                6.823170367633526,
+                6.259309293270681
+              ]
+            }
+          }
+        },
+        "8": {
+          "metrics": {
+            "donor_native": {
+              "count": 4340,
+              "expected": 2254,
+              "opposite": 39,
+              "unchanged": 89,
+              "circular_error_total": 15601
+            },
+            "fit_native": {
+              "count": 4340,
+              "expected": 158,
+              "opposite": 35,
+              "unchanged": 1140,
+              "circular_error_total": 23893
+            },
+            "donor_fixed": {
+              "count": 4340,
+              "expected": 529,
+              "opposite": 41,
+              "unchanged": 440,
+              "circular_error_total": 23779
+            },
+            "fit_fixed": {
+              "count": 4340,
+              "expected": 161,
+              "opposite": 32,
+              "unchanged": 1018,
+              "circular_error_total": 24798
+            }
+          },
+          "mean_retained_energy_per_site": 0.793976832179285,
+          "mean_block_norms_per_site": {
+            "native_norms": {
+              "donor": [
+                11.350335521709603,
+                9.949589166969526
+              ],
+              "predictor": [
+                8.029389611661152,
+                6.057597880106415
+              ]
+            },
+            "fixed_norms": {
+              "donor": [
+                6.823170367633526,
+                6.259309293270681
+              ],
+              "predictor": [
+                6.823170367633526,
+                6.259309293270681
+              ]
+            }
+          }
+        },
+        "16": {
+          "metrics": {
+            "donor_native": {
+              "count": 4340,
+              "expected": 2951,
+              "opposite": 17,
+              "unchanged": 45,
+              "circular_error_total": 10021
+            },
+            "fit_native": {
+              "count": 4340,
+              "expected": 140,
+              "opposite": 39,
+              "unchanged": 1223,
+              "circular_error_total": 23816
+            },
+            "donor_fixed": {
+              "count": 4340,
+              "expected": 557,
+              "opposite": 24,
+              "unchanged": 483,
+              "circular_error_total": 24173
+            },
+            "fit_fixed": {
+              "count": 4340,
+              "expected": 139,
+              "opposite": 25,
+              "unchanged": 1158,
+              "circular_error_total": 24241
+            }
+          },
+          "mean_retained_energy_per_site": 0.898641946658128,
+          "mean_block_norms_per_site": {
+            "native_norms": {
+              "donor": [
+                11.789432867625566,
+                11.158961048756119
+              ],
+              "predictor": [
+                8.217443787079581,
+                6.277417529339774
+              ]
+            },
+            "fixed_norms": {
+              "donor": [
+                6.823170367633526,
+                6.259309293270681
+              ],
+              "predictor": [
+                6.823170367633526,
+                6.259309293270681
+              ]
+            }
+          }
+        },
+        "64": {
+          "metrics": {
+            "donor_native": {
+              "count": 4340,
+              "expected": 4216,
+              "opposite": 0,
+              "unchanged": 0,
+              "circular_error_total": 1129
+            },
+            "fit_native": {
+              "count": 4340,
+              "expected": 141,
+              "opposite": 39,
+              "unchanged": 1222,
+              "circular_error_total": 23811
+            },
+            "donor_fixed": {
+              "count": 4340,
+              "expected": 578,
+              "opposite": 27,
+              "unchanged": 505,
+              "circular_error_total": 23452
+            },
+            "fit_fixed": {
+              "count": 4340,
+              "expected": 139,
+              "opposite": 25,
+              "unchanged": 1161,
+              "circular_error_total": 24217
+            }
+          },
+          "mean_retained_energy_per_site": 1.0,
+          "mean_block_norms_per_site": {
+            "native_norms": {
+              "donor": [
+                12.103676742529556,
+                12.165661382927839
+              ],
+              "predictor": [
+                8.217235780872478,
+                6.2775080580744
+              ]
+            },
+            "fixed_norms": {
+              "donor": [
+                6.823170367633526,
+                6.259309293270681
+              ],
+              "predictor": [
+                6.823170367633526,
+                6.259309293270681
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "paired_win_tie_loss": {
+    "small": {
+      "4": {
+        "native": {
+          "donor_vs_fit_on_exact": [
+            12,
+            0,
+            0
+          ],
+          "donor_vs_fit_on_circular_error": [
+            6,
+            0,
+            6
+          ],
+          "predictor_vs_no_edit_on_circular_error": [
+            0,
+            0,
+            12
+          ]
+        },
+        "fixed": {
+          "donor_vs_fit_on_exact": [
+            12,
+            0,
+            0
+          ],
+          "donor_vs_fit_on_circular_error": [
+            7,
+            0,
+            5
+          ],
+          "predictor_vs_no_edit_on_circular_error": [
+            1,
+            0,
+            11
+          ]
+        }
+      },
+      "8": {
+        "native": {
+          "donor_vs_fit_on_exact": [
+            12,
+            0,
+            0
+          ],
+          "donor_vs_fit_on_circular_error": [
+            7,
+            0,
+            5
+          ],
+          "predictor_vs_no_edit_on_circular_error": [
+            1,
+            0,
+            11
+          ]
+        },
+        "fixed": {
+          "donor_vs_fit_on_exact": [
+            12,
+            0,
+            0
+          ],
+          "donor_vs_fit_on_circular_error": [
+            6,
+            0,
+            6
+          ],
+          "predictor_vs_no_edit_on_circular_error": [
+            1,
+            0,
+            11
+          ]
+        }
+      },
+      "16": {
+        "native": {
+          "donor_vs_fit_on_exact": [
+            12,
+            0,
+            0
+          ],
+          "donor_vs_fit_on_circular_error": [
+            12,
+            0,
+            0
+          ],
+          "predictor_vs_no_edit_on_circular_error": [
+            1,
+            0,
+            11
+          ]
+        },
+        "fixed": {
+          "donor_vs_fit_on_exact": [
+            12,
+            0,
+            0
+          ],
+          "donor_vs_fit_on_circular_error": [
+            8,
+            0,
+            4
+          ],
+          "predictor_vs_no_edit_on_circular_error": [
+            1,
+            0,
+            11
+          ]
+        }
+      },
+      "64": {
+        "native": {
+          "donor_vs_fit_on_exact": [
+            12,
+            0,
+            0
+          ],
+          "donor_vs_fit_on_circular_error": [
+            12,
+            0,
+            0
+          ],
+          "predictor_vs_no_edit_on_circular_error": [
+            1,
+            0,
+            11
+          ]
+        },
+        "fixed": {
+          "donor_vs_fit_on_exact": [
+            12,
+            0,
+            0
+          ],
+          "donor_vs_fit_on_circular_error": [
+            7,
+            0,
+            5
+          ],
+          "predictor_vs_no_edit_on_circular_error": [
+            1,
+            0,
+            11
+          ]
+        }
+      }
+    },
+    "large": {
+      "4": {
+        "native": {
+          "donor_vs_fit_on_exact": [
+            12,
+            0,
+            0
+          ],
+          "donor_vs_fit_on_circular_error": [
+            6,
+            0,
+            6
+          ],
+          "predictor_vs_no_edit_on_circular_error": [
+            1,
+            0,
+            11
+          ]
+        },
+        "fixed": {
+          "donor_vs_fit_on_exact": [
+            12,
+            0,
+            0
+          ],
+          "donor_vs_fit_on_circular_error": [
+            7,
+            0,
+            5
+          ],
+          "predictor_vs_no_edit_on_circular_error": [
+            1,
+            0,
+            11
+          ]
+        }
+      },
+      "8": {
+        "native": {
+          "donor_vs_fit_on_exact": [
+            12,
+            0,
+            0
+          ],
+          "donor_vs_fit_on_circular_error": [
+            11,
+            0,
+            1
+          ],
+          "predictor_vs_no_edit_on_circular_error": [
+            1,
+            0,
+            11
+          ]
+        },
+        "fixed": {
+          "donor_vs_fit_on_exact": [
+            12,
+            0,
+            0
+          ],
+          "donor_vs_fit_on_circular_error": [
+            9,
+            0,
+            3
+          ],
+          "predictor_vs_no_edit_on_circular_error": [
+            1,
+            0,
+            11
+          ]
+        }
+      },
+      "16": {
+        "native": {
+          "donor_vs_fit_on_exact": [
+            12,
+            0,
+            0
+          ],
+          "donor_vs_fit_on_circular_error": [
+            12,
+            0,
+            0
+          ],
+          "predictor_vs_no_edit_on_circular_error": [
+            1,
+            0,
+            11
+          ]
+        },
+        "fixed": {
+          "donor_vs_fit_on_exact": [
+            12,
+            0,
+            0
+          ],
+          "donor_vs_fit_on_circular_error": [
+            8,
+            0,
+            4
+          ],
+          "predictor_vs_no_edit_on_circular_error": [
+            1,
+            0,
+            11
+          ]
+        }
+      },
+      "64": {
+        "native": {
+          "donor_vs_fit_on_exact": [
+            12,
+            0,
+            0
+          ],
+          "donor_vs_fit_on_circular_error": [
+            12,
+            0,
+            0
+          ],
+          "predictor_vs_no_edit_on_circular_error": [
+            1,
+            0,
+            11
+          ]
+        },
+        "fixed": {
+          "donor_vs_fit_on_exact": [
+            11,
+            0,
+            1
+          ],
+          "donor_vs_fit_on_circular_error": [
+            7,
+            0,
+            5
+          ],
+          "predictor_vs_no_edit_on_circular_error": [
+            1,
+            0,
+            11
+          ]
+        }
+      }
+    }
+  },
+  "max_replay_error": 0.000179290771484375
+}
