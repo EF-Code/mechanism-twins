@@ -13,7 +13,12 @@ Mechanism Twins is a standalone project within [Applied Machine Hermeneutics](ht
 | [v0.7: Key/value audit](key-value-audit.md) | Why does a value-only edit fall short? | Exact shifts: 3.35% with keys only, 58.27% with values only, 99.99% jointly, and 51.66% when the mixed term was omitted. The joint replay is a positive control, not an algorithm identification. |
 | [v0.8: Joint Fourier edit](joint-fourier.md) | Can a compact Fourier edit recover the effect of coordinated key/value substitution? | At matched edit norms, Fourier beat interpolation (6.73% to 2.65% exact) but not donor-informed PCA (15.28% to 16.58%). Full substitution achieved 100%. |
 | [v0.9: Periodic-kernel comparison](periodic-kernel.md) | Does Fourier beat a tuned competitor with the same evidence and search budget? | At matched size, exact rates were 7.89% and 7.78%; the ordering reversed on additional offsets. Native Fourier produced more exact shifts but worse circular error. |
+| [v0.10: Fixed-scale audit](fixed-scale.md) | Do predictive edit directions differ at a fit-derived magnitude independent of either method? | Fourier increased exact primary hits (4.16% vs. 2.31% at half dose), but did not improve circular error. Actual donor directions reached 76.09% at full fixed dose versus 4.70% for Fourier. |
 
-## Open question
+## Synthesis
 
-Does Fourier retain an advantage when both methods use a fixed scale based on fit-token displacements rather than a scale jointly determined by the competitors? Separate edit size, edit direction and their downstream attention effects. Carry a no-edit baseline, full replay, and an explicit audit of target fit quality.
+**What the experiments support.** Equal behavioral scores can conceal different causes in designed controls. Labeled interventions add information beyond ordinary examples; their value and the benefit of neural predictors depend on the target and evidence budget. In the learned modular-addition transformers, jointly replaying an operand's keys and values reproduces natural replacement. The corresponding isolated effects do not capture the joint effect.
+
+**What the experiments do not support.** The Fourier representation shows directional information and sometimes wins on exact shifts. This advantage does not translate into consistently smaller circular error or reliable counterfactual control. Fit-derived scaling retains the gap to actual donor directions, and matched non-Fourier edits often perform similarly. None of these results establishes a unique learned circuit or shows that humans make better intervention decisions with the explanation.
+
+**Decision.** Close the compact-edit comparison. A new line of work should pose a different causal question, with independent task or architecture holdouts and an explicit evidence budget, rather than tune the compact edit repeatedly on similar grids.
