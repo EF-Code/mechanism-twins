@@ -1,0 +1,859 @@
+{
+  "protocol": "periodic-kernel-v0.9",
+  "targets": 12,
+  "pooled": {
+    "primary": {
+      "unchanged": {
+        "count": 8756,
+        "expected": 24,
+        "opposite": 23,
+        "unchanged": 8406,
+        "circular_error_total": 28184
+      },
+      "full_replay": {
+        "count": 8756,
+        "expected": 8406,
+        "opposite": 20,
+        "unchanged": 24,
+        "circular_error_total": 2284
+      },
+      "fourier_unmatched": {
+        "count": 8756,
+        "expected": 1080,
+        "opposite": 227,
+        "unchanged": 2628,
+        "circular_error_total": 38548
+      },
+      "kernel_unmatched": {
+        "count": 8756,
+        "expected": 677,
+        "opposite": 36,
+        "unchanged": 6747,
+        "circular_error_total": 26310
+      },
+      "fourier_025": {
+        "count": 8756,
+        "expected": 47,
+        "opposite": 29,
+        "unchanged": 7824,
+        "circular_error_total": 27602
+      },
+      "kernel_025": {
+        "count": 8756,
+        "expected": 48,
+        "opposite": 25,
+        "unchanged": 7833,
+        "circular_error_total": 27615
+      },
+      "fourier_050": {
+        "count": 8756,
+        "expected": 144,
+        "opposite": 36,
+        "unchanged": 7404,
+        "circular_error_total": 26976
+      },
+      "kernel_050": {
+        "count": 8756,
+        "expected": 145,
+        "opposite": 29,
+        "unchanged": 7412,
+        "circular_error_total": 26977
+      },
+      "fourier_100": {
+        "count": 8756,
+        "expected": 691,
+        "opposite": 49,
+        "unchanged": 6734,
+        "circular_error_total": 26295
+      },
+      "kernel_100": {
+        "count": 8756,
+        "expected": 681,
+        "opposite": 36,
+        "unchanged": 6762,
+        "circular_error_total": 26282
+      }
+    },
+    "extra_offsets": {
+      "unchanged": {
+        "count": 7416,
+        "expected": 5,
+        "opposite": 5,
+        "unchanged": 7195,
+        "circular_error_total": 22103
+      },
+      "full_replay": {
+        "count": 7416,
+        "expected": 7195,
+        "opposite": 11,
+        "unchanged": 5,
+        "circular_error_total": 1450
+      },
+      "fourier_unmatched": {
+        "count": 7416,
+        "expected": 575,
+        "opposite": 156,
+        "unchanged": 1875,
+        "circular_error_total": 37954
+      },
+      "kernel_unmatched": {
+        "count": 7416,
+        "expected": 305,
+        "opposite": 16,
+        "unchanged": 6158,
+        "circular_error_total": 21785
+      },
+      "fourier_025": {
+        "count": 7416,
+        "expected": 5,
+        "opposite": 6,
+        "unchanged": 6800,
+        "circular_error_total": 21743
+      },
+      "kernel_025": {
+        "count": 7416,
+        "expected": 5,
+        "opposite": 5,
+        "unchanged": 6808,
+        "circular_error_total": 21722
+      },
+      "fourier_050": {
+        "count": 7416,
+        "expected": 12,
+        "opposite": 9,
+        "unchanged": 6509,
+        "circular_error_total": 21502
+      },
+      "kernel_050": {
+        "count": 7416,
+        "expected": 12,
+        "opposite": 6,
+        "unchanged": 6511,
+        "circular_error_total": 21427
+      },
+      "fourier_100": {
+        "count": 7416,
+        "expected": 280,
+        "opposite": 14,
+        "unchanged": 6188,
+        "circular_error_total": 21688
+      },
+      "kernel_100": {
+        "count": 7416,
+        "expected": 304,
+        "opposite": 12,
+        "unchanged": 6169,
+        "circular_error_total": 21739
+      }
+    }
+  },
+  "pairs_fourier_win_tie_loss": {
+    "primary": {
+      "unmatched": {
+        "expected": [
+          12,
+          0,
+          0
+        ],
+        "circular_error_total": [
+          1,
+          0,
+          11
+        ]
+      },
+      "025": {
+        "expected": [
+          1,
+          10,
+          1
+        ],
+        "circular_error_total": [
+          3,
+          8,
+          1
+        ]
+      },
+      "050": {
+        "expected": [
+          1,
+          10,
+          1
+        ],
+        "circular_error_total": [
+          4,
+          4,
+          4
+        ]
+      },
+      "100": {
+        "expected": [
+          5,
+          4,
+          3
+        ],
+        "circular_error_total": [
+          4,
+          3,
+          5
+        ]
+      }
+    },
+    "extra_offsets": {
+      "unmatched": {
+        "expected": [
+          12,
+          0,
+          0
+        ],
+        "circular_error_total": [
+          1,
+          0,
+          11
+        ]
+      },
+      "025": {
+        "expected": [
+          1,
+          10,
+          1
+        ],
+        "circular_error_total": [
+          1,
+          8,
+          3
+        ]
+      },
+      "050": {
+        "expected": [
+          1,
+          9,
+          2
+        ],
+        "circular_error_total": [
+          3,
+          4,
+          5
+        ]
+      },
+      "100": {
+        "expected": [
+          0,
+          10,
+          2
+        ],
+        "circular_error_total": [
+          5,
+          3,
+          4
+        ]
+      }
+    }
+  },
+  "by_modulus": {
+    "23": {
+      "primary": {
+        "unchanged": {
+          "count": 2990,
+          "expected": 23,
+          "opposite": 22,
+          "unchanged": 2649,
+          "circular_error_total": 10876
+        },
+        "full_replay": {
+          "count": 2990,
+          "expected": 2649,
+          "opposite": 20,
+          "unchanged": 23,
+          "circular_error_total": 2222
+        },
+        "fourier_unmatched": {
+          "count": 2990,
+          "expected": 173,
+          "opposite": 114,
+          "unchanged": 597,
+          "circular_error_total": 15621
+        },
+        "kernel_unmatched": {
+          "count": 2990,
+          "expected": 31,
+          "opposite": 28,
+          "unchanged": 2404,
+          "circular_error_total": 11390
+        },
+        "fourier_025": {
+          "count": 2990,
+          "expected": 22,
+          "opposite": 26,
+          "unchanged": 2646,
+          "circular_error_total": 10897
+        },
+        "kernel_025": {
+          "count": 2990,
+          "expected": 24,
+          "opposite": 23,
+          "unchanged": 2642,
+          "circular_error_total": 10882
+        },
+        "fourier_050": {
+          "count": 2990,
+          "expected": 25,
+          "opposite": 25,
+          "unchanged": 2591,
+          "circular_error_total": 10958
+        },
+        "kernel_050": {
+          "count": 2990,
+          "expected": 25,
+          "opposite": 23,
+          "unchanged": 2592,
+          "circular_error_total": 10969
+        },
+        "fourier_100": {
+          "count": 2990,
+          "expected": 32,
+          "opposite": 28,
+          "unchanged": 2417,
+          "circular_error_total": 11399
+        },
+        "kernel_100": {
+          "count": 2990,
+          "expected": 31,
+          "opposite": 28,
+          "unchanged": 2416,
+          "circular_error_total": 11383
+        }
+      },
+      "extra_offsets": {
+        "unchanged": {
+          "count": 2208,
+          "expected": 5,
+          "opposite": 5,
+          "unchanged": 2003,
+          "circular_error_total": 7114
+        },
+        "full_replay": {
+          "count": 2208,
+          "expected": 2003,
+          "opposite": 11,
+          "unchanged": 5,
+          "circular_error_total": 1300
+        },
+        "fourier_unmatched": {
+          "count": 2208,
+          "expected": 92,
+          "opposite": 69,
+          "unchanged": 356,
+          "circular_error_total": 12051
+        },
+        "kernel_unmatched": {
+          "count": 2208,
+          "expected": 6,
+          "opposite": 8,
+          "unchanged": 1945,
+          "circular_error_total": 7302
+        },
+        "fourier_025": {
+          "count": 2208,
+          "expected": 4,
+          "opposite": 5,
+          "unchanged": 2003,
+          "circular_error_total": 7121
+        },
+        "kernel_025": {
+          "count": 2208,
+          "expected": 5,
+          "opposite": 5,
+          "unchanged": 2003,
+          "circular_error_total": 7106
+        },
+        "fourier_050": {
+          "count": 2208,
+          "expected": 4,
+          "opposite": 6,
+          "unchanged": 1989,
+          "circular_error_total": 7196
+        },
+        "kernel_050": {
+          "count": 2208,
+          "expected": 6,
+          "opposite": 5,
+          "unchanged": 1992,
+          "circular_error_total": 7125
+        },
+        "fourier_100": {
+          "count": 2208,
+          "expected": 6,
+          "opposite": 8,
+          "unchanged": 1934,
+          "circular_error_total": 7371
+        },
+        "kernel_100": {
+          "count": 2208,
+          "expected": 6,
+          "opposite": 8,
+          "unchanged": 1945,
+          "circular_error_total": 7302
+        }
+      }
+    },
+    "31": {
+      "primary": {
+        "unchanged": {
+          "count": 5766,
+          "expected": 1,
+          "opposite": 1,
+          "unchanged": 5757,
+          "circular_error_total": 17308
+        },
+        "full_replay": {
+          "count": 5766,
+          "expected": 5757,
+          "opposite": 0,
+          "unchanged": 1,
+          "circular_error_total": 62
+        },
+        "fourier_unmatched": {
+          "count": 5766,
+          "expected": 907,
+          "opposite": 113,
+          "unchanged": 2031,
+          "circular_error_total": 22927
+        },
+        "kernel_unmatched": {
+          "count": 5766,
+          "expected": 646,
+          "opposite": 8,
+          "unchanged": 4343,
+          "circular_error_total": 14920
+        },
+        "fourier_025": {
+          "count": 5766,
+          "expected": 25,
+          "opposite": 3,
+          "unchanged": 5178,
+          "circular_error_total": 16705
+        },
+        "kernel_025": {
+          "count": 5766,
+          "expected": 24,
+          "opposite": 2,
+          "unchanged": 5191,
+          "circular_error_total": 16733
+        },
+        "fourier_050": {
+          "count": 5766,
+          "expected": 119,
+          "opposite": 11,
+          "unchanged": 4813,
+          "circular_error_total": 16018
+        },
+        "kernel_050": {
+          "count": 5766,
+          "expected": 120,
+          "opposite": 6,
+          "unchanged": 4820,
+          "circular_error_total": 16008
+        },
+        "fourier_100": {
+          "count": 5766,
+          "expected": 659,
+          "opposite": 21,
+          "unchanged": 4317,
+          "circular_error_total": 14896
+        },
+        "kernel_100": {
+          "count": 5766,
+          "expected": 650,
+          "opposite": 8,
+          "unchanged": 4346,
+          "circular_error_total": 14899
+        }
+      },
+      "extra_offsets": {
+        "unchanged": {
+          "count": 5208,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 5192,
+          "circular_error_total": 14989
+        },
+        "full_replay": {
+          "count": 5208,
+          "expected": 5192,
+          "opposite": 0,
+          "unchanged": 0,
+          "circular_error_total": 150
+        },
+        "fourier_unmatched": {
+          "count": 5208,
+          "expected": 483,
+          "opposite": 87,
+          "unchanged": 1519,
+          "circular_error_total": 25903
+        },
+        "kernel_unmatched": {
+          "count": 5208,
+          "expected": 299,
+          "opposite": 8,
+          "unchanged": 4213,
+          "circular_error_total": 14483
+        },
+        "fourier_025": {
+          "count": 5208,
+          "expected": 1,
+          "opposite": 1,
+          "unchanged": 4797,
+          "circular_error_total": 14622
+        },
+        "kernel_025": {
+          "count": 5208,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 4805,
+          "circular_error_total": 14616
+        },
+        "fourier_050": {
+          "count": 5208,
+          "expected": 8,
+          "opposite": 3,
+          "unchanged": 4520,
+          "circular_error_total": 14306
+        },
+        "kernel_050": {
+          "count": 5208,
+          "expected": 6,
+          "opposite": 1,
+          "unchanged": 4519,
+          "circular_error_total": 14302
+        },
+        "fourier_100": {
+          "count": 5208,
+          "expected": 274,
+          "opposite": 6,
+          "unchanged": 4254,
+          "circular_error_total": 14317
+        },
+        "kernel_100": {
+          "count": 5208,
+          "expected": 298,
+          "opposite": 4,
+          "unchanged": 4224,
+          "circular_error_total": 14437
+        }
+      }
+    }
+  },
+  "by_seed": {
+    "733": {
+      "primary": {
+        "unchanged": {
+          "count": 4342,
+          "expected": 0,
+          "opposite": 1,
+          "unchanged": 4330,
+          "circular_error_total": 13063
+        },
+        "full_replay": {
+          "count": 4342,
+          "expected": 4330,
+          "opposite": 0,
+          "unchanged": 0,
+          "circular_error_total": 84
+        },
+        "fourier_unmatched": {
+          "count": 4342,
+          "expected": 112,
+          "opposite": 75,
+          "unchanged": 1994,
+          "circular_error_total": 20678
+        },
+        "kernel_unmatched": {
+          "count": 4342,
+          "expected": 7,
+          "opposite": 7,
+          "unchanged": 4214,
+          "circular_error_total": 13324
+        },
+        "fourier_025": {
+          "count": 4342,
+          "expected": 0,
+          "opposite": 1,
+          "unchanged": 4328,
+          "circular_error_total": 13067
+        },
+        "kernel_025": {
+          "count": 4342,
+          "expected": 0,
+          "opposite": 2,
+          "unchanged": 4324,
+          "circular_error_total": 13088
+        },
+        "fourier_050": {
+          "count": 4342,
+          "expected": 1,
+          "opposite": 3,
+          "unchanged": 4308,
+          "circular_error_total": 13128
+        },
+        "kernel_050": {
+          "count": 4342,
+          "expected": 1,
+          "opposite": 3,
+          "unchanged": 4301,
+          "circular_error_total": 13166
+        },
+        "fourier_100": {
+          "count": 4342,
+          "expected": 4,
+          "opposite": 7,
+          "unchanged": 4241,
+          "circular_error_total": 13291
+        },
+        "kernel_100": {
+          "count": 4342,
+          "expected": 7,
+          "opposite": 7,
+          "unchanged": 4217,
+          "circular_error_total": 13312
+        }
+      },
+      "extra_offsets": {
+        "unchanged": {
+          "count": 3862,
+          "expected": 0,
+          "opposite": 1,
+          "unchanged": 3857,
+          "circular_error_total": 11076
+        },
+        "full_replay": {
+          "count": 3862,
+          "expected": 3857,
+          "opposite": 0,
+          "unchanged": 0,
+          "circular_error_total": 29
+        },
+        "fourier_unmatched": {
+          "count": 3862,
+          "expected": 101,
+          "opposite": 107,
+          "unchanged": 1458,
+          "circular_error_total": 21100
+        },
+        "kernel_unmatched": {
+          "count": 3862,
+          "expected": 1,
+          "opposite": 6,
+          "unchanged": 3805,
+          "circular_error_total": 11224
+        },
+        "fourier_025": {
+          "count": 3862,
+          "expected": 0,
+          "opposite": 1,
+          "unchanged": 3856,
+          "circular_error_total": 11074
+        },
+        "kernel_025": {
+          "count": 3862,
+          "expected": 0,
+          "opposite": 1,
+          "unchanged": 3857,
+          "circular_error_total": 11076
+        },
+        "fourier_050": {
+          "count": 3862,
+          "expected": 0,
+          "opposite": 1,
+          "unchanged": 3850,
+          "circular_error_total": 11088
+        },
+        "kernel_050": {
+          "count": 3862,
+          "expected": 1,
+          "opposite": 1,
+          "unchanged": 3848,
+          "circular_error_total": 11081
+        },
+        "fourier_100": {
+          "count": 3862,
+          "expected": 1,
+          "opposite": 2,
+          "unchanged": 3823,
+          "circular_error_total": 11148
+        },
+        "kernel_100": {
+          "count": 3862,
+          "expected": 1,
+          "opposite": 2,
+          "unchanged": 3816,
+          "circular_error_total": 11181
+        }
+      }
+    },
+    "1429": {
+      "primary": {
+        "unchanged": {
+          "count": 4414,
+          "expected": 24,
+          "opposite": 22,
+          "unchanged": 4076,
+          "circular_error_total": 15121
+        },
+        "full_replay": {
+          "count": 4414,
+          "expected": 4076,
+          "opposite": 20,
+          "unchanged": 24,
+          "circular_error_total": 2200
+        },
+        "fourier_unmatched": {
+          "count": 4414,
+          "expected": 968,
+          "opposite": 152,
+          "unchanged": 634,
+          "circular_error_total": 17870
+        },
+        "kernel_unmatched": {
+          "count": 4414,
+          "expected": 670,
+          "opposite": 29,
+          "unchanged": 2533,
+          "circular_error_total": 12986
+        },
+        "fourier_025": {
+          "count": 4414,
+          "expected": 47,
+          "opposite": 28,
+          "unchanged": 3496,
+          "circular_error_total": 14535
+        },
+        "kernel_025": {
+          "count": 4414,
+          "expected": 48,
+          "opposite": 23,
+          "unchanged": 3509,
+          "circular_error_total": 14527
+        },
+        "fourier_050": {
+          "count": 4414,
+          "expected": 143,
+          "opposite": 33,
+          "unchanged": 3096,
+          "circular_error_total": 13848
+        },
+        "kernel_050": {
+          "count": 4414,
+          "expected": 144,
+          "opposite": 26,
+          "unchanged": 3111,
+          "circular_error_total": 13811
+        },
+        "fourier_100": {
+          "count": 4414,
+          "expected": 687,
+          "opposite": 42,
+          "unchanged": 2493,
+          "circular_error_total": 13004
+        },
+        "kernel_100": {
+          "count": 4414,
+          "expected": 674,
+          "opposite": 29,
+          "unchanged": 2545,
+          "circular_error_total": 12970
+        }
+      },
+      "extra_offsets": {
+        "unchanged": {
+          "count": 3554,
+          "expected": 5,
+          "opposite": 4,
+          "unchanged": 3338,
+          "circular_error_total": 11027
+        },
+        "full_replay": {
+          "count": 3554,
+          "expected": 3338,
+          "opposite": 11,
+          "unchanged": 5,
+          "circular_error_total": 1421
+        },
+        "fourier_unmatched": {
+          "count": 3554,
+          "expected": 474,
+          "opposite": 49,
+          "unchanged": 417,
+          "circular_error_total": 16854
+        },
+        "kernel_unmatched": {
+          "count": 3554,
+          "expected": 304,
+          "opposite": 10,
+          "unchanged": 2353,
+          "circular_error_total": 10561
+        },
+        "fourier_025": {
+          "count": 3554,
+          "expected": 5,
+          "opposite": 5,
+          "unchanged": 2944,
+          "circular_error_total": 10669
+        },
+        "kernel_025": {
+          "count": 3554,
+          "expected": 5,
+          "opposite": 4,
+          "unchanged": 2951,
+          "circular_error_total": 10646
+        },
+        "fourier_050": {
+          "count": 3554,
+          "expected": 12,
+          "opposite": 8,
+          "unchanged": 2659,
+          "circular_error_total": 10414
+        },
+        "kernel_050": {
+          "count": 3554,
+          "expected": 11,
+          "opposite": 5,
+          "unchanged": 2663,
+          "circular_error_total": 10346
+        },
+        "fourier_100": {
+          "count": 3554,
+          "expected": 279,
+          "opposite": 12,
+          "unchanged": 2365,
+          "circular_error_total": 10540
+        },
+        "kernel_100": {
+          "count": 3554,
+          "expected": 303,
+          "opposite": 10,
+          "unchanged": 2353,
+          "circular_error_total": 10558
+        }
+      }
+    }
+  },
+  "grid_accuracies": [
+    0.943289224952741,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.6502835538752363,
+    1.0,
+    0.8468809073724007,
+    1.0,
+    0.9864724245577523,
+    1.0
+  ],
+  "max_replay_error": 7.82012939453125e-05,
+  "validation_mse": {
+    "fourier": 1.1804224287951735,
+    "kernel": 1.0955031026762627
+  }
+}
