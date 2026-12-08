@@ -1,0 +1,1563 @@
+{
+  "protocol": "context-conditioned-v0.13",
+  "target_count": 12,
+  "perfect_count": 12,
+  "pooled": {
+    "double_held": {
+      "unchanged": {
+        "count": 1428,
+        "expected": 0,
+        "opposite": 0,
+        "unchanged": 1428,
+        "circular_error_total": 4076,
+        "improved": 0,
+        "harmed": 0,
+        "edited": 0
+      },
+      "full_replay": {
+        "count": 1428,
+        "expected": 1428,
+        "opposite": 0,
+        "unchanged": 0,
+        "circular_error_total": 0,
+        "improved": 1428,
+        "harmed": 0,
+        "edited": 1428
+      },
+      "activation_ls_fixed": {
+        "count": 1428,
+        "expected": 71,
+        "opposite": 33,
+        "unchanged": 308,
+        "circular_error_total": 8897,
+        "improved": 210,
+        "harmed": 881,
+        "edited": 1428
+      },
+      "activation_ls_tuned": {
+        "count": 1428,
+        "expected": 0,
+        "opposite": 0,
+        "unchanged": 1418,
+        "circular_error_total": 4058,
+        "improved": 9,
+        "harmed": 1,
+        "edited": 196
+      },
+      "shared_fixed": {
+        "count": 1428,
+        "expected": 95,
+        "opposite": 40,
+        "unchanged": 255,
+        "circular_error_total": 9096,
+        "improved": 223,
+        "harmed": 907,
+        "edited": 1428
+      },
+      "shared_tuned": {
+        "count": 1428,
+        "expected": 0,
+        "opposite": 0,
+        "unchanged": 1425,
+        "circular_error_total": 4083,
+        "improved": 1,
+        "harmed": 2,
+        "edited": 60
+      },
+      "context_fixed": {
+        "count": 1428,
+        "expected": 96,
+        "opposite": 33,
+        "unchanged": 268,
+        "circular_error_total": 8584,
+        "improved": 247,
+        "harmed": 875,
+        "edited": 1428
+      },
+      "context_tuned": {
+        "count": 1428,
+        "expected": 0,
+        "opposite": 0,
+        "unchanged": 1428,
+        "circular_error_total": 4076,
+        "improved": 0,
+        "harmed": 0,
+        "edited": 64
+      },
+      "shuffled_fixed": {
+        "count": 1428,
+        "expected": 81,
+        "opposite": 43,
+        "unchanged": 257,
+        "circular_error_total": 8896,
+        "improved": 226,
+        "harmed": 900,
+        "edited": 1428
+      },
+      "shuffled_tuned": {
+        "count": 1428,
+        "expected": 0,
+        "opposite": 0,
+        "unchanged": 1427,
+        "circular_error_total": 4076,
+        "improved": 0,
+        "harmed": 0,
+        "edited": 112
+      },
+      "context_scrambled_test_fixed": {
+        "count": 1428,
+        "expected": 96,
+        "opposite": 36,
+        "unchanged": 276,
+        "circular_error_total": 8747,
+        "improved": 225,
+        "harmed": 887,
+        "edited": 1428
+      }
+    },
+    "familiar_context": {
+      "unchanged": {
+        "count": 2654,
+        "expected": 0,
+        "opposite": 0,
+        "unchanged": 2654,
+        "circular_error_total": 7574,
+        "improved": 0,
+        "harmed": 0,
+        "edited": 0
+      },
+      "full_replay": {
+        "count": 2654,
+        "expected": 2654,
+        "opposite": 0,
+        "unchanged": 0,
+        "circular_error_total": 0,
+        "improved": 2654,
+        "harmed": 0,
+        "edited": 2654
+      },
+      "activation_ls_fixed": {
+        "count": 2654,
+        "expected": 118,
+        "opposite": 67,
+        "unchanged": 611,
+        "circular_error_total": 16484,
+        "improved": 348,
+        "harmed": 1641,
+        "edited": 2654
+      },
+      "activation_ls_tuned": {
+        "count": 2654,
+        "expected": 2,
+        "opposite": 0,
+        "unchanged": 2631,
+        "circular_error_total": 7566,
+        "improved": 13,
+        "harmed": 7,
+        "edited": 362
+      },
+      "shared_fixed": {
+        "count": 2654,
+        "expected": 134,
+        "opposite": 73,
+        "unchanged": 489,
+        "circular_error_total": 17189,
+        "improved": 367,
+        "harmed": 1719,
+        "edited": 2654
+      },
+      "shared_tuned": {
+        "count": 2654,
+        "expected": 1,
+        "opposite": 0,
+        "unchanged": 2647,
+        "circular_error_total": 7584,
+        "improved": 4,
+        "harmed": 3,
+        "edited": 110
+      },
+      "context_fixed": {
+        "count": 2654,
+        "expected": 149,
+        "opposite": 88,
+        "unchanged": 503,
+        "circular_error_total": 16812,
+        "improved": 400,
+        "harmed": 1659,
+        "edited": 2654
+      },
+      "context_tuned": {
+        "count": 2654,
+        "expected": 0,
+        "opposite": 0,
+        "unchanged": 2654,
+        "circular_error_total": 7574,
+        "improved": 0,
+        "harmed": 0,
+        "edited": 120
+      },
+      "shuffled_fixed": {
+        "count": 2654,
+        "expected": 149,
+        "opposite": 76,
+        "unchanged": 531,
+        "circular_error_total": 16750,
+        "improved": 383,
+        "harmed": 1640,
+        "edited": 2654
+      },
+      "shuffled_tuned": {
+        "count": 2654,
+        "expected": 0,
+        "opposite": 0,
+        "unchanged": 2649,
+        "circular_error_total": 7585,
+        "improved": 0,
+        "harmed": 2,
+        "edited": 208
+      },
+      "context_scrambled_test_fixed": {
+        "count": 2654,
+        "expected": 128,
+        "opposite": 96,
+        "unchanged": 513,
+        "circular_error_total": 17070,
+        "improved": 370,
+        "harmed": 1681,
+        "edited": 2654
+      }
+    }
+  },
+  "by_seed": {
+    "5501": {
+      "double_held": {
+        "unchanged": {
+          "count": 748,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 748,
+          "circular_error_total": 2204,
+          "improved": 0,
+          "harmed": 0,
+          "edited": 0
+        },
+        "full_replay": {
+          "count": 748,
+          "expected": 748,
+          "opposite": 0,
+          "unchanged": 0,
+          "circular_error_total": 0,
+          "improved": 748,
+          "harmed": 0,
+          "edited": 748
+        },
+        "activation_ls_fixed": {
+          "count": 748,
+          "expected": 43,
+          "opposite": 13,
+          "unchanged": 147,
+          "circular_error_total": 4620,
+          "improved": 131,
+          "harmed": 452,
+          "edited": 748
+        },
+        "activation_ls_tuned": {
+          "count": 748,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 738,
+          "circular_error_total": 2186,
+          "improved": 9,
+          "harmed": 1,
+          "edited": 136
+        },
+        "shared_fixed": {
+          "count": 748,
+          "expected": 58,
+          "opposite": 20,
+          "unchanged": 128,
+          "circular_error_total": 4530,
+          "improved": 136,
+          "harmed": 461,
+          "edited": 748
+        },
+        "shared_tuned": {
+          "count": 748,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 748,
+          "circular_error_total": 2204,
+          "improved": 0,
+          "harmed": 0,
+          "edited": 0
+        },
+        "context_fixed": {
+          "count": 748,
+          "expected": 53,
+          "opposite": 12,
+          "unchanged": 132,
+          "circular_error_total": 4419,
+          "improved": 145,
+          "harmed": 453,
+          "edited": 748
+        },
+        "context_tuned": {
+          "count": 748,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 748,
+          "circular_error_total": 2204,
+          "improved": 0,
+          "harmed": 0,
+          "edited": 64
+        },
+        "shuffled_fixed": {
+          "count": 748,
+          "expected": 45,
+          "opposite": 25,
+          "unchanged": 129,
+          "circular_error_total": 4522,
+          "improved": 130,
+          "harmed": 470,
+          "edited": 748
+        },
+        "shuffled_tuned": {
+          "count": 748,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 747,
+          "circular_error_total": 2204,
+          "improved": 0,
+          "harmed": 0,
+          "edited": 112
+        },
+        "context_scrambled_test_fixed": {
+          "count": 748,
+          "expected": 55,
+          "opposite": 19,
+          "unchanged": 140,
+          "circular_error_total": 4441,
+          "improved": 131,
+          "harmed": 453,
+          "edited": 748
+        }
+      },
+      "familiar_context": {
+        "unchanged": {
+          "count": 1390,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 1390,
+          "circular_error_total": 4098,
+          "improved": 0,
+          "harmed": 0,
+          "edited": 0
+        },
+        "full_replay": {
+          "count": 1390,
+          "expected": 1390,
+          "opposite": 0,
+          "unchanged": 0,
+          "circular_error_total": 0,
+          "improved": 1390,
+          "harmed": 0,
+          "edited": 1390
+        },
+        "activation_ls_fixed": {
+          "count": 1390,
+          "expected": 81,
+          "opposite": 24,
+          "unchanged": 283,
+          "circular_error_total": 8606,
+          "improved": 223,
+          "harmed": 845,
+          "edited": 1390
+        },
+        "activation_ls_tuned": {
+          "count": 1390,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 1371,
+          "circular_error_total": 4089,
+          "improved": 10,
+          "harmed": 6,
+          "edited": 252
+        },
+        "shared_fixed": {
+          "count": 1390,
+          "expected": 94,
+          "opposite": 27,
+          "unchanged": 240,
+          "circular_error_total": 8690,
+          "improved": 227,
+          "harmed": 878,
+          "edited": 1390
+        },
+        "shared_tuned": {
+          "count": 1390,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 1390,
+          "circular_error_total": 4098,
+          "improved": 0,
+          "harmed": 0,
+          "edited": 0
+        },
+        "context_fixed": {
+          "count": 1390,
+          "expected": 90,
+          "opposite": 33,
+          "unchanged": 238,
+          "circular_error_total": 8713,
+          "improved": 242,
+          "harmed": 855,
+          "edited": 1390
+        },
+        "context_tuned": {
+          "count": 1390,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 1390,
+          "circular_error_total": 4098,
+          "improved": 0,
+          "harmed": 0,
+          "edited": 120
+        },
+        "shuffled_fixed": {
+          "count": 1390,
+          "expected": 91,
+          "opposite": 36,
+          "unchanged": 234,
+          "circular_error_total": 8523,
+          "improved": 239,
+          "harmed": 861,
+          "edited": 1390
+        },
+        "shuffled_tuned": {
+          "count": 1390,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 1385,
+          "circular_error_total": 4109,
+          "improved": 0,
+          "harmed": 2,
+          "edited": 208
+        },
+        "context_scrambled_test_fixed": {
+          "count": 1390,
+          "expected": 76,
+          "opposite": 39,
+          "unchanged": 238,
+          "circular_error_total": 8795,
+          "improved": 223,
+          "harmed": 874,
+          "edited": 1390
+        }
+      }
+    },
+    "6211": {
+      "double_held": {
+        "unchanged": {
+          "count": 680,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 680,
+          "circular_error_total": 1872,
+          "improved": 0,
+          "harmed": 0,
+          "edited": 0
+        },
+        "full_replay": {
+          "count": 680,
+          "expected": 680,
+          "opposite": 0,
+          "unchanged": 0,
+          "circular_error_total": 0,
+          "improved": 680,
+          "harmed": 0,
+          "edited": 680
+        },
+        "activation_ls_fixed": {
+          "count": 680,
+          "expected": 28,
+          "opposite": 20,
+          "unchanged": 161,
+          "circular_error_total": 4277,
+          "improved": 79,
+          "harmed": 429,
+          "edited": 680
+        },
+        "activation_ls_tuned": {
+          "count": 680,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 680,
+          "circular_error_total": 1872,
+          "improved": 0,
+          "harmed": 0,
+          "edited": 60
+        },
+        "shared_fixed": {
+          "count": 680,
+          "expected": 37,
+          "opposite": 20,
+          "unchanged": 127,
+          "circular_error_total": 4566,
+          "improved": 87,
+          "harmed": 446,
+          "edited": 680
+        },
+        "shared_tuned": {
+          "count": 680,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 677,
+          "circular_error_total": 1879,
+          "improved": 1,
+          "harmed": 2,
+          "edited": 60
+        },
+        "context_fixed": {
+          "count": 680,
+          "expected": 43,
+          "opposite": 21,
+          "unchanged": 136,
+          "circular_error_total": 4165,
+          "improved": 102,
+          "harmed": 422,
+          "edited": 680
+        },
+        "context_tuned": {
+          "count": 680,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 680,
+          "circular_error_total": 1872,
+          "improved": 0,
+          "harmed": 0,
+          "edited": 0
+        },
+        "shuffled_fixed": {
+          "count": 680,
+          "expected": 36,
+          "opposite": 18,
+          "unchanged": 128,
+          "circular_error_total": 4374,
+          "improved": 96,
+          "harmed": 430,
+          "edited": 680
+        },
+        "shuffled_tuned": {
+          "count": 680,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 680,
+          "circular_error_total": 1872,
+          "improved": 0,
+          "harmed": 0,
+          "edited": 0
+        },
+        "context_scrambled_test_fixed": {
+          "count": 680,
+          "expected": 41,
+          "opposite": 17,
+          "unchanged": 136,
+          "circular_error_total": 4306,
+          "improved": 94,
+          "harmed": 434,
+          "edited": 680
+        }
+      },
+      "familiar_context": {
+        "unchanged": {
+          "count": 1264,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 1264,
+          "circular_error_total": 3476,
+          "improved": 0,
+          "harmed": 0,
+          "edited": 0
+        },
+        "full_replay": {
+          "count": 1264,
+          "expected": 1264,
+          "opposite": 0,
+          "unchanged": 0,
+          "circular_error_total": 0,
+          "improved": 1264,
+          "harmed": 0,
+          "edited": 1264
+        },
+        "activation_ls_fixed": {
+          "count": 1264,
+          "expected": 37,
+          "opposite": 43,
+          "unchanged": 328,
+          "circular_error_total": 7878,
+          "improved": 125,
+          "harmed": 796,
+          "edited": 1264
+        },
+        "activation_ls_tuned": {
+          "count": 1264,
+          "expected": 2,
+          "opposite": 0,
+          "unchanged": 1260,
+          "circular_error_total": 3477,
+          "improved": 3,
+          "harmed": 1,
+          "edited": 110
+        },
+        "shared_fixed": {
+          "count": 1264,
+          "expected": 40,
+          "opposite": 46,
+          "unchanged": 249,
+          "circular_error_total": 8499,
+          "improved": 140,
+          "harmed": 841,
+          "edited": 1264
+        },
+        "shared_tuned": {
+          "count": 1264,
+          "expected": 1,
+          "opposite": 0,
+          "unchanged": 1257,
+          "circular_error_total": 3486,
+          "improved": 4,
+          "harmed": 3,
+          "edited": 110
+        },
+        "context_fixed": {
+          "count": 1264,
+          "expected": 59,
+          "opposite": 55,
+          "unchanged": 265,
+          "circular_error_total": 8099,
+          "improved": 158,
+          "harmed": 804,
+          "edited": 1264
+        },
+        "context_tuned": {
+          "count": 1264,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 1264,
+          "circular_error_total": 3476,
+          "improved": 0,
+          "harmed": 0,
+          "edited": 0
+        },
+        "shuffled_fixed": {
+          "count": 1264,
+          "expected": 58,
+          "opposite": 40,
+          "unchanged": 297,
+          "circular_error_total": 8227,
+          "improved": 144,
+          "harmed": 779,
+          "edited": 1264
+        },
+        "shuffled_tuned": {
+          "count": 1264,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 1264,
+          "circular_error_total": 3476,
+          "improved": 0,
+          "harmed": 0,
+          "edited": 0
+        },
+        "context_scrambled_test_fixed": {
+          "count": 1264,
+          "expected": 52,
+          "opposite": 57,
+          "unchanged": 275,
+          "circular_error_total": 8275,
+          "improved": 147,
+          "harmed": 807,
+          "edited": 1264
+        }
+      }
+    }
+  },
+  "by_modulus": {
+    "23": {
+      "double_held": {
+        "unchanged": {
+          "count": 564,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 564,
+          "circular_error_total": 1644,
+          "improved": 0,
+          "harmed": 0,
+          "edited": 0
+        },
+        "full_replay": {
+          "count": 564,
+          "expected": 564,
+          "opposite": 0,
+          "unchanged": 0,
+          "circular_error_total": 0,
+          "improved": 564,
+          "harmed": 0,
+          "edited": 564
+        },
+        "activation_ls_fixed": {
+          "count": 564,
+          "expected": 26,
+          "opposite": 7,
+          "unchanged": 149,
+          "circular_error_total": 2871,
+          "improved": 96,
+          "harmed": 300,
+          "edited": 564
+        },
+        "activation_ls_tuned": {
+          "count": 564,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 561,
+          "circular_error_total": 1633,
+          "improved": 3,
+          "harmed": 0,
+          "edited": 132
+        },
+        "shared_fixed": {
+          "count": 564,
+          "expected": 34,
+          "opposite": 15,
+          "unchanged": 119,
+          "circular_error_total": 2884,
+          "improved": 100,
+          "harmed": 322,
+          "edited": 564
+        },
+        "shared_tuned": {
+          "count": 564,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 561,
+          "circular_error_total": 1651,
+          "improved": 1,
+          "harmed": 2,
+          "edited": 60
+        },
+        "context_fixed": {
+          "count": 564,
+          "expected": 35,
+          "opposite": 10,
+          "unchanged": 127,
+          "circular_error_total": 2810,
+          "improved": 105,
+          "harmed": 314,
+          "edited": 564
+        },
+        "context_tuned": {
+          "count": 564,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 564,
+          "circular_error_total": 1644,
+          "improved": 0,
+          "harmed": 0,
+          "edited": 0
+        },
+        "shuffled_fixed": {
+          "count": 564,
+          "expected": 33,
+          "opposite": 19,
+          "unchanged": 124,
+          "circular_error_total": 2854,
+          "improved": 101,
+          "harmed": 317,
+          "edited": 564
+        },
+        "shuffled_tuned": {
+          "count": 564,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 563,
+          "circular_error_total": 1644,
+          "improved": 0,
+          "harmed": 0,
+          "edited": 48
+        },
+        "context_scrambled_test_fixed": {
+          "count": 564,
+          "expected": 34,
+          "opposite": 12,
+          "unchanged": 132,
+          "circular_error_total": 2832,
+          "improved": 96,
+          "harmed": 317,
+          "edited": 564
+        }
+      },
+      "familiar_context": {
+        "unchanged": {
+          "count": 1034,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 1034,
+          "circular_error_total": 3014,
+          "improved": 0,
+          "harmed": 0,
+          "edited": 0
+        },
+        "full_replay": {
+          "count": 1034,
+          "expected": 1034,
+          "opposite": 0,
+          "unchanged": 0,
+          "circular_error_total": 0,
+          "improved": 1034,
+          "harmed": 0,
+          "edited": 1034
+        },
+        "activation_ls_fixed": {
+          "count": 1034,
+          "expected": 33,
+          "opposite": 20,
+          "unchanged": 290,
+          "circular_error_total": 5279,
+          "improved": 145,
+          "harmed": 561,
+          "edited": 1034
+        },
+        "activation_ls_tuned": {
+          "count": 1034,
+          "expected": 2,
+          "opposite": 0,
+          "unchanged": 1017,
+          "circular_error_total": 3017,
+          "improved": 9,
+          "harmed": 6,
+          "edited": 242
+        },
+        "shared_fixed": {
+          "count": 1034,
+          "expected": 42,
+          "opposite": 19,
+          "unchanged": 224,
+          "circular_error_total": 5717,
+          "improved": 148,
+          "harmed": 618,
+          "edited": 1034
+        },
+        "shared_tuned": {
+          "count": 1034,
+          "expected": 1,
+          "opposite": 0,
+          "unchanged": 1027,
+          "circular_error_total": 3024,
+          "improved": 4,
+          "harmed": 3,
+          "edited": 110
+        },
+        "context_fixed": {
+          "count": 1034,
+          "expected": 55,
+          "opposite": 27,
+          "unchanged": 242,
+          "circular_error_total": 5398,
+          "improved": 167,
+          "harmed": 579,
+          "edited": 1034
+        },
+        "context_tuned": {
+          "count": 1034,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 1034,
+          "circular_error_total": 3014,
+          "improved": 0,
+          "harmed": 0,
+          "edited": 0
+        },
+        "shuffled_fixed": {
+          "count": 1034,
+          "expected": 45,
+          "opposite": 25,
+          "unchanged": 253,
+          "circular_error_total": 5467,
+          "improved": 142,
+          "harmed": 581,
+          "edited": 1034
+        },
+        "shuffled_tuned": {
+          "count": 1034,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 1030,
+          "circular_error_total": 3025,
+          "improved": 0,
+          "harmed": 2,
+          "edited": 88
+        },
+        "context_scrambled_test_fixed": {
+          "count": 1034,
+          "expected": 44,
+          "opposite": 35,
+          "unchanged": 232,
+          "circular_error_total": 5616,
+          "improved": 156,
+          "harmed": 597,
+          "edited": 1034
+        }
+      }
+    },
+    "31": {
+      "double_held": {
+        "unchanged": {
+          "count": 864,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 864,
+          "circular_error_total": 2432,
+          "improved": 0,
+          "harmed": 0,
+          "edited": 0
+        },
+        "full_replay": {
+          "count": 864,
+          "expected": 864,
+          "opposite": 0,
+          "unchanged": 0,
+          "circular_error_total": 0,
+          "improved": 864,
+          "harmed": 0,
+          "edited": 864
+        },
+        "activation_ls_fixed": {
+          "count": 864,
+          "expected": 45,
+          "opposite": 26,
+          "unchanged": 159,
+          "circular_error_total": 6026,
+          "improved": 114,
+          "harmed": 581,
+          "edited": 864
+        },
+        "activation_ls_tuned": {
+          "count": 864,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 857,
+          "circular_error_total": 2425,
+          "improved": 6,
+          "harmed": 1,
+          "edited": 64
+        },
+        "shared_fixed": {
+          "count": 864,
+          "expected": 61,
+          "opposite": 25,
+          "unchanged": 136,
+          "circular_error_total": 6212,
+          "improved": 123,
+          "harmed": 585,
+          "edited": 864
+        },
+        "shared_tuned": {
+          "count": 864,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 864,
+          "circular_error_total": 2432,
+          "improved": 0,
+          "harmed": 0,
+          "edited": 0
+        },
+        "context_fixed": {
+          "count": 864,
+          "expected": 61,
+          "opposite": 23,
+          "unchanged": 141,
+          "circular_error_total": 5774,
+          "improved": 142,
+          "harmed": 561,
+          "edited": 864
+        },
+        "context_tuned": {
+          "count": 864,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 864,
+          "circular_error_total": 2432,
+          "improved": 0,
+          "harmed": 0,
+          "edited": 64
+        },
+        "shuffled_fixed": {
+          "count": 864,
+          "expected": 48,
+          "opposite": 24,
+          "unchanged": 133,
+          "circular_error_total": 6042,
+          "improved": 125,
+          "harmed": 583,
+          "edited": 864
+        },
+        "shuffled_tuned": {
+          "count": 864,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 864,
+          "circular_error_total": 2432,
+          "improved": 0,
+          "harmed": 0,
+          "edited": 64
+        },
+        "context_scrambled_test_fixed": {
+          "count": 864,
+          "expected": 62,
+          "opposite": 24,
+          "unchanged": 144,
+          "circular_error_total": 5915,
+          "improved": 129,
+          "harmed": 570,
+          "edited": 864
+        }
+      },
+      "familiar_context": {
+        "unchanged": {
+          "count": 1620,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 1620,
+          "circular_error_total": 4560,
+          "improved": 0,
+          "harmed": 0,
+          "edited": 0
+        },
+        "full_replay": {
+          "count": 1620,
+          "expected": 1620,
+          "opposite": 0,
+          "unchanged": 0,
+          "circular_error_total": 0,
+          "improved": 1620,
+          "harmed": 0,
+          "edited": 1620
+        },
+        "activation_ls_fixed": {
+          "count": 1620,
+          "expected": 85,
+          "opposite": 47,
+          "unchanged": 321,
+          "circular_error_total": 11205,
+          "improved": 203,
+          "harmed": 1080,
+          "edited": 1620
+        },
+        "activation_ls_tuned": {
+          "count": 1620,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 1614,
+          "circular_error_total": 4549,
+          "improved": 4,
+          "harmed": 1,
+          "edited": 120
+        },
+        "shared_fixed": {
+          "count": 1620,
+          "expected": 92,
+          "opposite": 54,
+          "unchanged": 265,
+          "circular_error_total": 11472,
+          "improved": 219,
+          "harmed": 1101,
+          "edited": 1620
+        },
+        "shared_tuned": {
+          "count": 1620,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 1620,
+          "circular_error_total": 4560,
+          "improved": 0,
+          "harmed": 0,
+          "edited": 0
+        },
+        "context_fixed": {
+          "count": 1620,
+          "expected": 94,
+          "opposite": 61,
+          "unchanged": 261,
+          "circular_error_total": 11414,
+          "improved": 233,
+          "harmed": 1080,
+          "edited": 1620
+        },
+        "context_tuned": {
+          "count": 1620,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 1620,
+          "circular_error_total": 4560,
+          "improved": 0,
+          "harmed": 0,
+          "edited": 120
+        },
+        "shuffled_fixed": {
+          "count": 1620,
+          "expected": 104,
+          "opposite": 51,
+          "unchanged": 278,
+          "circular_error_total": 11283,
+          "improved": 241,
+          "harmed": 1059,
+          "edited": 1620
+        },
+        "shuffled_tuned": {
+          "count": 1620,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 1619,
+          "circular_error_total": 4560,
+          "improved": 0,
+          "harmed": 0,
+          "edited": 120
+        },
+        "context_scrambled_test_fixed": {
+          "count": 1620,
+          "expected": 84,
+          "opposite": 61,
+          "unchanged": 281,
+          "circular_error_total": 11454,
+          "improved": 214,
+          "harmed": 1084,
+          "edited": 1620
+        }
+      }
+    }
+  },
+  "perfect_grid": {
+    "double_held": {
+      "unchanged": {
+        "count": 1428,
+        "expected": 0,
+        "opposite": 0,
+        "unchanged": 1428,
+        "circular_error_total": 4076,
+        "improved": 0,
+        "harmed": 0,
+        "edited": 0
+      },
+      "full_replay": {
+        "count": 1428,
+        "expected": 1428,
+        "opposite": 0,
+        "unchanged": 0,
+        "circular_error_total": 0,
+        "improved": 1428,
+        "harmed": 0,
+        "edited": 1428
+      },
+      "activation_ls_fixed": {
+        "count": 1428,
+        "expected": 71,
+        "opposite": 33,
+        "unchanged": 308,
+        "circular_error_total": 8897,
+        "improved": 210,
+        "harmed": 881,
+        "edited": 1428
+      },
+      "activation_ls_tuned": {
+        "count": 1428,
+        "expected": 0,
+        "opposite": 0,
+        "unchanged": 1418,
+        "circular_error_total": 4058,
+        "improved": 9,
+        "harmed": 1,
+        "edited": 196
+      },
+      "shared_fixed": {
+        "count": 1428,
+        "expected": 95,
+        "opposite": 40,
+        "unchanged": 255,
+        "circular_error_total": 9096,
+        "improved": 223,
+        "harmed": 907,
+        "edited": 1428
+      },
+      "shared_tuned": {
+        "count": 1428,
+        "expected": 0,
+        "opposite": 0,
+        "unchanged": 1425,
+        "circular_error_total": 4083,
+        "improved": 1,
+        "harmed": 2,
+        "edited": 60
+      },
+      "context_fixed": {
+        "count": 1428,
+        "expected": 96,
+        "opposite": 33,
+        "unchanged": 268,
+        "circular_error_total": 8584,
+        "improved": 247,
+        "harmed": 875,
+        "edited": 1428
+      },
+      "context_tuned": {
+        "count": 1428,
+        "expected": 0,
+        "opposite": 0,
+        "unchanged": 1428,
+        "circular_error_total": 4076,
+        "improved": 0,
+        "harmed": 0,
+        "edited": 64
+      },
+      "shuffled_fixed": {
+        "count": 1428,
+        "expected": 81,
+        "opposite": 43,
+        "unchanged": 257,
+        "circular_error_total": 8896,
+        "improved": 226,
+        "harmed": 900,
+        "edited": 1428
+      },
+      "shuffled_tuned": {
+        "count": 1428,
+        "expected": 0,
+        "opposite": 0,
+        "unchanged": 1427,
+        "circular_error_total": 4076,
+        "improved": 0,
+        "harmed": 0,
+        "edited": 112
+      },
+      "context_scrambled_test_fixed": {
+        "count": 1428,
+        "expected": 96,
+        "opposite": 36,
+        "unchanged": 276,
+        "circular_error_total": 8747,
+        "improved": 225,
+        "harmed": 887,
+        "edited": 1428
+      }
+    },
+    "familiar_context": {
+      "unchanged": {
+        "count": 2654,
+        "expected": 0,
+        "opposite": 0,
+        "unchanged": 2654,
+        "circular_error_total": 7574,
+        "improved": 0,
+        "harmed": 0,
+        "edited": 0
+      },
+      "full_replay": {
+        "count": 2654,
+        "expected": 2654,
+        "opposite": 0,
+        "unchanged": 0,
+        "circular_error_total": 0,
+        "improved": 2654,
+        "harmed": 0,
+        "edited": 2654
+      },
+      "activation_ls_fixed": {
+        "count": 2654,
+        "expected": 118,
+        "opposite": 67,
+        "unchanged": 611,
+        "circular_error_total": 16484,
+        "improved": 348,
+        "harmed": 1641,
+        "edited": 2654
+      },
+      "activation_ls_tuned": {
+        "count": 2654,
+        "expected": 2,
+        "opposite": 0,
+        "unchanged": 2631,
+        "circular_error_total": 7566,
+        "improved": 13,
+        "harmed": 7,
+        "edited": 362
+      },
+      "shared_fixed": {
+        "count": 2654,
+        "expected": 134,
+        "opposite": 73,
+        "unchanged": 489,
+        "circular_error_total": 17189,
+        "improved": 367,
+        "harmed": 1719,
+        "edited": 2654
+      },
+      "shared_tuned": {
+        "count": 2654,
+        "expected": 1,
+        "opposite": 0,
+        "unchanged": 2647,
+        "circular_error_total": 7584,
+        "improved": 4,
+        "harmed": 3,
+        "edited": 110
+      },
+      "context_fixed": {
+        "count": 2654,
+        "expected": 149,
+        "opposite": 88,
+        "unchanged": 503,
+        "circular_error_total": 16812,
+        "improved": 400,
+        "harmed": 1659,
+        "edited": 2654
+      },
+      "context_tuned": {
+        "count": 2654,
+        "expected": 0,
+        "opposite": 0,
+        "unchanged": 2654,
+        "circular_error_total": 7574,
+        "improved": 0,
+        "harmed": 0,
+        "edited": 120
+      },
+      "shuffled_fixed": {
+        "count": 2654,
+        "expected": 149,
+        "opposite": 76,
+        "unchanged": 531,
+        "circular_error_total": 16750,
+        "improved": 383,
+        "harmed": 1640,
+        "edited": 2654
+      },
+      "shuffled_tuned": {
+        "count": 2654,
+        "expected": 0,
+        "opposite": 0,
+        "unchanged": 2649,
+        "circular_error_total": 7585,
+        "improved": 0,
+        "harmed": 2,
+        "edited": 208
+      },
+      "context_scrambled_test_fixed": {
+        "count": 2654,
+        "expected": 128,
+        "opposite": 96,
+        "unchanged": 513,
+        "circular_error_total": 17070,
+        "improved": 370,
+        "harmed": 1681,
+        "edited": 2654
+      }
+    }
+  },
+  "paired_wins_ties_losses": {
+    "double_held": {
+      "context_fixed__shared_fixed": {
+        "expected": [
+          8,
+          0,
+          4
+        ],
+        "circular_error_total": [
+          9,
+          0,
+          3
+        ]
+      },
+      "context_fixed__shuffled_fixed": {
+        "expected": [
+          7,
+          0,
+          5
+        ],
+        "circular_error_total": [
+          7,
+          0,
+          5
+        ]
+      },
+      "context_fixed__unchanged": {
+        "expected": [
+          11,
+          1,
+          0
+        ],
+        "circular_error_total": [
+          0,
+          0,
+          12
+        ]
+      },
+      "context_fixed__context_scrambled_test_fixed": {
+        "expected": [
+          4,
+          4,
+          4
+        ],
+        "circular_error_total": [
+          6,
+          0,
+          6
+        ]
+      },
+      "context_tuned__shared_tuned": {
+        "expected": [
+          0,
+          12,
+          0
+        ],
+        "circular_error_total": [
+          1,
+          11,
+          0
+        ]
+      },
+      "context_tuned__shuffled_tuned": {
+        "expected": [
+          0,
+          12,
+          0
+        ],
+        "circular_error_total": [
+          0,
+          12,
+          0
+        ]
+      },
+      "context_tuned__unchanged": {
+        "expected": [
+          0,
+          12,
+          0
+        ],
+        "circular_error_total": [
+          0,
+          12,
+          0
+        ]
+      }
+    },
+    "familiar_context": {
+      "context_fixed__shared_fixed": {
+        "expected": [
+          7,
+          1,
+          4
+        ],
+        "circular_error_total": [
+          8,
+          0,
+          4
+        ]
+      },
+      "context_fixed__shuffled_fixed": {
+        "expected": [
+          7,
+          2,
+          3
+        ],
+        "circular_error_total": [
+          6,
+          0,
+          6
+        ]
+      },
+      "context_fixed__unchanged": {
+        "expected": [
+          12,
+          0,
+          0
+        ],
+        "circular_error_total": [
+          0,
+          0,
+          12
+        ]
+      },
+      "context_fixed__context_scrambled_test_fixed": {
+        "expected": [
+          5,
+          2,
+          5
+        ],
+        "circular_error_total": [
+          7,
+          0,
+          5
+        ]
+      },
+      "context_tuned__shared_tuned": {
+        "expected": [
+          0,
+          11,
+          1
+        ],
+        "circular_error_total": [
+          1,
+          11,
+          0
+        ]
+      },
+      "context_tuned__shuffled_tuned": {
+        "expected": [
+          0,
+          12,
+          0
+        ],
+        "circular_error_total": [
+          1,
+          11,
+          0
+        ]
+      },
+      "context_tuned__unchanged": {
+        "expected": [
+          0,
+          12,
+          0
+        ],
+        "circular_error_total": [
+          0,
+          12,
+          0
+        ]
+      }
+    }
+  },
+  "fit_probes": 11416,
+  "tune_probes": 1684,
+  "params": [
+    256
+  ],
+  "doses": {
+    "activation_ls": {
+      "0.0": 21,
+      "0.125": 3
+    },
+    "shared": {
+      "0.0": 23,
+      "0.125": 1
+    },
+    "context": {
+      "0.0": 23,
+      "0.0625": 1
+    },
+    "shuffled": {
+      "0.0": 22,
+      "0.125": 1,
+      "0.0625": 1
+    }
+  }
+}
