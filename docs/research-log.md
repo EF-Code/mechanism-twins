@@ -25,6 +25,8 @@ Mechanism Twins is a standalone project within [Applied Machine Hermeneutics](ht
 
 | [v0.15: Activation evidence budget](activation-budget.md) | Does more activation supervision rescue the fixed predictor? | With 6 to 16 identities, native exact hits rose from 1.56% to 4.30% but mean error rose from 4.798 to 6.222. Fixing magnitude reduced the difference; neither budget beat no edit. |
 
+| [v0.16: Input features](input-features.md) | Can different features lower error at the same evidence budget and loss? | Circular anchors reduced error versus Fourier and shuffled features in both cohorts, but remained well above no edit. |
+
 ## Synthesis
 
 **What the experiments support.** Equal behavioral scores can conceal different causes in designed controls. Labeled interventions add information beyond ordinary examples; their value and the benefit of neural predictors depend on the target and evidence budget. In the learned modular-addition transformers, jointly replaying an operand's keys and values reproduces natural replacement. The corresponding isolated effects do not capture the joint effect.
@@ -35,4 +37,4 @@ Mechanism Twins is a standalone project within [Applied Machine Hermeneutics](ht
 
 ## Controlled error-reduction sequence
 
-The [data-budget study](activation-budget.md) varies fit identities only. Next, compare input representations on the same evidence and reconstruction objective with fresh held tests. Then fix the input representation and compare objectives. In all three, distinguish hitting the requested shift from reducing average error.
+The [data-budget study](activation-budget.md) varies fit identities only. The [feature study](input-features.md) then compared input representations on the same evidence and reconstruction objective. The remaining stage fixes the input representation and compares objectives. In all three, distinguish hitting the requested shift from reducing average error.

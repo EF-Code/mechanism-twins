@@ -1,0 +1,847 @@
+{
+  "protocol": "input-features-v0.16",
+  "checkpoints": 12,
+  "perfect_fits": 9,
+  "pooled": {
+    "controls": {
+      "base": {
+        "count": 8176,
+        "expected": 5,
+        "opposite": 0,
+        "unchanged": 7969,
+        "circular_error_total": 24413,
+        "improved": 0,
+        "harmed": 0
+      },
+      "full_donor": {
+        "count": 8176,
+        "expected": 7969,
+        "opposite": 6,
+        "unchanged": 5,
+        "circular_error_total": 1741,
+        "improved": 7981,
+        "harmed": 177
+      },
+      "fixed_donor": {
+        "count": 8176,
+        "expected": 1489,
+        "opposite": 133,
+        "unchanged": 1416,
+        "circular_error_total": 47605,
+        "improved": 2115,
+        "harmed": 4448
+      }
+    },
+    "fourier_low": {
+      "native": {
+        "count": 8176,
+        "expected": 283,
+        "opposite": 251,
+        "unchanged": 959,
+        "circular_error_total": 53635,
+        "improved": 1413,
+        "harmed": 5357
+      },
+      "fixed": {
+        "count": 8176,
+        "expected": 213,
+        "opposite": 177,
+        "unchanged": 2424,
+        "circular_error_total": 49348,
+        "improved": 1050,
+        "harmed": 4373
+      },
+      "key": {
+        "relative_delta_squared_error": 2.466295233256123,
+        "donor_cosine": -0.0029055933898311614,
+        "native_norm_mean": 10.807971661856188
+      },
+      "value": {
+        "relative_delta_squared_error": 2.633491565096837,
+        "donor_cosine": -0.09876633716468383,
+        "native_norm_mean": 13.672056054850222
+      }
+    },
+    "fourier_shifted_bank": {
+      "native": {
+        "count": 8176,
+        "expected": 292,
+        "opposite": 243,
+        "unchanged": 610,
+        "circular_error_total": 56178,
+        "improved": 1354,
+        "harmed": 5862
+      },
+      "fixed": {
+        "count": 8176,
+        "expected": 168,
+        "opposite": 186,
+        "unchanged": 2491,
+        "circular_error_total": 49764,
+        "improved": 926,
+        "harmed": 4443
+      },
+      "key": {
+        "relative_delta_squared_error": 2.2446203362039494,
+        "donor_cosine": 0.04210952645451104,
+        "native_norm_mean": 11.98053301729089
+      },
+      "value": {
+        "relative_delta_squared_error": 2.3193533472439647,
+        "donor_cosine": 0.061637589787067334,
+        "native_norm_mean": 14.675086620513131
+      }
+    },
+    "circular_anchors": {
+      "native": {
+        "count": 8176,
+        "expected": 300,
+        "opposite": 184,
+        "unchanged": 1879,
+        "circular_error_total": 46542,
+        "improved": 1544,
+        "harmed": 4378
+      },
+      "fixed": {
+        "count": 8176,
+        "expected": 224,
+        "opposite": 138,
+        "unchanged": 2422,
+        "circular_error_total": 47596,
+        "improved": 1262,
+        "harmed": 4190
+      },
+      "key": {
+        "relative_delta_squared_error": 1.6476035891287308,
+        "donor_cosine": 0.053959854634959156,
+        "native_norm_mean": 8.284045986030446
+      },
+      "value": {
+        "relative_delta_squared_error": 1.8157163086189,
+        "donor_cosine": -0.04388829438669216,
+        "native_norm_mean": 10.002775700424017
+      }
+    },
+    "shuffled_anchors": {
+      "native": {
+        "count": 8176,
+        "expected": 239,
+        "opposite": 304,
+        "unchanged": 1041,
+        "circular_error_total": 54036,
+        "improved": 1296,
+        "harmed": 5495
+      },
+      "fixed": {
+        "count": 8176,
+        "expected": 199,
+        "opposite": 235,
+        "unchanged": 2142,
+        "circular_error_total": 50924,
+        "improved": 1087,
+        "harmed": 4689
+      },
+      "key": {
+        "relative_delta_squared_error": 1.8990113890656164,
+        "donor_cosine": -0.07937675554990196,
+        "native_norm_mean": 10.328271914663663
+      },
+      "value": {
+        "relative_delta_squared_error": 1.8436320477073753,
+        "donor_cosine": 0.024023353875113965,
+        "native_norm_mean": 11.651783030001912
+      }
+    }
+  },
+  "by_seed": {
+    "10427": {
+      "controls": {
+        "base": {
+          "count": 4444,
+          "expected": 5,
+          "opposite": 0,
+          "unchanged": 4237,
+          "circular_error_total": 14825,
+          "improved": 0,
+          "harmed": 0
+        },
+        "full_donor": {
+          "count": 4444,
+          "expected": 4237,
+          "opposite": 6,
+          "unchanged": 5,
+          "circular_error_total": 1741,
+          "improved": 4249,
+          "harmed": 177
+        },
+        "fixed_donor": {
+          "count": 4444,
+          "expected": 782,
+          "opposite": 63,
+          "unchanged": 632,
+          "circular_error_total": 26510,
+          "improved": 1161,
+          "harmed": 2522
+        }
+      },
+      "fourier_low": {
+        "native": {
+          "count": 4444,
+          "expected": 134,
+          "opposite": 141,
+          "unchanged": 477,
+          "circular_error_total": 29365,
+          "improved": 837,
+          "harmed": 2893
+        },
+        "fixed": {
+          "count": 4444,
+          "expected": 124,
+          "opposite": 114,
+          "unchanged": 1158,
+          "circular_error_total": 27881,
+          "improved": 641,
+          "harmed": 2449
+        },
+        "key": {
+          "relative_delta_squared_error": 2.4086911776278703,
+          "donor_cosine": -0.0894334845763003,
+          "native_norm_mean": 10.332749807313181
+        },
+        "value": {
+          "relative_delta_squared_error": 2.835975867474032,
+          "donor_cosine": -0.07714389211883033,
+          "native_norm_mean": 14.491320437135652
+        }
+      },
+      "fourier_shifted_bank": {
+        "native": {
+          "count": 4444,
+          "expected": 181,
+          "opposite": 142,
+          "unchanged": 349,
+          "circular_error_total": 30818,
+          "improved": 825,
+          "harmed": 3095
+        },
+        "fixed": {
+          "count": 4444,
+          "expected": 124,
+          "opposite": 94,
+          "unchanged": 1214,
+          "circular_error_total": 28301,
+          "improved": 584,
+          "harmed": 2469
+        },
+        "key": {
+          "relative_delta_squared_error": 2.224039807364897,
+          "donor_cosine": 0.1275486776391493,
+          "native_norm_mean": 11.127305303931529
+        },
+        "value": {
+          "relative_delta_squared_error": 2.130210271674851,
+          "donor_cosine": 0.08456604670223263,
+          "native_norm_mean": 13.756809283201795
+        }
+      },
+      "circular_anchors": {
+        "native": {
+          "count": 4444,
+          "expected": 153,
+          "opposite": 110,
+          "unchanged": 930,
+          "circular_error_total": 26357,
+          "improved": 902,
+          "harmed": 2398
+        },
+        "fixed": {
+          "count": 4444,
+          "expected": 145,
+          "opposite": 99,
+          "unchanged": 1213,
+          "circular_error_total": 26612,
+          "improved": 793,
+          "harmed": 2274
+        },
+        "key": {
+          "relative_delta_squared_error": 1.6261351403098876,
+          "donor_cosine": 0.05572468044128209,
+          "native_norm_mean": 8.364681987941367
+        },
+        "value": {
+          "relative_delta_squared_error": 1.804355416842501,
+          "donor_cosine": -0.020670738446379937,
+          "native_norm_mean": 10.129665531931007
+        }
+      },
+      "shuffled_anchors": {
+        "native": {
+          "count": 4444,
+          "expected": 137,
+          "opposite": 170,
+          "unchanged": 549,
+          "circular_error_total": 29536,
+          "improved": 832,
+          "harmed": 2883
+        },
+        "fixed": {
+          "count": 4444,
+          "expected": 131,
+          "opposite": 146,
+          "unchanged": 1015,
+          "circular_error_total": 28326,
+          "improved": 724,
+          "harmed": 2558
+        },
+        "key": {
+          "relative_delta_squared_error": 1.8821932454305672,
+          "donor_cosine": -0.06846027079988203,
+          "native_norm_mean": 10.168308419363846
+        },
+        "value": {
+          "relative_delta_squared_error": 1.6907875940117472,
+          "donor_cosine": 0.09122971052342338,
+          "native_norm_mean": 11.507399040284724
+        }
+      }
+    },
+    "11299": {
+      "controls": {
+        "base": {
+          "count": 3732,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 3732,
+          "circular_error_total": 9588,
+          "improved": 0,
+          "harmed": 0
+        },
+        "full_donor": {
+          "count": 3732,
+          "expected": 3732,
+          "opposite": 0,
+          "unchanged": 0,
+          "circular_error_total": 0,
+          "improved": 3732,
+          "harmed": 0
+        },
+        "fixed_donor": {
+          "count": 3732,
+          "expected": 707,
+          "opposite": 70,
+          "unchanged": 784,
+          "circular_error_total": 21095,
+          "improved": 954,
+          "harmed": 1926
+        }
+      },
+      "fourier_low": {
+        "native": {
+          "count": 3732,
+          "expected": 149,
+          "opposite": 110,
+          "unchanged": 482,
+          "circular_error_total": 24270,
+          "improved": 576,
+          "harmed": 2464
+        },
+        "fixed": {
+          "count": 3732,
+          "expected": 89,
+          "opposite": 63,
+          "unchanged": 1266,
+          "circular_error_total": 21467,
+          "improved": 409,
+          "harmed": 1924
+        },
+        "key": {
+          "relative_delta_squared_error": 2.5154322760825565,
+          "donor_cosine": 0.10013029847315622,
+          "native_norm_mean": 11.373857492935805
+        },
+        "value": {
+          "relative_delta_squared_error": 2.4004566444697595,
+          "donor_cosine": -0.1245139646522972,
+          "native_norm_mean": 12.696490429213444
+        }
+      },
+      "fourier_shifted_bank": {
+        "native": {
+          "count": 3732,
+          "expected": 111,
+          "opposite": 101,
+          "unchanged": 261,
+          "circular_error_total": 25360,
+          "improved": 529,
+          "harmed": 2767
+        },
+        "fixed": {
+          "count": 3732,
+          "expected": 44,
+          "opposite": 92,
+          "unchanged": 1277,
+          "circular_error_total": 21463,
+          "improved": 342,
+          "harmed": 1974
+        },
+        "key": {
+          "relative_delta_squared_error": 2.2621758071846974,
+          "donor_cosine": -0.0596299129518481,
+          "native_norm_mean": 12.996541580573043
+        },
+        "value": {
+          "relative_delta_squared_error": 2.53703413081553,
+          "donor_cosine": 0.034334786322170616,
+          "native_norm_mean": 15.76855513257411
+        }
+      },
+      "circular_anchors": {
+        "native": {
+          "count": 3732,
+          "expected": 147,
+          "opposite": 74,
+          "unchanged": 949,
+          "circular_error_total": 20185,
+          "improved": 642,
+          "harmed": 1980
+        },
+        "fixed": {
+          "count": 3732,
+          "expected": 79,
+          "opposite": 39,
+          "unchanged": 1209,
+          "circular_error_total": 20984,
+          "improved": 469,
+          "harmed": 1916
+        },
+        "key": {
+          "relative_delta_squared_error": 1.665916467927341,
+          "donor_cosine": 0.051858331086379536,
+          "native_norm_mean": 8.18802605235088
+        },
+        "value": {
+          "relative_delta_squared_error": 1.8287913197791925,
+          "donor_cosine": -0.07153535188903606,
+          "native_norm_mean": 9.851677519497688
+        }
+      },
+      "shuffled_anchors": {
+        "native": {
+          "count": 3732,
+          "expected": 102,
+          "opposite": 134,
+          "unchanged": 492,
+          "circular_error_total": 24500,
+          "improved": 464,
+          "harmed": 2612
+        },
+        "fixed": {
+          "count": 3732,
+          "expected": 68,
+          "opposite": 89,
+          "unchanged": 1127,
+          "circular_error_total": 22598,
+          "improved": 363,
+          "harmed": 2131
+        },
+        "key": {
+          "relative_delta_squared_error": 1.9133574943014982,
+          "donor_cosine": -0.0923759137034627,
+          "native_norm_mean": 10.518753633075344
+        },
+        "value": {
+          "relative_delta_squared_error": 2.0195375115734047,
+          "donor_cosine": -0.056004794288092644,
+          "native_norm_mean": 11.82371294701777
+        }
+      }
+    }
+  },
+  "by_modulus": {
+    "23": {
+      "controls": {
+        "base": {
+          "count": 3588,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 3588,
+          "circular_error_total": 11132,
+          "improved": 0,
+          "harmed": 0
+        },
+        "full_donor": {
+          "count": 3588,
+          "expected": 3588,
+          "opposite": 0,
+          "unchanged": 0,
+          "circular_error_total": 0,
+          "improved": 3588,
+          "harmed": 0
+        },
+        "fixed_donor": {
+          "count": 3588,
+          "expected": 716,
+          "opposite": 85,
+          "unchanged": 607,
+          "circular_error_total": 17150,
+          "improved": 1024,
+          "harmed": 1861
+        }
+      },
+      "fourier_low": {
+        "native": {
+          "count": 3588,
+          "expected": 172,
+          "opposite": 108,
+          "unchanged": 378,
+          "circular_error_total": 19527,
+          "improved": 783,
+          "harmed": 2222
+        },
+        "fixed": {
+          "count": 3588,
+          "expected": 103,
+          "opposite": 77,
+          "unchanged": 1122,
+          "circular_error_total": 18215,
+          "improved": 567,
+          "harmed": 1749
+        },
+        "key": {
+          "relative_delta_squared_error": 1.9671588122039556,
+          "donor_cosine": 0.01670725490182946,
+          "native_norm_mean": 9.83112834162316
+        },
+        "value": {
+          "relative_delta_squared_error": 2.6480921887994877,
+          "donor_cosine": -0.03957458432606435,
+          "native_norm_mean": 14.550537431562585
+        }
+      },
+      "fourier_shifted_bank": {
+        "native": {
+          "count": 3588,
+          "expected": 140,
+          "opposite": 147,
+          "unchanged": 318,
+          "circular_error_total": 20665,
+          "improved": 758,
+          "harmed": 2373
+        },
+        "fixed": {
+          "count": 3588,
+          "expected": 64,
+          "opposite": 109,
+          "unchanged": 1123,
+          "circular_error_total": 19275,
+          "improved": 492,
+          "harmed": 1861
+        },
+        "key": {
+          "relative_delta_squared_error": 3.0590660455555727,
+          "donor_cosine": -0.026072006956121815,
+          "native_norm_mean": 12.731946079990983
+        },
+        "value": {
+          "relative_delta_squared_error": 2.4781679715720877,
+          "donor_cosine": 0.0338835280733296,
+          "native_norm_mean": 15.902371897463395
+        }
+      },
+      "circular_anchors": {
+        "native": {
+          "count": 3588,
+          "expected": 163,
+          "opposite": 91,
+          "unchanged": 628,
+          "circular_error_total": 17773,
+          "improved": 848,
+          "harmed": 1972
+        },
+        "fixed": {
+          "count": 3588,
+          "expected": 99,
+          "opposite": 69,
+          "unchanged": 1091,
+          "circular_error_total": 17369,
+          "improved": 685,
+          "harmed": 1682
+        },
+        "key": {
+          "relative_delta_squared_error": 1.5553777576137369,
+          "donor_cosine": 0.1242932787627598,
+          "native_norm_mean": 8.415236802962678
+        },
+        "value": {
+          "relative_delta_squared_error": 1.956981653421277,
+          "donor_cosine": -0.08206271481450778,
+          "native_norm_mean": 11.036466017059277
+        }
+      },
+      "shuffled_anchors": {
+        "native": {
+          "count": 3588,
+          "expected": 118,
+          "opposite": 165,
+          "unchanged": 483,
+          "circular_error_total": 20061,
+          "improved": 707,
+          "harmed": 2233
+        },
+        "fixed": {
+          "count": 3588,
+          "expected": 86,
+          "opposite": 80,
+          "unchanged": 969,
+          "circular_error_total": 18795,
+          "improved": 591,
+          "harmed": 1894
+        },
+        "key": {
+          "relative_delta_squared_error": 1.9251116441525316,
+          "donor_cosine": -0.14967766900962198,
+          "native_norm_mean": 8.351130476771349
+        },
+        "value": {
+          "relative_delta_squared_error": 1.687713073838295,
+          "donor_cosine": 0.05374603509792993,
+          "native_norm_mean": 11.794713621845048
+        }
+      }
+    },
+    "31": {
+      "controls": {
+        "base": {
+          "count": 4588,
+          "expected": 5,
+          "opposite": 0,
+          "unchanged": 4381,
+          "circular_error_total": 13281,
+          "improved": 0,
+          "harmed": 0
+        },
+        "full_donor": {
+          "count": 4588,
+          "expected": 4381,
+          "opposite": 6,
+          "unchanged": 5,
+          "circular_error_total": 1741,
+          "improved": 4393,
+          "harmed": 177
+        },
+        "fixed_donor": {
+          "count": 4588,
+          "expected": 773,
+          "opposite": 48,
+          "unchanged": 809,
+          "circular_error_total": 30455,
+          "improved": 1091,
+          "harmed": 2587
+        }
+      },
+      "fourier_low": {
+        "native": {
+          "count": 4588,
+          "expected": 111,
+          "opposite": 143,
+          "unchanged": 581,
+          "circular_error_total": 34108,
+          "improved": 630,
+          "harmed": 3135
+        },
+        "fixed": {
+          "count": 4588,
+          "expected": 110,
+          "opposite": 100,
+          "unchanged": 1302,
+          "circular_error_total": 31133,
+          "improved": 483,
+          "harmed": 2624
+        },
+        "key": {
+          "relative_delta_squared_error": 2.7296298697750787,
+          "donor_cosine": -0.01824362731975233,
+          "native_norm_mean": 11.571902314209307
+        },
+        "value": {
+          "relative_delta_squared_error": 2.6204825462144585,
+          "donor_cosine": -0.14505666174728338,
+          "native_norm_mean": 12.985048387098704
+        }
+      },
+      "fourier_shifted_bank": {
+        "native": {
+          "count": 4588,
+          "expected": 152,
+          "opposite": 96,
+          "unchanged": 292,
+          "circular_error_total": 35513,
+          "improved": 596,
+          "harmed": 3489
+        },
+        "fixed": {
+          "count": 4588,
+          "expected": 104,
+          "opposite": 77,
+          "unchanged": 1368,
+          "circular_error_total": 30489,
+          "improved": 434,
+          "harmed": 2582
+        },
+        "key": {
+          "relative_delta_squared_error": 1.8149346715425083,
+          "donor_cosine": 0.0954302199761655,
+          "native_norm_mean": 11.39289786712351
+        },
+        "value": {
+          "relative_delta_squared_error": 2.177851005374329,
+          "donor_cosine": 0.08334237911332953,
+          "native_norm_mean": 13.71530031412744
+        }
+      },
+      "circular_anchors": {
+        "native": {
+          "count": 4588,
+          "expected": 137,
+          "opposite": 93,
+          "unchanged": 1251,
+          "circular_error_total": 28769,
+          "improved": 696,
+          "harmed": 2406
+        },
+        "fixed": {
+          "count": 4588,
+          "expected": 125,
+          "opposite": 69,
+          "unchanged": 1331,
+          "circular_error_total": 30227,
+          "improved": 577,
+          "harmed": 2508
+        },
+        "key": {
+          "relative_delta_squared_error": 1.6962601383111455,
+          "donor_cosine": -0.001043703728281637,
+          "native_norm_mean": 8.18144950583148
+        },
+        "value": {
+          "relative_delta_squared_error": 1.689850210335291,
+          "donor_cosine": -0.014034366641486737,
+          "native_norm_mean": 9.194388417057123
+        }
+      },
+      "shuffled_anchors": {
+        "native": {
+          "count": 4588,
+          "expected": 121,
+          "opposite": 139,
+          "unchanged": 558,
+          "circular_error_total": 33975,
+          "improved": 589,
+          "harmed": 3262
+        },
+        "fixed": {
+          "count": 4588,
+          "expected": 113,
+          "opposite": 155,
+          "unchanged": 1173,
+          "circular_error_total": 32129,
+          "improved": 496,
+          "harmed": 2795
+        },
+        "key": {
+          "relative_delta_squared_error": 1.8852414037540322,
+          "donor_cosine": -0.024398621832928253,
+          "native_norm_mean": 11.874475811602988
+        },
+        "value": {
+          "relative_delta_squared_error": 1.982554392155968,
+          "donor_cosine": 0.0007790251420137689,
+          "native_norm_mean": 11.5400055750034
+        }
+      }
+    }
+  },
+  "checkpoint_wins_ties_losses": {
+    "fourier_shifted_bank_vs_fourier_low_native_expected": [
+      6,
+      0,
+      6
+    ],
+    "fourier_shifted_bank_vs_fourier_low_native_circular_error_total": [
+      2,
+      0,
+      10
+    ],
+    "fourier_shifted_bank_vs_fourier_low_fixed_expected": [
+      2,
+      2,
+      8
+    ],
+    "fourier_shifted_bank_vs_fourier_low_fixed_circular_error_total": [
+      6,
+      0,
+      6
+    ],
+    "circular_anchors_vs_fourier_low_native_expected": [
+      4,
+      3,
+      5
+    ],
+    "circular_anchors_vs_fourier_low_native_circular_error_total": [
+      11,
+      0,
+      1
+    ],
+    "circular_anchors_vs_fourier_low_fixed_expected": [
+      6,
+      1,
+      5
+    ],
+    "circular_anchors_vs_fourier_low_fixed_circular_error_total": [
+      8,
+      0,
+      4
+    ],
+    "shuffled_anchors_vs_fourier_low_native_expected": [
+      3,
+      4,
+      5
+    ],
+    "shuffled_anchors_vs_fourier_low_native_circular_error_total": [
+      7,
+      0,
+      5
+    ],
+    "shuffled_anchors_vs_fourier_low_fixed_expected": [
+      6,
+      1,
+      5
+    ],
+    "shuffled_anchors_vs_fourier_low_fixed_circular_error_total": [
+      5,
+      0,
+      7
+    ],
+    "circular_anchors_vs_shuffled_anchors_native_expected": [
+      7,
+      2,
+      3
+    ],
+    "circular_anchors_vs_shuffled_anchors_native_circular_error_total": [
+      12,
+      0,
+      0
+    ],
+    "circular_anchors_vs_shuffled_anchors_fixed_expected": [
+      5,
+      0,
+      7
+    ],
+    "circular_anchors_vs_shuffled_anchors_fixed_circular_error_total": [
+      9,
+      0,
+      3
+    ]
+  },
+  "max_replay_error": 7.62939453125e-05
+}
