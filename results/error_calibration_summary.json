@@ -1,0 +1,1623 @@
+{
+  "protocol": "error-calibration-v0.11",
+  "target_count": 12,
+  "perfect_count": 10,
+  "pooled": {
+    "fourier": {
+      "primary": {
+        "zero": {
+          "count": 7352,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 7340,
+          "circular_error_total": 21131,
+          "improved": 0,
+          "worsened": 0
+        },
+        "dose_00625": {
+          "count": 7352,
+          "expected": 0,
+          "opposite": 1,
+          "unchanged": 7296,
+          "circular_error_total": 21263,
+          "improved": 14,
+          "worsened": 34
+        },
+        "dose_0125": {
+          "count": 7352,
+          "expected": 8,
+          "opposite": 6,
+          "unchanged": 7018,
+          "circular_error_total": 22174,
+          "improved": 75,
+          "worsened": 227
+        },
+        "dose_025": {
+          "count": 7352,
+          "expected": 62,
+          "opposite": 25,
+          "unchanged": 5457,
+          "circular_error_total": 27512,
+          "improved": 447,
+          "worsened": 1319
+        },
+        "dose_050": {
+          "count": 7352,
+          "expected": 238,
+          "opposite": 63,
+          "unchanged": 2417,
+          "circular_error_total": 37653,
+          "improved": 1186,
+          "worsened": 3437
+        },
+        "dose_100": {
+          "count": 7352,
+          "expected": 352,
+          "opposite": 148,
+          "unchanged": 742,
+          "circular_error_total": 44507,
+          "improved": 1526,
+          "worsened": 4762
+        },
+        "native": {
+          "count": 7352,
+          "expected": 301,
+          "opposite": 80,
+          "unchanged": 3448,
+          "circular_error_total": 31016,
+          "improved": 1275,
+          "worsened": 2380
+        },
+        "global_calibrated": {
+          "count": 7352,
+          "expected": 151,
+          "opposite": 7,
+          "unchanged": 6637,
+          "circular_error_total": 20262,
+          "improved": 503,
+          "worsened": 184,
+          "applied": 2012
+        },
+        "ridge_gate": {
+          "count": 7352,
+          "expected": 141,
+          "opposite": 7,
+          "unchanged": 6707,
+          "circular_error_total": 20048,
+          "improved": 489,
+          "worsened": 134,
+          "applied": 1296
+        },
+        "held_oracle_menu": {
+          "count": 7352,
+          "expected": 539,
+          "opposite": 0,
+          "unchanged": 5182,
+          "circular_error_total": 15141,
+          "improved": 2174,
+          "worsened": 0
+        }
+      },
+      "extra_offsets": {
+        "zero": {
+          "count": 4230,
+          "expected": 1,
+          "opposite": 0,
+          "unchanged": 4220,
+          "circular_error_total": 13284,
+          "improved": 0,
+          "worsened": 0
+        },
+        "dose_00625": {
+          "count": 4230,
+          "expected": 3,
+          "opposite": 0,
+          "unchanged": 4196,
+          "circular_error_total": 13390,
+          "improved": 7,
+          "worsened": 23
+        },
+        "dose_0125": {
+          "count": 4230,
+          "expected": 8,
+          "opposite": 2,
+          "unchanged": 4061,
+          "circular_error_total": 13884,
+          "improved": 49,
+          "worsened": 111
+        },
+        "dose_025": {
+          "count": 4230,
+          "expected": 45,
+          "opposite": 21,
+          "unchanged": 3235,
+          "circular_error_total": 16598,
+          "improved": 268,
+          "worsened": 686
+        },
+        "dose_050": {
+          "count": 4230,
+          "expected": 156,
+          "opposite": 108,
+          "unchanged": 1515,
+          "circular_error_total": 21831,
+          "improved": 720,
+          "worsened": 1857
+        },
+        "dose_100": {
+          "count": 4230,
+          "expected": 224,
+          "opposite": 170,
+          "unchanged": 517,
+          "circular_error_total": 24740,
+          "improved": 928,
+          "worsened": 2586
+        },
+        "native": {
+          "count": 4230,
+          "expected": 172,
+          "opposite": 87,
+          "unchanged": 1634,
+          "circular_error_total": 20789,
+          "improved": 751,
+          "worsened": 1720
+        },
+        "global_calibrated": {
+          "count": 4230,
+          "expected": 23,
+          "opposite": 1,
+          "unchanged": 3833,
+          "circular_error_total": 13113,
+          "improved": 229,
+          "worsened": 112,
+          "applied": 1160
+        },
+        "ridge_gate": {
+          "count": 4230,
+          "expected": 20,
+          "opposite": 2,
+          "unchanged": 3915,
+          "circular_error_total": 13022,
+          "improved": 194,
+          "worsened": 72,
+          "applied": 749
+        },
+        "held_oracle_menu": {
+          "count": 4230,
+          "expected": 356,
+          "opposite": 0,
+          "unchanged": 2844,
+          "circular_error_total": 10115,
+          "improved": 1382,
+          "worsened": 0
+        }
+      }
+    },
+    "kernel": {
+      "primary": {
+        "zero": {
+          "count": 7352,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 7340,
+          "circular_error_total": 21131,
+          "improved": 0,
+          "worsened": 0
+        },
+        "dose_00625": {
+          "count": 7352,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 7295,
+          "circular_error_total": 21299,
+          "improved": 11,
+          "worsened": 38
+        },
+        "dose_0125": {
+          "count": 7352,
+          "expected": 4,
+          "opposite": 5,
+          "unchanged": 7016,
+          "circular_error_total": 22307,
+          "improved": 64,
+          "worsened": 250
+        },
+        "dose_025": {
+          "count": 7352,
+          "expected": 59,
+          "opposite": 16,
+          "unchanged": 5667,
+          "circular_error_total": 26659,
+          "improved": 397,
+          "worsened": 1192
+        },
+        "dose_050": {
+          "count": 7352,
+          "expected": 188,
+          "opposite": 70,
+          "unchanged": 2874,
+          "circular_error_total": 36234,
+          "improved": 1088,
+          "worsened": 3151
+        },
+        "dose_100": {
+          "count": 7352,
+          "expected": 257,
+          "opposite": 147,
+          "unchanged": 1158,
+          "circular_error_total": 44179,
+          "improved": 1402,
+          "worsened": 4489
+        },
+        "native": {
+          "count": 7352,
+          "expected": 120,
+          "opposite": 12,
+          "unchanged": 6647,
+          "circular_error_total": 21561,
+          "improved": 379,
+          "worsened": 283
+        },
+        "global_calibrated": {
+          "count": 7352,
+          "expected": 89,
+          "opposite": 2,
+          "unchanged": 7082,
+          "circular_error_total": 20468,
+          "improved": 221,
+          "worsened": 29,
+          "applied": 1300
+        },
+        "ridge_gate": {
+          "count": 7352,
+          "expected": 85,
+          "opposite": 2,
+          "unchanged": 7090,
+          "circular_error_total": 20492,
+          "improved": 213,
+          "worsened": 30,
+          "applied": 981
+        },
+        "held_oracle_menu": {
+          "count": 7352,
+          "expected": 400,
+          "opposite": 0,
+          "unchanged": 5423,
+          "circular_error_total": 15981,
+          "improved": 1930,
+          "worsened": 0
+        }
+      },
+      "extra_offsets": {
+        "zero": {
+          "count": 4230,
+          "expected": 1,
+          "opposite": 0,
+          "unchanged": 4220,
+          "circular_error_total": 13284,
+          "improved": 0,
+          "worsened": 0
+        },
+        "dose_00625": {
+          "count": 4230,
+          "expected": 2,
+          "opposite": 0,
+          "unchanged": 4188,
+          "circular_error_total": 13410,
+          "improved": 9,
+          "worsened": 23
+        },
+        "dose_0125": {
+          "count": 4230,
+          "expected": 10,
+          "opposite": 3,
+          "unchanged": 4062,
+          "circular_error_total": 13840,
+          "improved": 44,
+          "worsened": 116
+        },
+        "dose_025": {
+          "count": 4230,
+          "expected": 46,
+          "opposite": 20,
+          "unchanged": 3253,
+          "circular_error_total": 16349,
+          "improved": 273,
+          "worsened": 661
+        },
+        "dose_050": {
+          "count": 4230,
+          "expected": 150,
+          "opposite": 76,
+          "unchanged": 1625,
+          "circular_error_total": 20822,
+          "improved": 718,
+          "worsened": 1732
+        },
+        "dose_100": {
+          "count": 4230,
+          "expected": 236,
+          "opposite": 128,
+          "unchanged": 584,
+          "circular_error_total": 24533,
+          "improved": 933,
+          "worsened": 2499
+        },
+        "native": {
+          "count": 4230,
+          "expected": 49,
+          "opposite": 3,
+          "unchanged": 3734,
+          "circular_error_total": 13906,
+          "improved": 244,
+          "worsened": 215
+        },
+        "global_calibrated": {
+          "count": 4230,
+          "expected": 25,
+          "opposite": 1,
+          "unchanged": 4009,
+          "circular_error_total": 12985,
+          "improved": 153,
+          "worsened": 34,
+          "applied": 712
+        },
+        "ridge_gate": {
+          "count": 4230,
+          "expected": 22,
+          "opposite": 1,
+          "unchanged": 4018,
+          "circular_error_total": 13005,
+          "improved": 144,
+          "worsened": 34,
+          "applied": 651
+        },
+        "held_oracle_menu": {
+          "count": 4230,
+          "expected": 359,
+          "opposite": 0,
+          "unchanged": 2899,
+          "circular_error_total": 10196,
+          "improved": 1331,
+          "worsened": 0
+        }
+      }
+    }
+  },
+  "by_seed": {
+    "2713": {
+      "fourier": {
+        "primary": {
+          "zero": {
+            "count": 3660,
+            "expected": 0,
+            "opposite": 0,
+            "unchanged": 3648,
+            "circular_error_total": 10859,
+            "improved": 0,
+            "worsened": 0
+          },
+          "dose_00625": {
+            "count": 3660,
+            "expected": 0,
+            "opposite": 1,
+            "unchanged": 3621,
+            "circular_error_total": 10928,
+            "improved": 10,
+            "worsened": 22
+          },
+          "dose_0125": {
+            "count": 3660,
+            "expected": 7,
+            "opposite": 6,
+            "unchanged": 3460,
+            "circular_error_total": 11528,
+            "improved": 46,
+            "worsened": 138
+          },
+          "dose_025": {
+            "count": 3660,
+            "expected": 46,
+            "opposite": 11,
+            "unchanged": 2599,
+            "circular_error_total": 14679,
+            "improved": 257,
+            "worsened": 725
+          },
+          "dose_050": {
+            "count": 3660,
+            "expected": 122,
+            "opposite": 28,
+            "unchanged": 1154,
+            "circular_error_total": 19732,
+            "improved": 602,
+            "worsened": 1728
+          },
+          "dose_100": {
+            "count": 3660,
+            "expected": 196,
+            "opposite": 74,
+            "unchanged": 350,
+            "circular_error_total": 22525,
+            "improved": 787,
+            "worsened": 2362
+          },
+          "native": {
+            "count": 3660,
+            "expected": 176,
+            "opposite": 43,
+            "unchanged": 1683,
+            "circular_error_total": 16178,
+            "improved": 661,
+            "worsened": 1200
+          },
+          "global_calibrated": {
+            "count": 3660,
+            "expected": 74,
+            "opposite": 2,
+            "unchanged": 3272,
+            "circular_error_total": 10323,
+            "improved": 266,
+            "worsened": 104,
+            "applied": 992
+          },
+          "ridge_gate": {
+            "count": 3660,
+            "expected": 73,
+            "opposite": 2,
+            "unchanged": 3290,
+            "circular_error_total": 10162,
+            "improved": 276,
+            "worsened": 79,
+            "applied": 673
+          },
+          "held_oracle_menu": {
+            "count": 3660,
+            "expected": 288,
+            "opposite": 0,
+            "unchanged": 2564,
+            "circular_error_total": 7726,
+            "improved": 1100,
+            "worsened": 0
+          }
+        },
+        "extra_offsets": {
+          "zero": {
+            "count": 2038,
+            "expected": 1,
+            "opposite": 0,
+            "unchanged": 2028,
+            "circular_error_total": 6428,
+            "improved": 0,
+            "worsened": 0
+          },
+          "dose_00625": {
+            "count": 2038,
+            "expected": 2,
+            "opposite": 0,
+            "unchanged": 2013,
+            "circular_error_total": 6484,
+            "improved": 6,
+            "worsened": 15
+          },
+          "dose_0125": {
+            "count": 2038,
+            "expected": 5,
+            "opposite": 1,
+            "unchanged": 1919,
+            "circular_error_total": 6854,
+            "improved": 34,
+            "worsened": 79
+          },
+          "dose_025": {
+            "count": 2038,
+            "expected": 15,
+            "opposite": 8,
+            "unchanged": 1462,
+            "circular_error_total": 8524,
+            "improved": 150,
+            "worsened": 404
+          },
+          "dose_050": {
+            "count": 2038,
+            "expected": 38,
+            "opposite": 57,
+            "unchanged": 691,
+            "circular_error_total": 11403,
+            "improved": 330,
+            "worsened": 982
+          },
+          "dose_100": {
+            "count": 2038,
+            "expected": 68,
+            "opposite": 83,
+            "unchanged": 244,
+            "circular_error_total": 12260,
+            "improved": 416,
+            "worsened": 1308
+          },
+          "native": {
+            "count": 2038,
+            "expected": 52,
+            "opposite": 39,
+            "unchanged": 810,
+            "circular_error_total": 10586,
+            "improved": 338,
+            "worsened": 864
+          },
+          "global_calibrated": {
+            "count": 2038,
+            "expected": 7,
+            "opposite": 1,
+            "unchanged": 1861,
+            "circular_error_total": 6331,
+            "improved": 111,
+            "worsened": 61,
+            "applied": 558
+          },
+          "ridge_gate": {
+            "count": 2038,
+            "expected": 7,
+            "opposite": 2,
+            "unchanged": 1877,
+            "circular_error_total": 6290,
+            "improved": 109,
+            "worsened": 41,
+            "applied": 434
+          },
+          "held_oracle_menu": {
+            "count": 2038,
+            "expected": 107,
+            "opposite": 0,
+            "unchanged": 1409,
+            "circular_error_total": 5068,
+            "improved": 625,
+            "worsened": 0
+          }
+        }
+      },
+      "kernel": {
+        "primary": {
+          "zero": {
+            "count": 3660,
+            "expected": 0,
+            "opposite": 0,
+            "unchanged": 3648,
+            "circular_error_total": 10859,
+            "improved": 0,
+            "worsened": 0
+          },
+          "dose_00625": {
+            "count": 3660,
+            "expected": 0,
+            "opposite": 0,
+            "unchanged": 3616,
+            "circular_error_total": 10974,
+            "improved": 8,
+            "worsened": 28
+          },
+          "dose_0125": {
+            "count": 3660,
+            "expected": 3,
+            "opposite": 5,
+            "unchanged": 3449,
+            "circular_error_total": 11634,
+            "improved": 44,
+            "worsened": 152
+          },
+          "dose_025": {
+            "count": 3660,
+            "expected": 31,
+            "opposite": 10,
+            "unchanged": 2700,
+            "circular_error_total": 14226,
+            "improved": 221,
+            "worsened": 674
+          },
+          "dose_050": {
+            "count": 3660,
+            "expected": 110,
+            "opposite": 40,
+            "unchanged": 1288,
+            "circular_error_total": 19527,
+            "improved": 562,
+            "worsened": 1685
+          },
+          "dose_100": {
+            "count": 3660,
+            "expected": 174,
+            "opposite": 79,
+            "unchanged": 460,
+            "circular_error_total": 22620,
+            "improved": 776,
+            "worsened": 2285
+          },
+          "native": {
+            "count": 3660,
+            "expected": 96,
+            "opposite": 10,
+            "unchanged": 3055,
+            "circular_error_total": 11403,
+            "improved": 306,
+            "worsened": 261
+          },
+          "global_calibrated": {
+            "count": 3660,
+            "expected": 66,
+            "opposite": 1,
+            "unchanged": 3475,
+            "circular_error_total": 10344,
+            "improved": 153,
+            "worsened": 17,
+            "applied": 866
+          },
+          "ridge_gate": {
+            "count": 3660,
+            "expected": 65,
+            "opposite": 1,
+            "unchanged": 3478,
+            "circular_error_total": 10350,
+            "improved": 150,
+            "worsened": 17,
+            "applied": 487
+          },
+          "held_oracle_menu": {
+            "count": 3660,
+            "expected": 250,
+            "opposite": 0,
+            "unchanged": 2618,
+            "circular_error_total": 7932,
+            "improved": 1043,
+            "worsened": 0
+          }
+        },
+        "extra_offsets": {
+          "zero": {
+            "count": 2038,
+            "expected": 1,
+            "opposite": 0,
+            "unchanged": 2028,
+            "circular_error_total": 6428,
+            "improved": 0,
+            "worsened": 0
+          },
+          "dose_00625": {
+            "count": 2038,
+            "expected": 2,
+            "opposite": 0,
+            "unchanged": 2002,
+            "circular_error_total": 6530,
+            "improved": 7,
+            "worsened": 19
+          },
+          "dose_0125": {
+            "count": 2038,
+            "expected": 7,
+            "opposite": 2,
+            "unchanged": 1917,
+            "circular_error_total": 6839,
+            "improved": 30,
+            "worsened": 85
+          },
+          "dose_025": {
+            "count": 2038,
+            "expected": 18,
+            "opposite": 3,
+            "unchanged": 1473,
+            "circular_error_total": 8400,
+            "improved": 158,
+            "worsened": 397
+          },
+          "dose_050": {
+            "count": 2038,
+            "expected": 53,
+            "opposite": 28,
+            "unchanged": 714,
+            "circular_error_total": 10832,
+            "improved": 364,
+            "worsened": 932
+          },
+          "dose_100": {
+            "count": 2038,
+            "expected": 92,
+            "opposite": 63,
+            "unchanged": 237,
+            "circular_error_total": 12245,
+            "improved": 445,
+            "worsened": 1291
+          },
+          "native": {
+            "count": 2038,
+            "expected": 27,
+            "opposite": 2,
+            "unchanged": 1677,
+            "circular_error_total": 7167,
+            "improved": 168,
+            "worsened": 182
+          },
+          "global_calibrated": {
+            "count": 2038,
+            "expected": 3,
+            "opposite": 0,
+            "unchanged": 1933,
+            "circular_error_total": 6282,
+            "improved": 82,
+            "worsened": 13,
+            "applied": 464
+          },
+          "ridge_gate": {
+            "count": 2038,
+            "expected": 3,
+            "opposite": 0,
+            "unchanged": 1934,
+            "circular_error_total": 6284,
+            "improved": 81,
+            "worsened": 13,
+            "applied": 370
+          },
+          "held_oracle_menu": {
+            "count": 2038,
+            "expected": 143,
+            "opposite": 0,
+            "unchanged": 1379,
+            "circular_error_total": 4952,
+            "improved": 659,
+            "worsened": 0
+          }
+        }
+      }
+    },
+    "3181": {
+      "fourier": {
+        "primary": {
+          "zero": {
+            "count": 3692,
+            "expected": 0,
+            "opposite": 0,
+            "unchanged": 3692,
+            "circular_error_total": 10272,
+            "improved": 0,
+            "worsened": 0
+          },
+          "dose_00625": {
+            "count": 3692,
+            "expected": 0,
+            "opposite": 0,
+            "unchanged": 3675,
+            "circular_error_total": 10335,
+            "improved": 4,
+            "worsened": 12
+          },
+          "dose_0125": {
+            "count": 3692,
+            "expected": 1,
+            "opposite": 0,
+            "unchanged": 3558,
+            "circular_error_total": 10646,
+            "improved": 29,
+            "worsened": 89
+          },
+          "dose_025": {
+            "count": 3692,
+            "expected": 16,
+            "opposite": 14,
+            "unchanged": 2858,
+            "circular_error_total": 12833,
+            "improved": 190,
+            "worsened": 594
+          },
+          "dose_050": {
+            "count": 3692,
+            "expected": 116,
+            "opposite": 35,
+            "unchanged": 1263,
+            "circular_error_total": 17921,
+            "improved": 584,
+            "worsened": 1709
+          },
+          "dose_100": {
+            "count": 3692,
+            "expected": 156,
+            "opposite": 74,
+            "unchanged": 392,
+            "circular_error_total": 21982,
+            "improved": 739,
+            "worsened": 2400
+          },
+          "native": {
+            "count": 3692,
+            "expected": 125,
+            "opposite": 37,
+            "unchanged": 1765,
+            "circular_error_total": 14838,
+            "improved": 614,
+            "worsened": 1180
+          },
+          "global_calibrated": {
+            "count": 3692,
+            "expected": 77,
+            "opposite": 5,
+            "unchanged": 3365,
+            "circular_error_total": 9939,
+            "improved": 237,
+            "worsened": 80,
+            "applied": 1020
+          },
+          "ridge_gate": {
+            "count": 3692,
+            "expected": 68,
+            "opposite": 5,
+            "unchanged": 3417,
+            "circular_error_total": 9886,
+            "improved": 213,
+            "worsened": 55,
+            "applied": 623
+          },
+          "held_oracle_menu": {
+            "count": 3692,
+            "expected": 251,
+            "opposite": 0,
+            "unchanged": 2618,
+            "circular_error_total": 7415,
+            "improved": 1074,
+            "worsened": 0
+          }
+        },
+        "extra_offsets": {
+          "zero": {
+            "count": 2192,
+            "expected": 0,
+            "opposite": 0,
+            "unchanged": 2192,
+            "circular_error_total": 6856,
+            "improved": 0,
+            "worsened": 0
+          },
+          "dose_00625": {
+            "count": 2192,
+            "expected": 1,
+            "opposite": 0,
+            "unchanged": 2183,
+            "circular_error_total": 6906,
+            "improved": 1,
+            "worsened": 8
+          },
+          "dose_0125": {
+            "count": 2192,
+            "expected": 3,
+            "opposite": 1,
+            "unchanged": 2142,
+            "circular_error_total": 7030,
+            "improved": 15,
+            "worsened": 32
+          },
+          "dose_025": {
+            "count": 2192,
+            "expected": 30,
+            "opposite": 13,
+            "unchanged": 1773,
+            "circular_error_total": 8074,
+            "improved": 118,
+            "worsened": 282
+          },
+          "dose_050": {
+            "count": 2192,
+            "expected": 118,
+            "opposite": 51,
+            "unchanged": 824,
+            "circular_error_total": 10428,
+            "improved": 390,
+            "worsened": 875
+          },
+          "dose_100": {
+            "count": 2192,
+            "expected": 156,
+            "opposite": 87,
+            "unchanged": 273,
+            "circular_error_total": 12480,
+            "improved": 512,
+            "worsened": 1278
+          },
+          "native": {
+            "count": 2192,
+            "expected": 120,
+            "opposite": 48,
+            "unchanged": 824,
+            "circular_error_total": 10203,
+            "improved": 413,
+            "worsened": 856
+          },
+          "global_calibrated": {
+            "count": 2192,
+            "expected": 16,
+            "opposite": 0,
+            "unchanged": 1972,
+            "circular_error_total": 6782,
+            "improved": 118,
+            "worsened": 51,
+            "applied": 602
+          },
+          "ridge_gate": {
+            "count": 2192,
+            "expected": 13,
+            "opposite": 0,
+            "unchanged": 2038,
+            "circular_error_total": 6732,
+            "improved": 85,
+            "worsened": 31,
+            "applied": 315
+          },
+          "held_oracle_menu": {
+            "count": 2192,
+            "expected": 249,
+            "opposite": 0,
+            "unchanged": 1435,
+            "circular_error_total": 5047,
+            "improved": 757,
+            "worsened": 0
+          }
+        }
+      },
+      "kernel": {
+        "primary": {
+          "zero": {
+            "count": 3692,
+            "expected": 0,
+            "opposite": 0,
+            "unchanged": 3692,
+            "circular_error_total": 10272,
+            "improved": 0,
+            "worsened": 0
+          },
+          "dose_00625": {
+            "count": 3692,
+            "expected": 0,
+            "opposite": 0,
+            "unchanged": 3679,
+            "circular_error_total": 10325,
+            "improved": 3,
+            "worsened": 10
+          },
+          "dose_0125": {
+            "count": 3692,
+            "expected": 1,
+            "opposite": 0,
+            "unchanged": 3567,
+            "circular_error_total": 10673,
+            "improved": 20,
+            "worsened": 98
+          },
+          "dose_025": {
+            "count": 3692,
+            "expected": 28,
+            "opposite": 6,
+            "unchanged": 2967,
+            "circular_error_total": 12433,
+            "improved": 176,
+            "worsened": 518
+          },
+          "dose_050": {
+            "count": 3692,
+            "expected": 78,
+            "opposite": 30,
+            "unchanged": 1586,
+            "circular_error_total": 16707,
+            "improved": 526,
+            "worsened": 1466
+          },
+          "dose_100": {
+            "count": 3692,
+            "expected": 83,
+            "opposite": 68,
+            "unchanged": 698,
+            "circular_error_total": 21559,
+            "improved": 626,
+            "worsened": 2204
+          },
+          "native": {
+            "count": 3692,
+            "expected": 24,
+            "opposite": 2,
+            "unchanged": 3592,
+            "circular_error_total": 10158,
+            "improved": 73,
+            "worsened": 22
+          },
+          "global_calibrated": {
+            "count": 3692,
+            "expected": 23,
+            "opposite": 1,
+            "unchanged": 3607,
+            "circular_error_total": 10124,
+            "improved": 68,
+            "worsened": 12,
+            "applied": 434
+          },
+          "ridge_gate": {
+            "count": 3692,
+            "expected": 20,
+            "opposite": 1,
+            "unchanged": 3612,
+            "circular_error_total": 10142,
+            "improved": 63,
+            "worsened": 13,
+            "applied": 494
+          },
+          "held_oracle_menu": {
+            "count": 3692,
+            "expected": 150,
+            "opposite": 0,
+            "unchanged": 2805,
+            "circular_error_total": 8049,
+            "improved": 887,
+            "worsened": 0
+          }
+        },
+        "extra_offsets": {
+          "zero": {
+            "count": 2192,
+            "expected": 0,
+            "opposite": 0,
+            "unchanged": 2192,
+            "circular_error_total": 6856,
+            "improved": 0,
+            "worsened": 0
+          },
+          "dose_00625": {
+            "count": 2192,
+            "expected": 0,
+            "opposite": 0,
+            "unchanged": 2186,
+            "circular_error_total": 6880,
+            "improved": 2,
+            "worsened": 4
+          },
+          "dose_0125": {
+            "count": 2192,
+            "expected": 3,
+            "opposite": 1,
+            "unchanged": 2145,
+            "circular_error_total": 7001,
+            "improved": 14,
+            "worsened": 31
+          },
+          "dose_025": {
+            "count": 2192,
+            "expected": 28,
+            "opposite": 17,
+            "unchanged": 1780,
+            "circular_error_total": 7949,
+            "improved": 115,
+            "worsened": 264
+          },
+          "dose_050": {
+            "count": 2192,
+            "expected": 97,
+            "opposite": 48,
+            "unchanged": 911,
+            "circular_error_total": 9990,
+            "improved": 354,
+            "worsened": 800
+          },
+          "dose_100": {
+            "count": 2192,
+            "expected": 144,
+            "opposite": 65,
+            "unchanged": 347,
+            "circular_error_total": 12288,
+            "improved": 488,
+            "worsened": 1208
+          },
+          "native": {
+            "count": 2192,
+            "expected": 22,
+            "opposite": 1,
+            "unchanged": 2057,
+            "circular_error_total": 6739,
+            "improved": 76,
+            "worsened": 33
+          },
+          "global_calibrated": {
+            "count": 2192,
+            "expected": 22,
+            "opposite": 1,
+            "unchanged": 2076,
+            "circular_error_total": 6703,
+            "improved": 71,
+            "worsened": 21,
+            "applied": 248
+          },
+          "ridge_gate": {
+            "count": 2192,
+            "expected": 19,
+            "opposite": 1,
+            "unchanged": 2084,
+            "circular_error_total": 6721,
+            "improved": 63,
+            "worsened": 21,
+            "applied": 281
+          },
+          "held_oracle_menu": {
+            "count": 2192,
+            "expected": 216,
+            "opposite": 0,
+            "unchanged": 1520,
+            "circular_error_total": 5244,
+            "improved": 672,
+            "worsened": 0
+          }
+        }
+      }
+    }
+  },
+  "perfect_grid": {
+    "fourier": {
+      "primary": {
+        "zero": {
+          "count": 5988,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 5988,
+          "circular_error_total": 17468,
+          "improved": 0,
+          "worsened": 0
+        },
+        "dose_00625": {
+          "count": 5988,
+          "expected": 0,
+          "opposite": 1,
+          "unchanged": 5952,
+          "circular_error_total": 17574,
+          "improved": 8,
+          "worsened": 25
+        },
+        "dose_0125": {
+          "count": 5988,
+          "expected": 6,
+          "opposite": 6,
+          "unchanged": 5704,
+          "circular_error_total": 18385,
+          "improved": 60,
+          "worsened": 198
+        },
+        "dose_025": {
+          "count": 5988,
+          "expected": 49,
+          "opposite": 23,
+          "unchanged": 4381,
+          "circular_error_total": 22715,
+          "improved": 375,
+          "worsened": 1126
+        },
+        "dose_050": {
+          "count": 5988,
+          "expected": 173,
+          "opposite": 57,
+          "unchanged": 1930,
+          "circular_error_total": 30828,
+          "improved": 959,
+          "worsened": 2833
+        },
+        "dose_100": {
+          "count": 5988,
+          "expected": 239,
+          "opposite": 118,
+          "unchanged": 638,
+          "circular_error_total": 36542,
+          "improved": 1190,
+          "worsened": 3878
+        },
+        "native": {
+          "count": 5988,
+          "expected": 199,
+          "opposite": 72,
+          "unchanged": 2826,
+          "circular_error_total": 25490,
+          "improved": 968,
+          "worsened": 1968
+        },
+        "global_calibrated": {
+          "count": 5988,
+          "expected": 77,
+          "opposite": 5,
+          "unchanged": 5661,
+          "circular_error_total": 17135,
+          "improved": 237,
+          "worsened": 80,
+          "applied": 1020
+        },
+        "ridge_gate": {
+          "count": 5988,
+          "expected": 69,
+          "opposite": 5,
+          "unchanged": 5698,
+          "circular_error_total": 17042,
+          "improved": 227,
+          "worsened": 56,
+          "applied": 795
+        },
+        "held_oracle_menu": {
+          "count": 5988,
+          "expected": 390,
+          "opposite": 0,
+          "unchanged": 4239,
+          "circular_error_total": 12861,
+          "improved": 1749,
+          "worsened": 0
+        }
+      },
+      "extra_offsets": {
+        "zero": {
+          "count": 3424,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 3424,
+          "circular_error_total": 10892,
+          "improved": 0,
+          "worsened": 0
+        },
+        "dose_00625": {
+          "count": 3424,
+          "expected": 2,
+          "opposite": 0,
+          "unchanged": 3408,
+          "circular_error_total": 10971,
+          "improved": 2,
+          "worsened": 13
+        },
+        "dose_0125": {
+          "count": 3424,
+          "expected": 7,
+          "opposite": 2,
+          "unchanged": 3307,
+          "circular_error_total": 11260,
+          "improved": 37,
+          "worsened": 73
+        },
+        "dose_025": {
+          "count": 3424,
+          "expected": 43,
+          "opposite": 21,
+          "unchanged": 2622,
+          "circular_error_total": 13455,
+          "improved": 216,
+          "worsened": 546
+        },
+        "dose_050": {
+          "count": 3424,
+          "expected": 145,
+          "opposite": 108,
+          "unchanged": 1232,
+          "circular_error_total": 17437,
+          "improved": 580,
+          "worsened": 1483
+        },
+        "dose_100": {
+          "count": 3424,
+          "expected": 211,
+          "opposite": 163,
+          "unchanged": 451,
+          "circular_error_total": 19895,
+          "improved": 755,
+          "worsened": 2052
+        },
+        "native": {
+          "count": 3424,
+          "expected": 161,
+          "opposite": 86,
+          "unchanged": 1298,
+          "circular_error_total": 16727,
+          "improved": 606,
+          "worsened": 1401
+        },
+        "global_calibrated": {
+          "count": 3424,
+          "expected": 16,
+          "opposite": 0,
+          "unchanged": 3204,
+          "circular_error_total": 10818,
+          "improved": 118,
+          "worsened": 51,
+          "applied": 602
+        },
+        "ridge_gate": {
+          "count": 3424,
+          "expected": 13,
+          "opposite": 1,
+          "unchanged": 3264,
+          "circular_error_total": 10768,
+          "improved": 88,
+          "worsened": 34,
+          "applied": 424
+        },
+        "held_oracle_menu": {
+          "count": 3424,
+          "expected": 333,
+          "opposite": 0,
+          "unchanged": 2288,
+          "circular_error_total": 8274,
+          "improved": 1136,
+          "worsened": 0
+        }
+      }
+    },
+    "kernel": {
+      "primary": {
+        "zero": {
+          "count": 5988,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 5988,
+          "circular_error_total": 17468,
+          "improved": 0,
+          "worsened": 0
+        },
+        "dose_00625": {
+          "count": 5988,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 5951,
+          "circular_error_total": 17603,
+          "improved": 7,
+          "worsened": 28
+        },
+        "dose_0125": {
+          "count": 5988,
+          "expected": 4,
+          "opposite": 5,
+          "unchanged": 5710,
+          "circular_error_total": 18396,
+          "improved": 55,
+          "worsened": 206
+        },
+        "dose_025": {
+          "count": 5988,
+          "expected": 50,
+          "opposite": 16,
+          "unchanged": 4580,
+          "circular_error_total": 21817,
+          "improved": 346,
+          "worsened": 973
+        },
+        "dose_050": {
+          "count": 5988,
+          "expected": 142,
+          "opposite": 66,
+          "unchanged": 2325,
+          "circular_error_total": 29218,
+          "improved": 916,
+          "worsened": 2528
+        },
+        "dose_100": {
+          "count": 5988,
+          "expected": 175,
+          "opposite": 131,
+          "unchanged": 1005,
+          "circular_error_total": 35700,
+          "improved": 1115,
+          "worsened": 3594
+        },
+        "native": {
+          "count": 5988,
+          "expected": 53,
+          "opposite": 11,
+          "unchanged": 5478,
+          "circular_error_total": 18345,
+          "improved": 226,
+          "worsened": 255
+        },
+        "global_calibrated": {
+          "count": 5988,
+          "expected": 23,
+          "opposite": 1,
+          "unchanged": 5901,
+          "circular_error_total": 17315,
+          "improved": 70,
+          "worsened": 12,
+          "applied": 618
+        },
+        "ridge_gate": {
+          "count": 5988,
+          "expected": 20,
+          "opposite": 1,
+          "unchanged": 5908,
+          "circular_error_total": 17338,
+          "improved": 63,
+          "worsened": 13,
+          "applied": 686
+        },
+        "held_oracle_menu": {
+          "count": 5988,
+          "expected": 289,
+          "opposite": 0,
+          "unchanged": 4410,
+          "circular_error_total": 13416,
+          "improved": 1578,
+          "worsened": 0
+        }
+      },
+      "extra_offsets": {
+        "zero": {
+          "count": 3424,
+          "expected": 0,
+          "opposite": 0,
+          "unchanged": 3424,
+          "circular_error_total": 10892,
+          "improved": 0,
+          "worsened": 0
+        },
+        "dose_00625": {
+          "count": 3424,
+          "expected": 1,
+          "opposite": 0,
+          "unchanged": 3407,
+          "circular_error_total": 10950,
+          "improved": 4,
+          "worsened": 12
+        },
+        "dose_0125": {
+          "count": 3424,
+          "expected": 8,
+          "opposite": 2,
+          "unchanged": 3308,
+          "circular_error_total": 11263,
+          "improved": 30,
+          "worsened": 82
+        },
+        "dose_025": {
+          "count": 3424,
+          "expected": 42,
+          "opposite": 20,
+          "unchanged": 2641,
+          "circular_error_total": 13264,
+          "improved": 206,
+          "worsened": 533
+        },
+        "dose_050": {
+          "count": 3424,
+          "expected": 134,
+          "opposite": 70,
+          "unchanged": 1333,
+          "circular_error_total": 16748,
+          "improved": 563,
+          "worsened": 1381
+        },
+        "dose_100": {
+          "count": 3424,
+          "expected": 215,
+          "opposite": 119,
+          "unchanged": 497,
+          "circular_error_total": 19826,
+          "improved": 768,
+          "worsened": 1969
+        },
+        "native": {
+          "count": 3424,
+          "expected": 46,
+          "opposite": 3,
+          "unchanged": 3050,
+          "circular_error_total": 11583,
+          "improved": 157,
+          "worsened": 189
+        },
+        "global_calibrated": {
+          "count": 3424,
+          "expected": 22,
+          "opposite": 1,
+          "unchanged": 3308,
+          "circular_error_total": 10739,
+          "improved": 71,
+          "worsened": 21,
+          "applied": 340
+        },
+        "ridge_gate": {
+          "count": 3424,
+          "expected": 19,
+          "opposite": 1,
+          "unchanged": 3316,
+          "circular_error_total": 10757,
+          "improved": 63,
+          "worsened": 21,
+          "applied": 413
+        },
+        "held_oracle_menu": {
+          "count": 3424,
+          "expected": 325,
+          "opposite": 0,
+          "unchanged": 2350,
+          "circular_error_total": 8375,
+          "improved": 1074,
+          "worsened": 0
+        }
+      }
+    }
+  },
+  "wins_ties_losses_with_respect_to_no_edit": {
+    "fourier": {
+      "primary": {
+        "global_calibrated": [
+          3,
+          7,
+          2
+        ],
+        "ridge_gate": [
+          4,
+          7,
+          1
+        ],
+        "held_oracle_menu": [
+          12,
+          0,
+          0
+        ]
+      },
+      "extra_offsets": {
+        "global_calibrated": [
+          2,
+          8,
+          2
+        ],
+        "ridge_gate": [
+          3,
+          9,
+          0
+        ],
+        "held_oracle_menu": [
+          12,
+          0,
+          0
+        ]
+      }
+    },
+    "kernel": {
+      "primary": {
+        "global_calibrated": [
+          3,
+          9,
+          0
+        ],
+        "ridge_gate": [
+          2,
+          10,
+          0
+        ],
+        "held_oracle_menu": [
+          12,
+          0,
+          0
+        ]
+      },
+      "extra_offsets": {
+        "global_calibrated": [
+          2,
+          10,
+          0
+        ],
+        "ridge_gate": [
+          2,
+          10,
+          0
+        ],
+        "held_oracle_menu": [
+          12,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "calibration_probes": 7628,
+  "actions": {
+    "fourier": {
+      "zero": 17,
+      "dose_00625": 2,
+      "native": 4,
+      "dose_0125": 1
+    },
+    "kernel": {
+      "zero": 20,
+      "dose_00625": 1,
+      "native": 3
+    }
+  }
+}
