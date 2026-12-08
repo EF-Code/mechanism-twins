@@ -27,6 +27,8 @@ Mechanism Twins is a standalone project within [Applied Machine Hermeneutics](ht
 
 | [v0.16: Input features](input-features.md) | Can different features lower error at the same evidence budget and loss? | Circular anchors reduced error versus Fourier and shuffled features in both cohorts, but remained well above no edit. |
 
+| [v0.17: Objectives and combined variants](objectives-factorial.md) | Does changing the loss help alone or with more data and alternate features? | Output-aware losses increased exact hits but not mean accuracy. The full mixed combination reached 2.96% exact against 0.54% originally, with slightly higher error; no edit remained better on mean error. |
+
 ## Synthesis
 
 **What the experiments support.** Equal behavioral scores can conceal different causes in designed controls. Labeled interventions add information beyond ordinary examples; their value and the benefit of neural predictors depend on the target and evidence budget. In the learned modular-addition transformers, jointly replaying an operand's keys and values reproduces natural replacement. The corresponding isolated effects do not capture the joint effect.
@@ -37,4 +39,4 @@ Mechanism Twins is a standalone project within [Applied Machine Hermeneutics](ht
 
 ## Controlled error-reduction sequence
 
-The [data-budget study](activation-budget.md) varies fit identities only. The [feature study](input-features.md) then compared input representations on the same evidence and reconstruction objective. The remaining stage fixes the input representation and compares objectives. In all three, distinguish hitting the requested shift from reducing average error.
+The [data-budget study](activation-budget.md) varies fit identities only. The [feature study](input-features.md) then compared input representations on the same evidence and reconstruction objective. The [objective and factorial study](objectives-factorial.md) completed this sequence on disjoint cohorts. Combining the changes produced more exact shifts but did not beat no edit on average error. A claim of useful editing requires both measures, with abstention and edit size reported. In all three, distinguish hitting the requested shift from reducing average error.
