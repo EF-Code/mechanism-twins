@@ -4,6 +4,10 @@ Mechanism Twins studies when two models with the same observed predictions can b
 
 [Research log](docs/research-log.md) tracks each hypothesis, result, and limitation.
 
+## Independent key and value doses
+
+On eight fresh modular-addition transformers, separate validation-selected doses did not improve the compact editor. Actual donor directions lowered mean circular error by 31.9% under the same scaling. See the [block-dose report](docs/block-dose.md).
+
 ## Key/value audit
 
 On the modular-addition task, value-only edits recovered many counterfactual outputs, but joint key and value edits reproduced whole-token substitution. Removing the mixed attention term sharply reduced exact success. See the [factorial intervention report](docs/key-value-audit.md).

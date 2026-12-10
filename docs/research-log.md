@@ -29,6 +29,8 @@ Mechanism Twins is a standalone project within [Applied Machine Hermeneutics](ht
 
 | [v0.17: Objectives and combined variants](objectives-factorial.md) | Does changing the loss help alone or with more data and alternate features? | Output-aware losses increased exact hits but not mean accuracy. The full mixed combination reached 2.96% exact against 0.54% originally, with slightly higher error; no edit remained better on mean error. |
 
+| [v0.18: Independent key/value doses](block-dose.md) | Does the shared dose constrain the fit-only editor? | Separate doses did not beat shared calibration or no edit. Actual donor directions cut error by 31.9% under the same scaling. |
+
 ## Synthesis
 
 **What the experiments support.** Equal behavioral scores can conceal different causes in designed controls. Labeled interventions add information beyond ordinary examples; their value and the benefit of neural predictors depend on the target and evidence budget. In the learned modular-addition transformers, jointly replaying an operand's keys and values reproduces natural replacement. The corresponding isolated effects do not capture the joint effect.

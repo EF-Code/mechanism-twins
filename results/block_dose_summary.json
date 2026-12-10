@@ -1,0 +1,305 @@
+{
+  "protocol": "mechanism-twins-block-dose-v1",
+  "runtime": {
+    "environment": "Google Colab CPU",
+    "torch": "2.14.1+cpu",
+    "numpy": "2.4.6"
+  },
+  "roots": [
+    14731,
+    19301
+  ],
+  "raw_export_sha256": "8501dbab6c9868f0b7c6574aacc795b0b910ae7b7b5586432524edda4703b51b",
+  "metrics": {
+    "no_edit": {
+      "count": 3468,
+      "circular_error_total": 11460,
+      "exact": 0,
+      "improved": 0,
+      "harmed": 0,
+      "mean_circular_error": 3.3044982698961936
+    },
+    "full_donor": {
+      "count": 3468,
+      "circular_error_total": 0,
+      "exact": 3468,
+      "improved": 3468,
+      "harmed": 0,
+      "mean_circular_error": 0
+    },
+    "ridge:shared": {
+      "count": 3468,
+      "circular_error_total": 11689,
+      "exact": 21,
+      "improved": 21,
+      "harmed": 94,
+      "sites_nonzero": 4,
+      "mean_circular_error": 3.3705305651672433
+    },
+    "ridge:separate": {
+      "count": 3468,
+      "circular_error_total": 11738,
+      "exact": 20,
+      "improved": 24,
+      "harmed": 107,
+      "sites_nonzero": 5,
+      "mean_circular_error": 3.3846597462514416
+    },
+    "ridge:key_only": {
+      "count": 3468,
+      "circular_error_total": 11515,
+      "exact": 6,
+      "improved": 10,
+      "harmed": 14,
+      "sites_nonzero": 3,
+      "mean_circular_error": 3.3203575547866206
+    },
+    "ridge:value_only": {
+      "count": 3468,
+      "circular_error_total": 11762,
+      "exact": 20,
+      "improved": 20,
+      "harmed": 112,
+      "sites_nonzero": 4,
+      "mean_circular_error": 3.391580161476355
+    },
+    "ridge:held_site_oracle": {
+      "count": 3468,
+      "circular_error_total": 11379,
+      "exact": 8,
+      "improved": 47,
+      "harmed": 9,
+      "mean_circular_error": 3.2811418685121105
+    },
+    "ridge:held_query_oracle": {
+      "count": 3468,
+      "circular_error_total": 7458,
+      "exact": 370,
+      "improved": 1506,
+      "harmed": 0,
+      "mean_circular_error": 2.1505190311418687
+    },
+    "donor_direction:shared": {
+      "count": 3468,
+      "circular_error_total": 7809,
+      "exact": 2471,
+      "improved": 2605,
+      "harmed": 710,
+      "sites_nonzero": 14,
+      "mean_circular_error": 2.2517301038062283
+    },
+    "donor_direction:separate": {
+      "count": 3468,
+      "circular_error_total": 7809,
+      "exact": 2471,
+      "improved": 2605,
+      "harmed": 710,
+      "sites_nonzero": 14,
+      "mean_circular_error": 2.2517301038062283
+    },
+    "donor_direction:key_only": {
+      "count": 3468,
+      "circular_error_total": 11479,
+      "exact": 8,
+      "improved": 8,
+      "harmed": 7,
+      "sites_nonzero": 6,
+      "mean_circular_error": 3.3099769319492505
+    },
+    "donor_direction:value_only": {
+      "count": 3468,
+      "circular_error_total": 11701,
+      "exact": 146,
+      "improved": 215,
+      "harmed": 158,
+      "sites_nonzero": 8,
+      "mean_circular_error": 3.3739907727797003
+    },
+    "donor_direction:held_site_oracle": {
+      "count": 3468,
+      "circular_error_total": 6700,
+      "exact": 2270,
+      "improved": 2377,
+      "harmed": 451,
+      "mean_circular_error": 1.9319492502883506
+    },
+    "donor_direction:held_query_oracle": {
+      "count": 3468,
+      "circular_error_total": 1279,
+      "exact": 2925,
+      "improved": 3148,
+      "harmed": 0,
+      "mean_circular_error": 0.368800461361015
+    }
+  },
+  "models": [
+    {
+      "seed": 326731,
+      "modulus": 23,
+      "grid_accuracy": 1,
+      "circular_error_totals": {
+        "no_edit": 92,
+        "full_donor": 0,
+        "ridge:shared": 217,
+        "ridge:separate": 217,
+        "ridge:key_only": 128,
+        "ridge:value_only": 260,
+        "ridge:held_site_oracle": 87,
+        "ridge:held_query_oracle": 42,
+        "donor_direction:shared": 68,
+        "donor_direction:separate": 68,
+        "donor_direction:key_only": 110,
+        "donor_direction:value_only": 58,
+        "donor_direction:held_site_oracle": 0,
+        "donor_direction:held_query_oracle": 0
+      }
+    },
+    {
+      "seed": 326732,
+      "modulus": 23,
+      "grid_accuracy": 1,
+      "circular_error_totals": {
+        "no_edit": 276,
+        "full_donor": 0,
+        "ridge:shared": 276,
+        "ridge:separate": 276,
+        "ridge:key_only": 276,
+        "ridge:value_only": 276,
+        "ridge:held_site_oracle": 276,
+        "ridge:held_query_oracle": 204,
+        "donor_direction:shared": 71,
+        "donor_direction:separate": 71,
+        "donor_direction:key_only": 270,
+        "donor_direction:value_only": 444,
+        "donor_direction:held_site_oracle": 71,
+        "donor_direction:held_query_oracle": 18
+      }
+    },
+    {
+      "seed": 326831,
+      "modulus": 31,
+      "grid_accuracy": 1,
+      "circular_error_totals": {
+        "no_edit": 4092,
+        "full_donor": 0,
+        "ridge:shared": 4092,
+        "ridge:separate": 4092,
+        "ridge:key_only": 4092,
+        "ridge:value_only": 4092,
+        "ridge:held_site_oracle": 4092,
+        "ridge:held_query_oracle": 2856,
+        "donor_direction:shared": 2762,
+        "donor_direction:separate": 2762,
+        "donor_direction:key_only": 4092,
+        "donor_direction:value_only": 4092,
+        "donor_direction:held_site_oracle": 1813,
+        "donor_direction:held_query_oracle": 146
+      }
+    },
+    {
+      "seed": 326832,
+      "modulus": 31,
+      "grid_accuracy": 1,
+      "circular_error_totals": {
+        "no_edit": 2232,
+        "full_donor": 0,
+        "ridge:shared": 2232,
+        "ridge:separate": 2251,
+        "ridge:key_only": 2251,
+        "ridge:value_only": 2232,
+        "ridge:held_site_oracle": 2228,
+        "ridge:held_query_oracle": 1463,
+        "donor_direction:shared": 1361,
+        "donor_direction:separate": 1361,
+        "donor_direction:key_only": 2232,
+        "donor_direction:value_only": 2348,
+        "donor_direction:held_site_oracle": 1361,
+        "donor_direction:held_query_oracle": 234
+      }
+    },
+    {
+      "seed": 331301,
+      "modulus": 23,
+      "grid_accuracy": 1,
+      "circular_error_totals": {
+        "no_edit": 460,
+        "full_donor": 0,
+        "ridge:shared": 460,
+        "ridge:separate": 460,
+        "ridge:key_only": 460,
+        "ridge:value_only": 460,
+        "ridge:held_site_oracle": 398,
+        "ridge:held_query_oracle": 252,
+        "donor_direction:shared": 460,
+        "donor_direction:separate": 460,
+        "donor_direction:key_only": 460,
+        "donor_direction:value_only": 460,
+        "donor_direction:held_site_oracle": 440,
+        "donor_direction:held_query_oracle": 189
+      }
+    },
+    {
+      "seed": 331302,
+      "modulus": 23,
+      "grid_accuracy": 1,
+      "circular_error_totals": {
+        "no_edit": 92,
+        "full_donor": 0,
+        "ridge:shared": 196,
+        "ridge:separate": 226,
+        "ridge:key_only": 92,
+        "ridge:value_only": 226,
+        "ridge:held_site_oracle": 92,
+        "ridge:held_query_oracle": 82,
+        "donor_direction:shared": 30,
+        "donor_direction:separate": 30,
+        "donor_direction:key_only": 99,
+        "donor_direction:value_only": 83,
+        "donor_direction:held_site_oracle": 14,
+        "donor_direction:held_query_oracle": 0
+      }
+    },
+    {
+      "seed": 331401,
+      "modulus": 31,
+      "grid_accuracy": 1,
+      "circular_error_totals": {
+        "no_edit": 2108,
+        "full_donor": 0,
+        "ridge:shared": 2108,
+        "ridge:separate": 2108,
+        "ridge:key_only": 2108,
+        "ridge:value_only": 2108,
+        "ridge:held_site_oracle": 2102,
+        "ridge:held_query_oracle": 1317,
+        "donor_direction:shared": 897,
+        "donor_direction:separate": 897,
+        "donor_direction:key_only": 2108,
+        "donor_direction:value_only": 2108,
+        "donor_direction:held_site_oracle": 897,
+        "donor_direction:held_query_oracle": 151
+      }
+    },
+    {
+      "seed": 331402,
+      "modulus": 31,
+      "grid_accuracy": 1,
+      "circular_error_totals": {
+        "no_edit": 2108,
+        "full_donor": 0,
+        "ridge:shared": 2108,
+        "ridge:separate": 2108,
+        "ridge:key_only": 2108,
+        "ridge:value_only": 2108,
+        "ridge:held_site_oracle": 2104,
+        "ridge:held_query_oracle": 1242,
+        "donor_direction:shared": 2160,
+        "donor_direction:separate": 2160,
+        "donor_direction:key_only": 2108,
+        "donor_direction:value_only": 2108,
+        "donor_direction:held_site_oracle": 2104,
+        "donor_direction:held_query_oracle": 541
+      }
+    }
+  ]
+}
