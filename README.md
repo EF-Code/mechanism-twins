@@ -4,6 +4,10 @@ Mechanism Twins studies when two models with the same observed predictions can b
 
 [Research log](docs/research-log.md) tracks each hypothesis, result, and limitation.
 
+## Blinded discrimination with matched decoys
+
+Across two synthetic replications, four patches selected for candidate disagreement identified the exact hidden hypothesis on 66.3% and 67.7% of gated-interaction targets, compared with 36.3% and 39.7% for random patches. The reject option rarely detected a close missing candidate. See the [benchmark and its limits](docs/blind-discrimination.md).
+
 ## Independent key and value doses
 
 On eight fresh modular-addition transformers, separate validation-selected doses did not improve the compact editor. Actual donor directions lowered mean circular error by 31.9% under the same scaling. See the [block-dose report](docs/block-dose.md).
@@ -58,3 +62,4 @@ See the [machine-readable results](results/controlled_xor.json) and [experimenta
 ## Scope
 
 The XOR pilot is a controlled validation fixture, not a benchmark of trained interpreters. The dependencies are intentionally built into the models and the patch locations are known. The blinded target experiment above tests intervention prediction with hidden rotations, but does not validate recovery of an internal algorithm.
+

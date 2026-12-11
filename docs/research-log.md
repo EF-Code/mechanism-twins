@@ -31,6 +31,8 @@ Mechanism Twins is a standalone project within [Applied Machine Hermeneutics](ht
 
 | [v0.18: Independent key/value doses](block-dose.md) | Does the shared dose constrain the fit-only editor? | Separate doses did not beat shared calibration or no edit. Actual donor directions cut error by 31.9% under the same scaling. |
 
+| [v0.19: Matched-decoy discrimination](blind-discrimination.md) | Can targeted interventions rank exact twins against close alternatives? | Four active patches beat random acquisition in both replications on each synthetic family. With candidate predictions supplied, coarse retrieval was easier than exact identification; near-absent hypotheses usually passed the reject test. |
+
 ## Synthesis
 
 **What the experiments support.** Equal behavioral scores can conceal different causes in designed controls. Labeled interventions add information beyond ordinary examples; their value and the benefit of neural predictors depend on the target and evidence budget. In the learned modular-addition transformers, jointly replaying an operand's keys and values reproduces natural replacement. The corresponding isolated effects do not capture the joint effect.
@@ -42,3 +44,4 @@ Mechanism Twins is a standalone project within [Applied Machine Hermeneutics](ht
 ## Controlled error-reduction sequence
 
 The [data-budget study](activation-budget.md) varies fit identities only. The [feature study](input-features.md) then compared input representations on the same evidence and reconstruction objective. The [objective and factorial study](objectives-factorial.md) completed this sequence on disjoint cohorts. Combining the changes produced more exact shifts but did not beat no edit on average error. A claim of useful editing requires both measures, with abstention and edit size reported. In all three, distinguish hitting the requested shift from reducing average error.
+
