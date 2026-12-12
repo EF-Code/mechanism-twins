@@ -23,6 +23,8 @@ With matched shams under the noise shift, Studentization reduced false rejection
 
 The guarantee requires independent Gaussian errors with a common variance in sham and identifying measurements. The stale-sham control shows that contemporaneous but unrepresentative shams could fail as well. This does not address correlation, hypothesis prediction error, or mismatch outside the candidate plane. For measured interventions, compare repeatability on sham and identifying patches before increasing the acquisition budget.
 
+The [frozen BERT-Tiny audit](frozen-noise-audit.md) compares repeatability and actual activation-storage errors in shams and live patches at the same budget.
+
 ## Reproduce
 
 ```sh
