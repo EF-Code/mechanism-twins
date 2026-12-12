@@ -14,6 +14,8 @@ The [near-miss follow-up](docs/near-absence.md) tested a reject option based on 
 
 On two fixed BERT-Tiny patch grids, [direct FP32 comparisons](docs/live-precision-audit.md) found one BF16 ordering reversal despite no sign reversals. Rounding the tokens outside the patch site also contributed materially to the error.
 
+The [FP8 follow-up](docs/fp8-live-audit.md) found that scaled E4M3FN preserved the tested effect signs but reversed 13 within-pair rankings. FP16 retained every tested rank.
+
 ## Independent key and value doses
 
 On eight fresh modular-addition transformers, separate validation-selected doses did not improve the compact editor. Actual donor directions lowered mean circular error by 31.9% under the same scaling. See the [block-dose report](docs/block-dose.md).
