@@ -25,6 +25,8 @@ As a secondary scale check, BF16 error was 4.8% of the context-control effect RM
 
 Keep exact identity shams as a wiring check. For storage error, measure both live and nontrivial control patches against a common FP32 reference rather than turn a zero identity variance into a rejection threshold. This audit does not support adding identifying patches or importing a common Gaussian variance estimate to an arbitrary deployment.
 
+The [score-blind matching follow-up](matched-storage-controls.md) compares natural and norm-scaled controls on a disjoint 32-slot grid.
+
 ## Reproduce
 
 Download `model.safetensors` and `vocab.txt` from the pinned revision above. On a CPU environment with NumPy and SciPy:
