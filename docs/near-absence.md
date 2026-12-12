@@ -32,6 +32,8 @@ The controls distinguish specificity from robustness. At 32 patches on the gated
 
 This is a CPU simulation with known signature geometry and noise, not a training run or evidence of transformer mechanism recovery. A useful next experiment would estimate noise from repeated patches and allocate patches to separate a candidate from a continuous alternative, rather than optimize only separation among the listed candidates.
 
+The [sham-noise follow-up](noise-calibration.md) checks calibration while keeping the identifying budget fixed at 32.
+
 ## Reproduce
 
 Run from the repository root with Python and NumPy:
