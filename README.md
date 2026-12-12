@@ -8,6 +8,8 @@ Mechanism Twins studies when two models with the same observed predictions can b
 
 Across two synthetic replications, four patches selected for candidate disagreement identified the exact hidden hypothesis on 66.3% and 67.7% of gated-interaction targets, compared with 36.3% and 39.7% for random patches. The reject option rarely detected a close missing candidate. See the [benchmark and its limits](docs/blind-discrimination.md).
 
+The [near-miss follow-up](docs/near-absence.md) tested a reject option based on the candidate response span. It detected 30–32% of close omissions with 32 patches on gated-interaction targets, versus 8–10% for the original residual. Most close omissions still went undetected.
+
 ## Independent key and value doses
 
 On eight fresh modular-addition transformers, separate validation-selected doses did not improve the compact editor. Actual donor directions lowered mean circular error by 31.9% under the same scaling. See the [block-dose report](docs/block-dose.md).

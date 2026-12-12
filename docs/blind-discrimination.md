@@ -28,6 +28,8 @@ With four active patches, the correct decoy *pair* was retrieved on all tested t
 
 A forced ranking can look plausible when no candidate is correct. For the active least-squares policy, add a reject option: if the best residual sum of squares is significant at 5% under the known noise distribution, reject all six. This is conservative for a true listed candidate under independent Gaussian measurement noise. At four patches on the gated family, the test rejected 98.7% / 97.7% of targets 0.60 radians from the nearest candidate, but only 11.0% / 13.3% of targets 0.09 radians away. False rejection of listed targets was 2.7% / 3.7%. The near-absent case is unresolved; the procedure cannot reliably tell a close decoy from a missing hypothesis. Real use would also need to estimate noise, account for hypothesis prediction error, and validate the test under those conditions.
 
+The [near-miss follow-up](near-absence.md) separates conditional calibration from a statistic targeted at candidate variation and tests the limits under noise misspecification.
+
 ## Scope and reproduction
 
 This benchmark checks discrimination and abstention for specified hypotheses with known response signatures. It does not recover an internal algorithm of a trained transformer, measure the cost of producing candidate predictions, or prove identification outside the tested families. A stronger next test is to generate imperfect candidate signatures from restricted information on frozen trained checkpoints and measure whether the acquisition and abstention gains survive.
