@@ -16,6 +16,8 @@ On two fixed BERT-Tiny patch grids, [direct FP32 comparisons](docs/live-precisio
 
 The [FP8 follow-up](docs/fp8-live-audit.md) found that scaled E4M3FN preserved the tested effect signs but reversed 13 within-pair rankings. FP16 retained every tested rank.
 
+The [FP16 readout audit](docs/fp16-readout-audit.md) found that storing individual logits in FP16 reversed 10 of 96 within-pair orders on FP16-stored activations. Rounding only the paired effect preserved all tested orders.
+
 ## Independent key and value doses
 
 On eight fresh modular-addition transformers, separate validation-selected doses did not improve the compact editor. Actual donor directions lowered mean circular error by 31.9% under the same scaling. See the [block-dose report](docs/block-dose.md).

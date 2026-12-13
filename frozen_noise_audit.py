@@ -77,13 +77,18 @@ class FrozenBert:
              w["bert.embeddings.token_type_embeddings.weight"][0])
         return self.block(self.norm(x, "bert.embeddings.LayerNorm"), 0)
 
-    def readout(self, captured, mask_pos, output_tokens):
+    def logits(self, captured, mask_pos, output_tokens):
+        """Read raw FP32 logits in the requested token order."""
         mask = self.block(captured, 1)[mask_pos]
         transformed = self.norm(self.gelu(self.linear(mask, "cls.predictions.transform.dense")),
                                 "cls.predictions.transform.LayerNorm")
         ids = [self.vocab[t] for t in output_tokens]
         logits = self.w["bert.embeddings.word_embeddings.weight"][ids] @ transformed
         logits += self.w["cls.predictions.bias"][ids]
+        return logits
+
+    def readout(self, captured, mask_pos, output_tokens):
+        logits = self.logits(captured, mask_pos, output_tokens)
         return float(logits[0] - logits[1])
 
 
