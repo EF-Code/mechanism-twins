@@ -36,3 +36,46 @@ OPENBLAS_NUM_THREADS=2 python checkpoint_readout_transfer.py \
   --checkpoint /path/to/bert-base-assets \
   --out results/checkpoint_readout_transfer.json
 ```
+
+## Results
+
+All 192 held-out slots (96 per boundary) yielded nonzero reference effects
+and 480 strict within-adjective subject orders. Counts are paired across
+precision layouts and are not independent samples across patch depths.
+
+| With FP16 activations | Reversed / tied orders out of 480 | Accepted by unchanged Tiny margin; wrong | Accepted by Base site-local margin; wrong |
+|---|---:|---:|---:|
+| FP32 readout | 0 / 0 | 480; 0 | 477; 0 |
+| Store individual logits in FP16 | 1 / 0 | 473; 1 | 464; 0 |
+| Store baseline/patched contrasts in FP16 | 0 / 3 | 469; 0 | 472; 0 |
+| Store the completed paired effect in FP16 | 0 / 0 | 480; 0 | 475; 0 |
+
+All four layouts preserved every sign, and both gates screened all 192
+signs without disagreement. This is a much wider-gap readout than the
+Tiny held-out comparison; a correct ordering does not by itself validate
+the error margin.
+
+**The storage rule transferred; the numerical margin did not.** For the
+paired-effect layout, the Tiny absolute calibration margin was
+0.00005865 logits. The Base error exceeded it at 90/96 early-site slots
+and 80/96 late-site slots. The separate Base calibrations set margins
+of 0.00373411 early and 0.00079751 late (about 64 and 14 times the Tiny
+margin). Those site-local margins screened 238/240 early and 237/240
+late orders, without errors. One early-slot absolute error exceeded even
+its Base calibration maximum; these empirical maxima are not formal
+bounds. Use a calibration collected for the model, patch site and
+storage path, and replay marginal orders in FP32.
+
+For an example of the risk with raw endpoints, in the shifted template
+at block 11 the `warm/cold` gap for `journey` over `dinner` was
++0.002158 logits in FP32. Individually rounding the logits changed
+the gap to −0.007813. The Tiny threshold was 0.006648 for orders,
+so it accepted the incorrect order; the Base-local threshold abstained.
+
+The generalized CPU interpreter reproduces the two published BERT-Tiny
+held-out grids exactly at the endpoint-logit level, in both activation
+storage modes, under the same single-threaded NumPy setup. The test
+suite passes 46 cases, including a capture/resume boundary test. The
+Base run verifies pinned weights and uses one implementation and CPU
+environment; it is not independent-transformer parity or evidence about
+GPU quantization kernels.
