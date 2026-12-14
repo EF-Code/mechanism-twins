@@ -41,15 +41,21 @@ def load_checkpoint(weights, vocab):
 
 
 class FrozenBert:
-    def __init__(self, weights, vocab):
+    def __init__(self, weights, vocab, *, layers=2, heads=2, layer_norm_eps=1e-12):
         self.w, self.vocab = weights, vocab
+        self.layers, self.heads = layers, heads
+        self.width = weights["bert.embeddings.word_embeddings.weight"].shape[-1]
+        if layers < 2 or heads < 1 or self.width % heads:
+            raise ValueError("unsupported BERT geometry")
+        self.head_width = self.width // heads
+        self.norm_eps = np.float32(layer_norm_eps)
 
     def linear(self, x, name):
         return x @ self.w[name + ".weight"].T + self.w[name + ".bias"]
 
     def norm(self, x, name):
         xc = x - x.mean(axis=-1, keepdims=True)
-        z = xc / np.sqrt((xc * xc).mean(axis=-1, keepdims=True) + np.float32(1e-12))
+        z = xc / np.sqrt((xc * xc).mean(axis=-1, keepdims=True) + self.norm_eps)
         return z * self.w[name + ".weight"] + self.w[name + ".bias"]
 
     @staticmethod
@@ -59,32 +65,47 @@ class FrozenBert:
     def block(self, x, layer):
         name = f"bert.encoder.layer.{layer}"
         heads = lambda name_: self.linear(x, name + ".attention.self." + name_).reshape(
-            len(x), 2, 64).transpose(1, 0, 2)
+            len(x), self.heads, self.head_width).transpose(1, 0, 2)
         q, k, v = (heads(p) for p in ("query", "key", "value"))
-        a = q @ k.transpose(0, 2, 1) / np.float32(8.)
+        a = q @ k.transpose(0, 2, 1) / np.float32(np.sqrt(self.head_width))
         exp = np.exp(a - a.max(axis=-1, keepdims=True))
-        y = ((exp / exp.sum(axis=-1, keepdims=True)) @ v).transpose(1, 0, 2).reshape(len(x), 128)
+        y = ((exp / exp.sum(axis=-1, keepdims=True)) @ v).transpose(1, 0, 2).reshape(len(x), self.width)
         y = self.norm(x + self.linear(y, name + ".attention.output.dense"),
                       name + ".attention.output.LayerNorm")
         z = self.gelu(self.linear(y, name + ".intermediate.dense"))
         return self.norm(y + self.linear(z, name + ".output.dense"), name + ".output.LayerNorm")
 
-    def capture(self, tokens):
+    def capture(self, tokens, *, through=1):
+        if not 0 < through < self.layers:
+            raise ValueError("patch site must have a downstream encoder block")
         ids = [self.vocab[t] for t in tokens]
         w = self.w
         x = (w["bert.embeddings.word_embeddings.weight"][ids] +
              w["bert.embeddings.position_embeddings.weight"][:len(ids)] +
              w["bert.embeddings.token_type_embeddings.weight"][0])
-        return self.block(self.norm(x, "bert.embeddings.LayerNorm"), 0)
+        x = self.norm(x, "bert.embeddings.LayerNorm")
+        for layer in range(through):
+            x = self.block(x, layer)
+        return x
 
-    def logits(self, captured, mask_pos, output_tokens):
+    def logits(self, captured, mask_pos, output_tokens, *, after=1):
         """Read raw FP32 logits in the requested token order."""
-        mask = self.block(captured, 1)[mask_pos]
+        if not 0 < after < self.layers:
+            raise ValueError("patch site must have a downstream encoder block")
+        hidden = captured
+        for layer in range(after, self.layers):
+            hidden = self.block(hidden, layer)
+        mask = hidden[mask_pos]
         transformed = self.norm(self.gelu(self.linear(mask, "cls.predictions.transform.dense")),
                                 "cls.predictions.transform.LayerNorm")
         ids = [self.vocab[t] for t in output_tokens]
-        logits = self.w["bert.embeddings.word_embeddings.weight"][ids] @ transformed
-        logits += self.w["cls.predictions.bias"][ids]
+        decoder = self.w.get("cls.predictions.decoder.weight",
+                             self.w["bert.embeddings.word_embeddings.weight"])
+        logits = decoder[ids] @ transformed
+        bias = self.w.get("cls.predictions.bias")
+        if bias is None:
+            bias = self.w["cls.predictions.decoder.bias"]
+        logits += bias[ids]
         return logits
 
     def readout(self, captured, mask_pos, output_tokens):
