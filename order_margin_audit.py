@@ -53,24 +53,27 @@ def screen(reference, stored, margin, subset=None):
                 replay_slots=len(replay_slots))
 
 
-def collect(model, template):
-    endpoints = {s: np.empty((len(SUBJECTS), len(PAIRS), 2, 2), dtype=np.float32)
+def collect(model, template, *, subjects=SUBJECTS, pairs=PAIRS, dose=1.0):
+    if not 0 < dose <= 1:
+        raise ValueError("patch dose must be in (0, 1]")
+    endpoints = {s: np.empty((len(subjects), len(pairs), 2, 2), dtype=np.float32)
                  for s in ("fp32", "fp16")}
-    for u, subject in enumerate(SUBJECTS):
-        for v, words in enumerate(PAIRS):
+    for u, subject in enumerate(subjects):
+        for v, words in enumerate(pairs):
             dst, site, mask = tokens(template, subject, words[0])
             src, source_site, source_mask = tokens(template, subject, words[1])
             if (site, mask) != (source_site, source_mask):
                 raise ValueError("unaligned patch")
             recipient, donor = model.capture(dst), model.capture(src)[site]
+            patch_site = donor if dose == 1 else recipient[site] + np.float32(dose) * (donor - recipient[site])
             for s, rows in endpoints.items():
                 idle = roundtrip(recipient, s)
                 active = idle.copy()
-                active[site] = roundtrip(donor, s)
+                active[site] = roundtrip(patch_site, s)
                 rows[u, v] = [model.logits(idle, mask, words), model.logits(active, mask, words)]
     return {k: np.asarray([delta(x, k.split("__")[1])
                            for x in endpoints[k.split("_")[0]].reshape(-1, 2, 2)]
-                          ).reshape(len(SUBJECTS), len(PAIRS)).tolist()
+                          ).reshape(len(subjects), len(pairs)).tolist()
             for k in (REF, *METHODS)}
 
 
