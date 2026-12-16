@@ -1,0 +1,560 @@
+{
+  "protocol": "fp16-mechanism-score-v1",
+  "numpy": "2.3.5",
+  "roots": [
+    174202,
+    210799
+  ],
+  "targets_per_family_per_root": 300,
+  "first_rejected_fp32": {
+    "4": 0.1366233080625534,
+    "16": 0.3786656856536865,
+    "32": 0.6651973724365234
+  },
+  "results": {
+    "174202": {
+      "direct/4/listed": {
+        "n": 300,
+        "early_winner_changes": 0,
+        "early_reject_changes": 0,
+        "late_winner_replay": 0,
+        "late_reject_replay": 0,
+        "late_either_replay": 0,
+        "late_wrong_accepted_winner": 0,
+        "late_wrong_accepted_reject": 0
+      },
+      "direct/4/near_absent": {
+        "n": 300,
+        "early_winner_changes": 0,
+        "early_reject_changes": 0,
+        "late_winner_replay": 0,
+        "late_reject_replay": 0,
+        "late_either_replay": 0,
+        "late_wrong_accepted_winner": 0,
+        "late_wrong_accepted_reject": 0
+      },
+      "direct/4/far_absent": {
+        "n": 300,
+        "early_winner_changes": 0,
+        "early_reject_changes": 0,
+        "late_winner_replay": 0,
+        "late_reject_replay": 0,
+        "late_either_replay": 0,
+        "late_wrong_accepted_winner": 0,
+        "late_wrong_accepted_reject": 0
+      },
+      "direct/16/listed": {
+        "n": 300,
+        "early_winner_changes": 0,
+        "early_reject_changes": 0,
+        "late_winner_replay": 0,
+        "late_reject_replay": 0,
+        "late_either_replay": 0,
+        "late_wrong_accepted_winner": 0,
+        "late_wrong_accepted_reject": 0
+      },
+      "direct/16/near_absent": {
+        "n": 300,
+        "early_winner_changes": 0,
+        "early_reject_changes": 0,
+        "late_winner_replay": 0,
+        "late_reject_replay": 0,
+        "late_either_replay": 0,
+        "late_wrong_accepted_winner": 0,
+        "late_wrong_accepted_reject": 0
+      },
+      "direct/16/far_absent": {
+        "n": 300,
+        "early_winner_changes": 0,
+        "early_reject_changes": 0,
+        "late_winner_replay": 0,
+        "late_reject_replay": 0,
+        "late_either_replay": 0,
+        "late_wrong_accepted_winner": 0,
+        "late_wrong_accepted_reject": 0
+      },
+      "direct/32/listed": {
+        "n": 300,
+        "early_winner_changes": 1,
+        "early_reject_changes": 1,
+        "late_winner_replay": 0,
+        "late_reject_replay": 0,
+        "late_either_replay": 0,
+        "late_wrong_accepted_winner": 0,
+        "late_wrong_accepted_reject": 0
+      },
+      "direct/32/near_absent": {
+        "n": 300,
+        "early_winner_changes": 0,
+        "early_reject_changes": 0,
+        "late_winner_replay": 0,
+        "late_reject_replay": 0,
+        "late_either_replay": 0,
+        "late_wrong_accepted_winner": 0,
+        "late_wrong_accepted_reject": 0
+      },
+      "direct/32/far_absent": {
+        "n": 300,
+        "early_winner_changes": 0,
+        "early_reject_changes": 0,
+        "late_winner_replay": 0,
+        "late_reject_replay": 0,
+        "late_either_replay": 0,
+        "late_wrong_accepted_winner": 0,
+        "late_wrong_accepted_reject": 0
+      },
+      "context_modulated/4/listed": {
+        "n": 300,
+        "early_winner_changes": 0,
+        "early_reject_changes": 0,
+        "late_winner_replay": 0,
+        "late_reject_replay": 0,
+        "late_either_replay": 0,
+        "late_wrong_accepted_winner": 0,
+        "late_wrong_accepted_reject": 0
+      },
+      "context_modulated/4/near_absent": {
+        "n": 300,
+        "early_winner_changes": 0,
+        "early_reject_changes": 0,
+        "late_winner_replay": 0,
+        "late_reject_replay": 0,
+        "late_either_replay": 0,
+        "late_wrong_accepted_winner": 0,
+        "late_wrong_accepted_reject": 0
+      },
+      "context_modulated/4/far_absent": {
+        "n": 300,
+        "early_winner_changes": 0,
+        "early_reject_changes": 0,
+        "late_winner_replay": 0,
+        "late_reject_replay": 0,
+        "late_either_replay": 0,
+        "late_wrong_accepted_winner": 0,
+        "late_wrong_accepted_reject": 0
+      },
+      "context_modulated/16/listed": {
+        "n": 300,
+        "early_winner_changes": 0,
+        "early_reject_changes": 0,
+        "late_winner_replay": 0,
+        "late_reject_replay": 0,
+        "late_either_replay": 0,
+        "late_wrong_accepted_winner": 0,
+        "late_wrong_accepted_reject": 0
+      },
+      "context_modulated/16/near_absent": {
+        "n": 300,
+        "early_winner_changes": 0,
+        "early_reject_changes": 0,
+        "late_winner_replay": 0,
+        "late_reject_replay": 0,
+        "late_either_replay": 0,
+        "late_wrong_accepted_winner": 0,
+        "late_wrong_accepted_reject": 0
+      },
+      "context_modulated/16/far_absent": {
+        "n": 300,
+        "early_winner_changes": 0,
+        "early_reject_changes": 0,
+        "late_winner_replay": 0,
+        "late_reject_replay": 0,
+        "late_either_replay": 0,
+        "late_wrong_accepted_winner": 0,
+        "late_wrong_accepted_reject": 0
+      },
+      "context_modulated/32/listed": {
+        "n": 300,
+        "early_winner_changes": 0,
+        "early_reject_changes": 0,
+        "late_winner_replay": 0,
+        "late_reject_replay": 0,
+        "late_either_replay": 0,
+        "late_wrong_accepted_winner": 0,
+        "late_wrong_accepted_reject": 0
+      },
+      "context_modulated/32/near_absent": {
+        "n": 300,
+        "early_winner_changes": 0,
+        "early_reject_changes": 0,
+        "late_winner_replay": 0,
+        "late_reject_replay": 0,
+        "late_either_replay": 0,
+        "late_wrong_accepted_winner": 0,
+        "late_wrong_accepted_reject": 0
+      },
+      "context_modulated/32/far_absent": {
+        "n": 300,
+        "early_winner_changes": 0,
+        "early_reject_changes": 0,
+        "late_winner_replay": 0,
+        "late_reject_replay": 0,
+        "late_either_replay": 0,
+        "late_wrong_accepted_winner": 0,
+        "late_wrong_accepted_reject": 0
+      },
+      "gated_interaction/4/listed": {
+        "n": 300,
+        "early_winner_changes": 0,
+        "early_reject_changes": 0,
+        "late_winner_replay": 0,
+        "late_reject_replay": 0,
+        "late_either_replay": 0,
+        "late_wrong_accepted_winner": 0,
+        "late_wrong_accepted_reject": 0
+      },
+      "gated_interaction/4/near_absent": {
+        "n": 300,
+        "early_winner_changes": 0,
+        "early_reject_changes": 0,
+        "late_winner_replay": 0,
+        "late_reject_replay": 0,
+        "late_either_replay": 0,
+        "late_wrong_accepted_winner": 0,
+        "late_wrong_accepted_reject": 0
+      },
+      "gated_interaction/4/far_absent": {
+        "n": 300,
+        "early_winner_changes": 0,
+        "early_reject_changes": 0,
+        "late_winner_replay": 0,
+        "late_reject_replay": 0,
+        "late_either_replay": 0,
+        "late_wrong_accepted_winner": 0,
+        "late_wrong_accepted_reject": 0
+      },
+      "gated_interaction/16/listed": {
+        "n": 300,
+        "early_winner_changes": 0,
+        "early_reject_changes": 0,
+        "late_winner_replay": 3,
+        "late_reject_replay": 0,
+        "late_either_replay": 3,
+        "late_wrong_accepted_winner": 0,
+        "late_wrong_accepted_reject": 0
+      },
+      "gated_interaction/16/near_absent": {
+        "n": 300,
+        "early_winner_changes": 0,
+        "early_reject_changes": 0,
+        "late_winner_replay": 0,
+        "late_reject_replay": 0,
+        "late_either_replay": 0,
+        "late_wrong_accepted_winner": 0,
+        "late_wrong_accepted_reject": 0
+      },
+      "gated_interaction/16/far_absent": {
+        "n": 300,
+        "early_winner_changes": 0,
+        "early_reject_changes": 0,
+        "late_winner_replay": 0,
+        "late_reject_replay": 0,
+        "late_either_replay": 0,
+        "late_wrong_accepted_winner": 0,
+        "late_wrong_accepted_reject": 0
+      },
+      "gated_interaction/32/listed": {
+        "n": 300,
+        "early_winner_changes": 0,
+        "early_reject_changes": 0,
+        "late_winner_replay": 0,
+        "late_reject_replay": 1,
+        "late_either_replay": 1,
+        "late_wrong_accepted_winner": 0,
+        "late_wrong_accepted_reject": 0
+      },
+      "gated_interaction/32/near_absent": {
+        "n": 300,
+        "early_winner_changes": 0,
+        "early_reject_changes": 0,
+        "late_winner_replay": 0,
+        "late_reject_replay": 0,
+        "late_either_replay": 0,
+        "late_wrong_accepted_winner": 0,
+        "late_wrong_accepted_reject": 0
+      },
+      "gated_interaction/32/far_absent": {
+        "n": 300,
+        "early_winner_changes": 0,
+        "early_reject_changes": 0,
+        "late_winner_replay": 0,
+        "late_reject_replay": 0,
+        "late_either_replay": 0,
+        "late_wrong_accepted_winner": 0,
+        "late_wrong_accepted_reject": 0
+      }
+    },
+    "210799": {
+      "direct/4/listed": {
+        "n": 300,
+        "early_winner_changes": 1,
+        "early_reject_changes": 0,
+        "late_winner_replay": 0,
+        "late_reject_replay": 0,
+        "late_either_replay": 0,
+        "late_wrong_accepted_winner": 0,
+        "late_wrong_accepted_reject": 0
+      },
+      "direct/4/near_absent": {
+        "n": 300,
+        "early_winner_changes": 0,
+        "early_reject_changes": 0,
+        "late_winner_replay": 0,
+        "late_reject_replay": 0,
+        "late_either_replay": 0,
+        "late_wrong_accepted_winner": 0,
+        "late_wrong_accepted_reject": 0
+      },
+      "direct/4/far_absent": {
+        "n": 300,
+        "early_winner_changes": 0,
+        "early_reject_changes": 0,
+        "late_winner_replay": 0,
+        "late_reject_replay": 0,
+        "late_either_replay": 0,
+        "late_wrong_accepted_winner": 0,
+        "late_wrong_accepted_reject": 0
+      },
+      "direct/16/listed": {
+        "n": 300,
+        "early_winner_changes": 0,
+        "early_reject_changes": 1,
+        "late_winner_replay": 0,
+        "late_reject_replay": 0,
+        "late_either_replay": 0,
+        "late_wrong_accepted_winner": 0,
+        "late_wrong_accepted_reject": 0
+      },
+      "direct/16/near_absent": {
+        "n": 300,
+        "early_winner_changes": 0,
+        "early_reject_changes": 0,
+        "late_winner_replay": 0,
+        "late_reject_replay": 0,
+        "late_either_replay": 0,
+        "late_wrong_accepted_winner": 0,
+        "late_wrong_accepted_reject": 0
+      },
+      "direct/16/far_absent": {
+        "n": 300,
+        "early_winner_changes": 0,
+        "early_reject_changes": 0,
+        "late_winner_replay": 0,
+        "late_reject_replay": 0,
+        "late_either_replay": 0,
+        "late_wrong_accepted_winner": 0,
+        "late_wrong_accepted_reject": 0
+      },
+      "direct/32/listed": {
+        "n": 300,
+        "early_winner_changes": 0,
+        "early_reject_changes": 1,
+        "late_winner_replay": 0,
+        "late_reject_replay": 1,
+        "late_either_replay": 1,
+        "late_wrong_accepted_winner": 0,
+        "late_wrong_accepted_reject": 0
+      },
+      "direct/32/near_absent": {
+        "n": 300,
+        "early_winner_changes": 0,
+        "early_reject_changes": 1,
+        "late_winner_replay": 0,
+        "late_reject_replay": 2,
+        "late_either_replay": 2,
+        "late_wrong_accepted_winner": 0,
+        "late_wrong_accepted_reject": 0
+      },
+      "direct/32/far_absent": {
+        "n": 300,
+        "early_winner_changes": 0,
+        "early_reject_changes": 0,
+        "late_winner_replay": 0,
+        "late_reject_replay": 0,
+        "late_either_replay": 0,
+        "late_wrong_accepted_winner": 0,
+        "late_wrong_accepted_reject": 0
+      },
+      "context_modulated/4/listed": {
+        "n": 300,
+        "early_winner_changes": 0,
+        "early_reject_changes": 0,
+        "late_winner_replay": 0,
+        "late_reject_replay": 0,
+        "late_either_replay": 0,
+        "late_wrong_accepted_winner": 0,
+        "late_wrong_accepted_reject": 0
+      },
+      "context_modulated/4/near_absent": {
+        "n": 300,
+        "early_winner_changes": 0,
+        "early_reject_changes": 0,
+        "late_winner_replay": 0,
+        "late_reject_replay": 0,
+        "late_either_replay": 0,
+        "late_wrong_accepted_winner": 0,
+        "late_wrong_accepted_reject": 0
+      },
+      "context_modulated/4/far_absent": {
+        "n": 300,
+        "early_winner_changes": 0,
+        "early_reject_changes": 0,
+        "late_winner_replay": 0,
+        "late_reject_replay": 0,
+        "late_either_replay": 0,
+        "late_wrong_accepted_winner": 0,
+        "late_wrong_accepted_reject": 0
+      },
+      "context_modulated/16/listed": {
+        "n": 300,
+        "early_winner_changes": 1,
+        "early_reject_changes": 0,
+        "late_winner_replay": 0,
+        "late_reject_replay": 0,
+        "late_either_replay": 0,
+        "late_wrong_accepted_winner": 0,
+        "late_wrong_accepted_reject": 0
+      },
+      "context_modulated/16/near_absent": {
+        "n": 300,
+        "early_winner_changes": 0,
+        "early_reject_changes": 1,
+        "late_winner_replay": 0,
+        "late_reject_replay": 2,
+        "late_either_replay": 2,
+        "late_wrong_accepted_winner": 0,
+        "late_wrong_accepted_reject": 0
+      },
+      "context_modulated/16/far_absent": {
+        "n": 300,
+        "early_winner_changes": 0,
+        "early_reject_changes": 0,
+        "late_winner_replay": 0,
+        "late_reject_replay": 0,
+        "late_either_replay": 0,
+        "late_wrong_accepted_winner": 0,
+        "late_wrong_accepted_reject": 0
+      },
+      "context_modulated/32/listed": {
+        "n": 300,
+        "early_winner_changes": 0,
+        "early_reject_changes": 0,
+        "late_winner_replay": 0,
+        "late_reject_replay": 1,
+        "late_either_replay": 1,
+        "late_wrong_accepted_winner": 0,
+        "late_wrong_accepted_reject": 0
+      },
+      "context_modulated/32/near_absent": {
+        "n": 300,
+        "early_winner_changes": 0,
+        "early_reject_changes": 0,
+        "late_winner_replay": 0,
+        "late_reject_replay": 0,
+        "late_either_replay": 0,
+        "late_wrong_accepted_winner": 0,
+        "late_wrong_accepted_reject": 0
+      },
+      "context_modulated/32/far_absent": {
+        "n": 300,
+        "early_winner_changes": 0,
+        "early_reject_changes": 0,
+        "late_winner_replay": 0,
+        "late_reject_replay": 0,
+        "late_either_replay": 0,
+        "late_wrong_accepted_winner": 0,
+        "late_wrong_accepted_reject": 0
+      },
+      "gated_interaction/4/listed": {
+        "n": 300,
+        "early_winner_changes": 0,
+        "early_reject_changes": 1,
+        "late_winner_replay": 0,
+        "late_reject_replay": 0,
+        "late_either_replay": 0,
+        "late_wrong_accepted_winner": 0,
+        "late_wrong_accepted_reject": 0
+      },
+      "gated_interaction/4/near_absent": {
+        "n": 300,
+        "early_winner_changes": 0,
+        "early_reject_changes": 0,
+        "late_winner_replay": 0,
+        "late_reject_replay": 0,
+        "late_either_replay": 0,
+        "late_wrong_accepted_winner": 0,
+        "late_wrong_accepted_reject": 0
+      },
+      "gated_interaction/4/far_absent": {
+        "n": 300,
+        "early_winner_changes": 0,
+        "early_reject_changes": 0,
+        "late_winner_replay": 0,
+        "late_reject_replay": 0,
+        "late_either_replay": 0,
+        "late_wrong_accepted_winner": 0,
+        "late_wrong_accepted_reject": 0
+      },
+      "gated_interaction/16/listed": {
+        "n": 300,
+        "early_winner_changes": 2,
+        "early_reject_changes": 0,
+        "late_winner_replay": 1,
+        "late_reject_replay": 0,
+        "late_either_replay": 1,
+        "late_wrong_accepted_winner": 0,
+        "late_wrong_accepted_reject": 0
+      },
+      "gated_interaction/16/near_absent": {
+        "n": 300,
+        "early_winner_changes": 0,
+        "early_reject_changes": 0,
+        "late_winner_replay": 0,
+        "late_reject_replay": 0,
+        "late_either_replay": 0,
+        "late_wrong_accepted_winner": 0,
+        "late_wrong_accepted_reject": 0
+      },
+      "gated_interaction/16/far_absent": {
+        "n": 300,
+        "early_winner_changes": 0,
+        "early_reject_changes": 0,
+        "late_winner_replay": 0,
+        "late_reject_replay": 0,
+        "late_either_replay": 0,
+        "late_wrong_accepted_winner": 0,
+        "late_wrong_accepted_reject": 0
+      },
+      "gated_interaction/32/listed": {
+        "n": 300,
+        "early_winner_changes": 3,
+        "early_reject_changes": 0,
+        "late_winner_replay": 3,
+        "late_reject_replay": 0,
+        "late_either_replay": 3,
+        "late_wrong_accepted_winner": 0,
+        "late_wrong_accepted_reject": 0
+      },
+      "gated_interaction/32/near_absent": {
+        "n": 300,
+        "early_winner_changes": 0,
+        "early_reject_changes": 0,
+        "late_winner_replay": 0,
+        "late_reject_replay": 0,
+        "late_either_replay": 0,
+        "late_wrong_accepted_winner": 0,
+        "late_wrong_accepted_reject": 0
+      },
+      "gated_interaction/32/far_absent": {
+        "n": 300,
+        "early_winner_changes": 0,
+        "early_reject_changes": 0,
+        "late_winner_replay": 0,
+        "late_reject_replay": 0,
+        "late_either_replay": 0,
+        "late_wrong_accepted_winner": 0,
+        "late_wrong_accepted_reject": 0
+      }
+    }
+  }
+}
