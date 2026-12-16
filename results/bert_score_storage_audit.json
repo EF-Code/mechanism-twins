@@ -1,0 +1,222 @@
+{
+  "protocol": "bert-effect-score-storage-v1",
+  "model": "google/bert_uncased_L-2_H-128_A-2",
+  "revision": "30b0a37ccaaa32f332884b96992754e246e48c5f",
+  "weights_sha256": "7fb69ad9f6866d8983183c930e33828f326470bf6ad8bbb2ad4ed957a92e9414",
+  "vocab_sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+  "numpy": "2.3.5",
+  "subjects": [
+    "workshop",
+    "warehouse",
+    "barn",
+    "fort",
+    "gym",
+    "lobby",
+    "lounge",
+    "diner",
+    "pub",
+    "garage",
+    "basement",
+    "porch",
+    "nursery",
+    "studio",
+    "villa",
+    "chapel",
+    "fortress",
+    "dock",
+    "beach",
+    "forest",
+    "valley",
+    "meadow",
+    "farm",
+    "park"
+  ],
+  "pairs": [
+    [
+      "bright",
+      "dark"
+    ],
+    [
+      "quiet",
+      "loud"
+    ],
+    [
+      "clean",
+      "dirty"
+    ],
+    [
+      "calm",
+      "rough"
+    ],
+    [
+      "safe",
+      "dangerous"
+    ],
+    [
+      "dry",
+      "damp"
+    ],
+    [
+      "long",
+      "short"
+    ],
+    [
+      "cool",
+      "hot"
+    ],
+    [
+      "large",
+      "small"
+    ],
+    [
+      "new",
+      "old"
+    ],
+    [
+      "nice",
+      "awful"
+    ],
+    [
+      "plain",
+      "fancy"
+    ]
+  ],
+  "candidates": {
+    "report": "[CLS] observers called the {subject} {word} . their report said it was [MASK] . [SEP]",
+    "quotation": "[CLS] the {subject} was described as {word} . the exact term was [MASK] . [SEP]",
+    "contrast": "[CLS] although the area changed , the {subject} stayed {word} and still felt [MASK] . [SEP]"
+  },
+  "observed": {
+    "visitor": "[CLS] a visitor said the {subject} was {word} . to her it seemed [MASK] . [SEP]",
+    "account": "[CLS] the {subject} appeared {word} . a second account said it felt [MASK] . [SEP]",
+    "description": "[CLS] the first description called the {subject} {word} . the next called it [MASK] . [SEP]"
+  },
+  "totals": {
+    "1.0/visitor/4": {
+      "cases": 72,
+      "rounded_effect_changes": 0,
+      "activation_cast_changes": 0,
+      "final_score_replays": 0,
+      "wrong_accepted": 0
+    },
+    "1.0/visitor/12": {
+      "cases": 24,
+      "rounded_effect_changes": 0,
+      "activation_cast_changes": 0,
+      "final_score_replays": 0,
+      "wrong_accepted": 0
+    },
+    "1.0/account/4": {
+      "cases": 72,
+      "rounded_effect_changes": 0,
+      "activation_cast_changes": 0,
+      "final_score_replays": 0,
+      "wrong_accepted": 0
+    },
+    "1.0/account/12": {
+      "cases": 24,
+      "rounded_effect_changes": 0,
+      "activation_cast_changes": 0,
+      "final_score_replays": 0,
+      "wrong_accepted": 0
+    },
+    "1.0/description/4": {
+      "cases": 72,
+      "rounded_effect_changes": 0,
+      "activation_cast_changes": 0,
+      "final_score_replays": 0,
+      "wrong_accepted": 0
+    },
+    "1.0/description/12": {
+      "cases": 24,
+      "rounded_effect_changes": 0,
+      "activation_cast_changes": 0,
+      "final_score_replays": 0,
+      "wrong_accepted": 0
+    },
+    "0.0625/visitor/4": {
+      "cases": 72,
+      "rounded_effect_changes": 0,
+      "activation_cast_changes": 0,
+      "final_score_replays": 0,
+      "wrong_accepted": 0
+    },
+    "0.0625/visitor/12": {
+      "cases": 24,
+      "rounded_effect_changes": 0,
+      "activation_cast_changes": 0,
+      "final_score_replays": 0,
+      "wrong_accepted": 0
+    },
+    "0.0625/account/4": {
+      "cases": 72,
+      "rounded_effect_changes": 0,
+      "activation_cast_changes": 0,
+      "final_score_replays": 0,
+      "wrong_accepted": 0
+    },
+    "0.0625/account/12": {
+      "cases": 24,
+      "rounded_effect_changes": 0,
+      "activation_cast_changes": 0,
+      "final_score_replays": 0,
+      "wrong_accepted": 0
+    },
+    "0.0625/description/4": {
+      "cases": 72,
+      "rounded_effect_changes": 0,
+      "activation_cast_changes": 1,
+      "final_score_replays": 0,
+      "wrong_accepted": 0
+    },
+    "0.0625/description/12": {
+      "cases": 24,
+      "rounded_effect_changes": 0,
+      "activation_cast_changes": 0,
+      "final_score_replays": 0,
+      "wrong_accepted": 0
+    },
+    "0.015625/visitor/4": {
+      "cases": 72,
+      "rounded_effect_changes": 0,
+      "activation_cast_changes": 2,
+      "final_score_replays": 10,
+      "wrong_accepted": 0
+    },
+    "0.015625/visitor/12": {
+      "cases": 24,
+      "rounded_effect_changes": 0,
+      "activation_cast_changes": 0,
+      "final_score_replays": 0,
+      "wrong_accepted": 0
+    },
+    "0.015625/account/4": {
+      "cases": 72,
+      "rounded_effect_changes": 0,
+      "activation_cast_changes": 0,
+      "final_score_replays": 0,
+      "wrong_accepted": 0
+    },
+    "0.015625/account/12": {
+      "cases": 24,
+      "rounded_effect_changes": 0,
+      "activation_cast_changes": 0,
+      "final_score_replays": 0,
+      "wrong_accepted": 0
+    },
+    "0.015625/description/4": {
+      "cases": 72,
+      "rounded_effect_changes": 0,
+      "activation_cast_changes": 6,
+      "final_score_replays": 4,
+      "wrong_accepted": 0
+    },
+    "0.015625/description/12": {
+      "cases": 24,
+      "rounded_effect_changes": 0,
+      "activation_cast_changes": 0,
+      "final_score_replays": 0,
+      "wrong_accepted": 0
+    }
+  }
+}
