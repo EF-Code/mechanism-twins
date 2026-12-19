@@ -1,0 +1,19 @@
+{
+  "cache_prepass_ms": 3.937975449991882,
+  "cached_forward_ms": 4.940586650002388,
+  "cached_shape": [
+    3,
+    1,
+    64
+  ],
+  "greedy_ids_equal": true,
+  "max_logit_error": 0.0,
+  "max_trainable_gradient_error": 0.0,
+  "pyvene": "0.1.8",
+  "repeats": 20,
+  "scope": "random local FP32 Llama, one native pyvene block, frozen donor",
+  "torch": "2.9.1+cpu",
+  "transformers": "4.57.6",
+  "uncached_forward_ms": 9.035329850007656,
+  "wrong_donor_max_logit_delta": 0.15835486352443695
+}
