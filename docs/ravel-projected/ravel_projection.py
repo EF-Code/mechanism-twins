@@ -47,6 +47,8 @@ def main():
     p.add_argument('--prepare-only',action='store_true')
     p.add_argument('--cache-donors',action='store_true')
     p.add_argument('--cache-profile',action='store_true')
+    p.add_argument('--row-cache-capacity',type=int,default=0,help='Opt in to same-shape BF16 CPU donor-row reuse')
+    p.add_argument('--row-cache-profile',action='store_true',help='Four-step engineering parity, no validation')
     p.add_argument('--training-curve',action='store_true', help='Measure fixed train probe only, never load val/test')
     p.add_argument('--arm', choices=['das','mdas','projected'], help='Replay one arm after a timeout')
     a=p.parse_args()
@@ -56,6 +58,12 @@ def main():
         from frozen_ravel_donor import test_key
         test_key(torch)
         return
+    if not 0<=a.row_cache_capacity<=3000 or 0<a.row_cache_capacity<4:
+        p.error('Row-cache capacity must be zero or 4..3000')
+    if ((a.row_cache_capacity or a.row_cache_profile) and (a.cache_donors or a.cache_profile)):
+        p.error('Choose one donor caching mode')
+    if a.row_cache_profile and (not a.training_curve or a.steps!=4 or a.arm or a.row_cache_capacity):
+        p.error('Row profile needs four train-only steps and owns arm/cache selection')
     if a.cache_profile and (not a.training_curve or a.steps!=4 or a.arm or a.cache_donors):
         p.error('Profile needs four train-only steps and owns arm/cache selection')
     if not all((a.ravel,a.model,a.data,a.out)):
@@ -131,6 +139,12 @@ def main():
     import pyvene as pv
     tokenizer=AutoTokenizer.from_pretrained(a.model,local_files_only=True,padding_side='left')
     tokenizer.pad_token=tokenizer.eos_token
+    checkpoint=None
+    if a.row_cache_profile or a.row_cache_capacity:
+        with (a.model/'model.safetensors').open('rb') as f:
+            checkpoint=hashlib.file_digest(f,'sha256').hexdigest()
+        if checkpoint!='37c9d8d6854b0df312f1a5e688ef9d3ff729081f42d37b892fd95a45df12230c':
+            raise ValueError('Row reuse validated only on pinned public BF16 TinyLlama')
     model=AutoModelForCausalLM.from_pretrained(a.model,local_files_only=True,dtype=torch.bfloat16, device_map={'':'cpu'}, low_cpu_mem_usage=True, use_safetensors=True).eval()
     assert not any(p.is_cuda for p in model.parameters())
     cause_prompts={r['split'] for r in cause}
@@ -138,8 +152,14 @@ def main():
         ds=Dataset.from_list([decorate(r) for r in rows])
         return next(iter(get_multitask_dataloader(ds,tokenizer=tokenizer,batch_size=len(rows),
                         prompt_max_length=48,output_max_length=6,cause_tasks=cause_prompts,first_n=3)))
-    from frozen_ravel_donor import FrozenCache
-    def state(arm, use_cache=False):
+    from frozen_ravel_donor import FrozenCache,RunnerRowCache
+    profile=a.cache_profile or a.row_cache_profile
+    def select(batch,indices):
+        return {k:(v[indices] if torch.is_tensor(v) else [v[i] for i in indices])
+                for k,v in batch.items()}
+    def join(a,b):
+        return {k:(torch.cat([a[k],b[k]]) if torch.is_tensor(a[k]) else a[k]+b[k]) for k in a}
+    def state(arm, use_cache=False, row_capacity=0):
         seed()
         cfg=get_intervention_config(type(model),'block_output',14,LowRankRotatedSpaceIntervention,
                                     intervention_dimension=8)
@@ -149,7 +169,7 @@ def main():
         layers=[v[0] if isinstance(v,(tuple,list)) else v for v in x.interventions.values()]
         params=[p for v in layers for p in v.rotate_layer.parameters()]
         optim=torch.optim.AdamW(params,lr=1e-4,weight_decay=0)
-        cache=FrozenCache(x,14,torch) if use_cache else None
+        cache=RunnerRowCache(x,14,torch,row_capacity,checkpoint) if row_capacity else (FrozenCache(x,14,torch) if use_cache else None)
         def sha(t):
             return hashlib.sha256(t.detach().cpu().contiguous().view(torch.uint8).numpy().tobytes()).hexdigest()
         logs=[]
@@ -171,8 +191,20 @@ def main():
             # DAS repeats its two cause examples to match examples/steps, not iso exposure.
             active=cause[2*i:2*i+2]
             rows=active+active if arm=='das' else active+[nuisance[k][i] for k in other]
-            inputs=original_batch if a.cache_profile and step==1 else batch(rows)
-            if a.cache_profile and step==0: original_batch=inputs
+            if a.row_cache_profile and step>0:
+                positive=[i for i,label in enumerate(original_batch['split']) if label in cause_prompts]
+                negative=[i for i,label in enumerate(original_batch['split']) if label not in cause_prompts]
+                assert len(positive)==len(negative)==2
+                if step==1: inputs=original_batch
+                elif step==2: inputs=select(original_batch,[negative[1],positive[0],negative[0],positive[0]])
+                else:
+                    new=batch(cause[2:4]+[nuisance[k][1] for k in other])
+                    np_=[i for i,label in enumerate(new['split']) if label in cause_prompts]
+                    nn_=[i for i,label in enumerate(new['split']) if label not in cause_prompts]
+                    inputs=join(select(original_batch,[positive[1],negative[0]]),select(new,[np_[0],nn_[0]]))
+            else:
+                inputs=original_batch if a.cache_profile and step==1 else batch(rows)
+            if profile and step==0: original_batch=inputs
             f=cache.step(inputs,positions,tokenizer.pad_token_id) if cache else train_intervention_step(x,inputs,positions,pad_token_id=tokenizer.pad_token_id)
             y=inputs['labels'][:,:3]
             ce=lambda pred, target: compute_cross_entropy_loss(pred,target,pad_token_id=tokenizer.pad_token_id,next_n_tokens=3)
@@ -188,13 +220,15 @@ def main():
                 loss,corr=ce(f.logits,y),0.
             assert torch.isfinite(loss)
             loss.backward()
-            if a.cache_profile:
+            if profile:
                 trace=dict(logits=sha(f.logits),gradients=[sha(p.grad) for p in params])
             optim.step()
             optim.zero_grad(set_to_none=True)
             rec=dict(loss=float(loss.detach()),correction=corr)
             if cache: rec['donor_cache']=cache.event
-            if a.cache_profile: rec['trace']={**trace,'parameters':[sha(p) for p in params]}
+            if profile: rec['trace']={**trace,'parameters':[sha(p) for p in params]}
+            if a.row_cache_profile:
+                rec['ordered_pair_sha256']=[hashlib.sha256(json.dumps((b,d),ensure_ascii=False).encode()).hexdigest() for b,d in zip(inputs['input'],inputs['source_input'],strict=True)]
             if a.training_curve:
                 rec['seconds']=time.monotonic()-step_start
                 norms=[float(p.detach().float().norm()) for p in params]
@@ -227,6 +261,19 @@ def main():
                       for i,(k,r) in enumerate(ordered)]
         return logs,dict(cases=case_metrics,last_generation_batch=metrics)
     results={}
+    if a.row_cache_profile:
+        for name,capacity in [('ordinary',0),('row-cached',16)]:
+            results[name]=state('projected',row_capacity=capacity)
+            with (a.out/f'{name}.json').open('x') as f:
+                json.dump(dict(manifest=manifest,schedule=['first','warm-repeat','mixed-duplicate','partial-miss'],result=results[name]),f,indent=2)
+            gc.collect()
+        off,on=results['ordinary'],results['row-cached']
+        assert off[1]['fixed_train_probe']==on[1]['fixed_train_probe']
+        assert [(r['donor_cache']['hits'],r['donor_cache']['captures']) for r in on[0]]==[(0,1),(4,0),(4,0),(2,1)]
+        for r,s in zip(off[0],on[0],strict=True):
+            assert (r['ordered_pair_sha256'],r['loss'],r['correction'],r['trace'])==(s['ordered_pair_sha256'],s['loss'],s['correction'],s['trace'])
+        print('Exact real native/row-cache mixed optimizer trace parity')
+        return
     if a.cache_profile:
         for name, mode in [('ordinary',False),('cached',True)]:
             results[name]=state('projected',mode)
@@ -241,7 +288,7 @@ def main():
         print('Exact real native/cache optimizer trace parity')
         return
     for arm in ([a.arm] if a.arm else ['das','mdas','projected']):
-        results[arm]=state(arm,a.cache_donors)
+        results[arm]=state(arm,a.cache_donors,a.row_cache_capacity)
         with (a.out/f'{arm}.json').open('x') as f:
             json.dump(dict(manifest=manifest,result=results[arm]),f,indent=2,
                       default=lambda x: x.item())

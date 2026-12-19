@@ -19,6 +19,44 @@ class FrozenCache:
         desc=lambda v:(id(v),v.data_ptr(),str(v.dtype),str(v.device),v._version)
         return (id(m),id(b),self.layer,tuple(x.sorted_keys),tuple(map(desc,m.parameters())),tuple(map(desc,m.buffers())))
 
+    def capture(self, source, sl):
+        t=self.t
+        got=[]
+        def capture(_,__,out):
+            h=out[0] if isinstance(out,tuple) else out
+            pos=t.tensor(sl,device=h.device)
+            got.append(h[t.arange(len(pos),device=h.device)[:,None],pos].detach().clone())
+        handle=self.block.register_forward_hook(capture)
+        try:
+            with t.no_grad():
+                self.model.model(**source,use_cache=False)
+        finally:
+            handle.remove()
+        if len(got)!=1: raise ValueError("Expected one frozen activation")
+        return got[0]
+
+    def runtime_scope(self):
+        t=self.t
+        if t.is_autocast_enabled('cpu') or t.is_autocast_enabled('cuda'):
+            raise ValueError("Autocast invalidates donor scope")
+        return self.scope()
+
+    def get(self, source, sl):
+        start=time.perf_counter()
+        if self.runtime_scope()!=self.signature:
+            self.entries.clear()
+            raise ValueError("Model identity/device/precision changed")
+        key=source_key(source,sl)
+        hit=key in self.entries
+        if not hit:
+            self.entries[key]=self.capture(source,sl)
+            if len(self.entries)>8:
+                self.entries.popitem(last=False)
+        else:
+            self.entries.move_to_end(key)
+        self.event=dict(hit=hit,seconds=time.perf_counter()-start)
+        return self.entries[key]
+
     def step(self,batch,locations,pad):
         t=self.t
         source={k:batch['source_'+k] for k in ('input_ids','attention_mask')}
@@ -29,33 +67,38 @@ class FrozenCache:
         add(base)
         sl=[locations[k]['inv_position'] for k in batch['source_split']]
         bl=[locations[k]['inv_position'] for k in batch['split']]
-        start=time.perf_counter()
-        if self.scope()!=self.signature or t.is_autocast_enabled('cpu') or t.is_autocast_enabled('cuda'):
-            self.entries.clear()
-            raise ValueError("Model identity/device/precision changed")
-        key=source_key(source,sl)
-        hit=key in self.entries
-        if not hit:
-            got=[]
-            def capture(_,__,out):
-                h=out[0] if isinstance(out,tuple) else out
-                pos=t.tensor(sl,device=h.device)
-                got.append(h[t.arange(len(pos),device=h.device)[:,None],pos].detach().clone())
-            handle=self.block.register_forward_hook(capture)
-            try:
-                with t.no_grad():
-                    self.model.model(**source,use_cache=False)
-            finally:
-                handle.remove()
-            if len(got)!=1: raise ValueError("Expected one frozen activation")
-            self.entries[key]=got[0]
-            if len(self.entries)>8:
-                self.entries.popitem(last=False)
-        else:
-            self.entries.move_to_end(key)
-        self.event=dict(hit=hit,seconds=time.perf_counter()-start)
         # PyVene consumes the dictionary, so always pass a fresh mapping.
-        return self.x(base,unit_locations={'sources->base':(None,[bl])},source_representations={self.x.sorted_keys[0]:self.entries[key]})[1]
+        rep=self.get(source,sl)
+        native={'sources->base':([sl],[bl])}
+        cached={'sources->base':(None,[bl])}
+        if rep is None:
+            return self.x(base,[source],native)[1]
+        return self.x(base,unit_locations=cached,source_representations={self.x.sorted_keys[0]:rep})[1]
+
+class RunnerRowCache(FrozenCache):
+    def __init__(self, wrapper, layer, torch, capacity, checkpoint):
+        from row_donor_lru import FrozenDonorRowLRU
+        from importlib.metadata import version
+        super().__init__(wrapper,layer,torch)
+        self.contract=(checkpoint,torch.__version__,version('pyvene'),
+                       version('transformers'),str(wrapper.model.config._attn_implementation))
+        self.rows=FrozenDonorRowLRU(torch,signature=self.row_scope(),batch_size=4,prompt_width=48,
+            hidden_size=2048,dtype=torch.bfloat16,capacity=capacity)
+
+    def row_scope(self):
+        if self.t.get_num_threads()!=1 or self.t.get_num_interop_threads()!=1:
+            raise ValueError("Row-cache CPU thread scope changed")
+        return self.contract,self.runtime_scope()
+
+    def get(self, source, sl):
+        start=time.perf_counter()
+        try:
+            rep,self.event=self.rows.acquire(source,sl,signature=self.row_scope(),capture=self.capture)
+        except ValueError:
+            self.rows.entries.clear()
+            raise
+        self.event['seconds']=time.perf_counter()-start
+        return rep
 
 def test_key(t):
     data={'input_ids':t.tensor([[1,2],[3,4]]),'attention_mask':t.ones(2,2,dtype=t.long),'position_ids':t.tensor([[0,1],[0,1]])}
