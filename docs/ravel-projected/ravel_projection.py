@@ -6,6 +6,7 @@ import json
 import random
 import re
 import subprocess
+import time
 import sys
 from pathlib import Path
 
@@ -44,6 +45,7 @@ def main():
     p.add_argument('--steps',type=int,default=2,choices=[1,2,4])
     p.add_argument('--cap',type=int,default=2,choices=[1,2,4])
     p.add_argument('--prepare-only',action='store_true')
+    p.add_argument('--training-curve',action='store_true', help='Measure fixed train probe only, never load val/test')
     p.add_argument('--arm', choices=['das','mdas','projected'], help='Replay one arm after a timeout')
     a=p.parse_args()
     if a.toy:
@@ -97,7 +99,7 @@ def main():
     cause=take(raw_train['Country-train'],2*a.steps)
     nuisance={k:take(raw_train[f'{k}-train'],a.steps) for k in other}
     cal={}
-    for f in ('context_test','entity_test'):
+    for f in (() if a.training_curve else ('context_test','entity_test')):
         # Public mixed JSON; -test entries are never joined into a dataset or scored.
         rows=load(f)
         for attr in ['Country',*other]:
@@ -140,7 +142,19 @@ def main():
         params=[p for v in layers for p in v.rotate_layer.parameters()]
         optim=torch.optim.AdamW(params,lr=1e-4,weight_decay=0)
         logs=[]
+        probe=[]
+        def train_probe(n_updates):
+            with torch.no_grad():
+                inputs=batch(cause[:2])
+                out=train_intervention_step(x,inputs,positions,pad_token_id=tokenizer.pad_token_id)
+                y=inputs['labels'][:,:3]
+                loss=compute_cross_entropy_loss(out.logits.float(),y,pad_token_id=tokenizer.pad_token_id,next_n_tokens=3)
+                probe.append(dict(updates=n_updates,cause_train_ce=float(loss)))
+        start=time.monotonic()
+        if a.training_curve:
+            train_probe(0)
         for step in range(a.steps):
+            step_start=time.monotonic()
             # DAS repeats its two cause examples to match examples/steps, not iso exposure.
             active=cause[2*step:2*step+2]
             rows=active+active if arm=='das' else active+[nuisance[k][step] for k in other]
@@ -162,9 +176,19 @@ def main():
             loss.backward()
             optim.step()
             optim.zero_grad(set_to_none=True)
-            logs.append(dict(loss=float(loss.detach()),correction=corr))
+            rec=dict(loss=float(loss.detach()),correction=corr)
+            if a.training_curve:
+                rec['seconds']=time.monotonic()-step_start
+                norms=[float(p.detach().float().norm()) for p in params]
+                assert all(np.isfinite(norms))
+                rec['parameter_norms']=norms
+            logs.append(rec)
             del f,inputs
+            if a.training_curve and step+1 in (1,a.steps):
+                train_probe(step+1)
         print(arm,logs,flush=True)
+        if a.training_curve:
+            return logs,dict(fixed_train_probe=probe,wall_seconds=time.monotonic()-start)
         gathered={}
         ordered=[(k,r) for k,rows in cal.items() for r in rows]
         def record(preds,labels,eval_label_type,**kwargs):
