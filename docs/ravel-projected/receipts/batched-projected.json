@@ -1,0 +1,176 @@
+{
+  "manifest": {
+    "cause": [
+      "1f9fe83a22bb9d23f1e51ec48aa00d3d6a245a7bb714c3cabc968a08481b0e72",
+      "549dae9dc2719d6a8567edf5faf229cfa23fcd3071500964204c302e8c952152"
+    ],
+    "nuisance": {
+      "Language": [
+        "4f9eb2050213681b309da860fcd7bfda0ab62d2cb8c02dd0572cd42f5054511b"
+      ],
+      "Continent": [
+        "0f520dcb0c5ccfd1770575a7a5b9f0a257e1f6ac6edc7f24da90d054aa343eb3"
+      ]
+    },
+    "calibration": {
+      "context_test:Country": [
+        "225a5bdd8bf9ad9342975e126cc1b519957157eddda1ef345b9c92da1bfebf1b"
+      ],
+      "context_test:Language": [
+        "0976ee42aedd0db87fba0fa47134f9b0eea8bf8b2664d7c679faaf5243cde9ae"
+      ],
+      "context_test:Continent": [
+        "fcc508b64c087214f716f904971604816c73cd6d0c27817b059df702b546098b"
+      ],
+      "entity_test:Country": [
+        "cf5ef3dcf3600577c6a27526395df585c1bc7a0a4bfb22cb9a72e6393e7ed203"
+      ],
+      "entity_test:Language": [
+        "20ed00d98367a9c4c45da0296d5556b5c258dab56461db077df7784f49d272fc"
+      ],
+      "entity_test:Continent": [
+        "8e3e9d436ad4605ccbe28106d83ed2ce555af2bc2c46c698fdd04c72558ec6cf"
+      ]
+    },
+    "seed": 585,
+    "rank": 8,
+    "layer": 14,
+    "steps": 1,
+    "cap": 1,
+    "source": "e421fc9e132b3613b1d0020f856d539217fb30ca"
+  },
+  "result": [
+    [
+      {
+        "loss": 3.1483027935028076,
+        "correction": -0.009751466102898121
+      }
+    ],
+    {
+      "cases": [
+        {
+          "stratum": "context_test:Country",
+          "row": "225a5bdd8bf9ad9342975e126cc1b519957157eddda1ef345b9c92da1bfebf1b",
+          "metrics": {
+            "base_labels": {
+              "accuracy": 1.0,
+              "token_accuracy": 1.0
+            },
+            "labels": {
+              "accuracy": 0.0,
+              "token_accuracy": 0.0
+            }
+          }
+        },
+        {
+          "stratum": "context_test:Language",
+          "row": "0976ee42aedd0db87fba0fa47134f9b0eea8bf8b2664d7c679faaf5243cde9ae",
+          "metrics": {
+            "base_labels": {
+              "accuracy": 1.0,
+              "token_accuracy": 1.0
+            },
+            "labels": {
+              "accuracy": 0.0,
+              "token_accuracy": 0.0
+            }
+          }
+        },
+        {
+          "stratum": "context_test:Continent",
+          "row": "fcc508b64c087214f716f904971604816c73cd6d0c27817b059df702b546098b",
+          "metrics": {
+            "base_labels": {
+              "accuracy": 1.0,
+              "token_accuracy": 1.0
+            },
+            "labels": {
+              "accuracy": 0.0,
+              "token_accuracy": 0.0
+            }
+          }
+        },
+        {
+          "stratum": "entity_test:Country",
+          "row": "cf5ef3dcf3600577c6a27526395df585c1bc7a0a4bfb22cb9a72e6393e7ed203",
+          "metrics": {
+            "base_labels": {
+              "accuracy": 1.0,
+              "token_accuracy": 1.0
+            },
+            "labels": {
+              "accuracy": 0.0,
+              "token_accuracy": 0.0
+            }
+          }
+        },
+        {
+          "stratum": "entity_test:Language",
+          "row": "20ed00d98367a9c4c45da0296d5556b5c258dab56461db077df7784f49d272fc",
+          "metrics": {
+            "base_labels": {
+              "accuracy": 1.0,
+              "token_accuracy": 1.0
+            },
+            "labels": {
+              "accuracy": 0.0,
+              "token_accuracy": 0.0
+            }
+          }
+        },
+        {
+          "stratum": "entity_test:Continent",
+          "row": "8e3e9d436ad4605ccbe28106d83ed2ce555af2bc2c46c698fdd04c72558ec6cf",
+          "metrics": {
+            "base_labels": {
+              "accuracy": 1.0,
+              "token_accuracy": 1.0
+            },
+            "labels": {
+              "accuracy": 0.0,
+              "token_accuracy": 0.0
+            }
+          }
+        }
+      ],
+      "last_generation_batch": {
+        "all-val": {
+          "metrics": {
+            "base_labels": {
+              "accuracy": 1.0,
+              "token_accuracy": 1.0
+            },
+            "labels": {
+              "accuracy": 0.0,
+              "token_accuracy": 0.0
+            }
+          },
+          "inv_outputs": [
+            "Malaysia.",
+            "English.\n",
+            "Africa\"},",
+            "Switzerland\"},",
+            "German\",",
+            "Asia\","
+          ],
+          "inv_labels": [
+            "Colombia</s></s>",
+            "Portuguese</s></s>",
+            "Asia</s>",
+            "Thailand</s>",
+            "Polish</s>",
+            "EU</s>"
+          ],
+          "base_labels": [
+            "Malaysia</s>",
+            "English</s></s>",
+            "Africa</s>",
+            "Switzerland</s>",
+            "German</s>",
+            "Asia</s>"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -44,6 +44,7 @@ def main():
     p.add_argument('--steps',type=int,default=2,choices=[1,2,4])
     p.add_argument('--cap',type=int,default=2,choices=[1,2,4])
     p.add_argument('--prepare-only',action='store_true')
+    p.add_argument('--arm', choices=['das','mdas','projected'], help='Replay one arm after a timeout')
     a=p.parse_args()
     if a.toy:
         test_projection()
@@ -184,13 +185,13 @@ def main():
                       for i,(k,r) in enumerate(ordered)]
         return logs,dict(cases=case_metrics,last_generation_batch=metrics)
     results={}
-    for arm in ('das','mdas','projected'):
+    for arm in ([a.arm] if a.arm else ['das','mdas','projected']):
         results[arm]=state(arm)
         with (a.out/f'{arm}.json').open('x') as f:
             json.dump(dict(manifest=manifest,result=results[arm]),f,indent=2,
                       default=lambda x: x.item())
         gc.collect()
-    print("Three-arm calibration feasibility complete; no test metrics or promotion")
+    print("Requested calibration arms complete; no test metrics or promotion")
 
 if __name__=='__main__':
     main()
