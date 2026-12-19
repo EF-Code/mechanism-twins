@@ -1,0 +1,54 @@
+{
+  "tiny": {
+    "site": 8,
+    "rows": 72,
+    "positive": 19,
+    "median_shared_to_donor_norm": 0.6856594720990432,
+    "methods": {
+      "shared": {
+        "hits": 2,
+        "extra": 0,
+        "signed_effect_recovery": 0.03521377593278885,
+        "mae": 0.9367690682411194
+      },
+      "oracle_direction_equal_dose": {
+        "hits": 17,
+        "extra": 1,
+        "signed_effect_recovery": 0.610894501209259,
+        "mae": 0.4102882146835327
+      },
+      "shared_direction_full_donor_dose": {
+        "hits": 1,
+        "extra": 0,
+        "signed_effect_recovery": 0.048076774924993515,
+        "mae": 0.924279510974884
+      }
+    }
+  },
+  "base": {
+    "site": 4,
+    "rows": 72,
+    "positive": 33,
+    "median_shared_to_donor_norm": 0.13599595391885877,
+    "methods": {
+      "shared": {
+        "hits": 2,
+        "extra": 1,
+        "signed_effect_recovery": 0.03346583619713783,
+        "mae": 1.7813029289245605
+      },
+      "oracle_direction_equal_dose": {
+        "hits": 4,
+        "extra": 2,
+        "signed_effect_recovery": 0.11510468274354935,
+        "mae": 1.6367918252944946
+      },
+      "shared_direction_full_donor_dose": {
+        "hits": 9,
+        "extra": 4,
+        "signed_effect_recovery": 0.3321405351161957,
+        "mae": 1.3866404294967651
+      }
+    }
+  }
+}
