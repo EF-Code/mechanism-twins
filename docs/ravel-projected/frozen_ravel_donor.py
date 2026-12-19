@@ -93,7 +93,11 @@ class RunnerRowCache(FrozenCache):
     def get(self, source, sl):
         start=time.perf_counter()
         try:
-            rep,self.event=self.rows.acquire(source,sl,signature=self.row_scope(),capture=self.capture)
+            if any(len(x)!=1 for x in sl):
+                raise ValueError('Row caching requires one donor position per row')
+            hooks=[x[0] for x in sl]
+            rep,self.event=self.rows.acquire(source,hooks,signature=self.row_scope(),
+                capture=lambda src,physical:self.capture(src,[[h] for h in physical]))
         except ValueError:
             self.rows.entries.clear()
             raise
