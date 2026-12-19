@@ -1,0 +1,447 @@
+{
+  "scope": "One fixed checkpoint, 12 reserved official entity-validation pairs, no selection",
+  "checkpoint_sha256": "be4ba8164eb8d6b0db67b144a3ff9a9b10d8c45d7f3592ebda403e31e5f7310e",
+  "model_sha256": "37c9d8d6854b0df312f1a5e688ef9d3ff729081f42d37b892fd95a45df12230c",
+  "reservation_sha256": "2f9cc773dd7dcabcf52b2234ed9d78a7b20b11dd218b463f5268a6bdccf8fa31",
+  "seconds": 50.09985694099987,
+  "totals": {
+    "Country": {
+      "cases": 4,
+      "native": 0,
+      "edited": 0,
+      "incorrect_to_correct": 0,
+      "correct_to_incorrect": 0,
+      "greedy_suffix_changed": 0
+    },
+    "Language": {
+      "cases": 4,
+      "native": 4,
+      "edited": 3,
+      "incorrect_to_correct": 0,
+      "correct_to_incorrect": 1,
+      "greedy_suffix_changed": 2
+    },
+    "Continent": {
+      "cases": 4,
+      "native": 4,
+      "edited": 4,
+      "incorrect_to_correct": 0,
+      "correct_to_incorrect": 0,
+      "greedy_suffix_changed": 0
+    },
+    "Isolation": {
+      "cases": 8,
+      "native": 8,
+      "edited": 7,
+      "incorrect_to_correct": 0,
+      "correct_to_incorrect": 1,
+      "greedy_suffix_changed": 2
+    },
+    "All": {
+      "cases": 12,
+      "native": 8,
+      "edited": 7,
+      "incorrect_to_correct": 0,
+      "correct_to_incorrect": 1,
+      "greedy_suffix_changed": 2
+    }
+  },
+  "rows": [
+    {
+      "attribute": "Country",
+      "group": "city to country: St. Petersburg is in Russia. %s is in-val",
+      "pair_sha256": "ca01c30de95de4930c31321a730ab8315ef0bdae3e2a3dcd425798ccad70d30f",
+      "entities": [
+        "Heidelberg",
+        "Malindi"
+      ],
+      "donor_format_seen": false,
+      "expected": [
+        10015,
+        3761,
+        2
+      ],
+      "native_ids": [
+        9556,
+        29889,
+        13
+      ],
+      "edited_ids": [
+        9556,
+        29889,
+        13
+      ],
+      "native": {
+        "accuracy": 0.0,
+        "token_accuracy": 0.0
+      },
+      "edited": {
+        "accuracy": 0.0,
+        "token_accuracy": 0.0
+      }
+    },
+    {
+      "attribute": "Country",
+      "group": "city to country: St. Petersburg is in Russia. %s is in-val",
+      "pair_sha256": "2b32d2cb77b11e4b8ad179198be491d64a2b51ba08e05e0657d62d87e868c87e",
+      "entities": [
+        "Tallinn",
+        "Iwaki"
+      ],
+      "donor_format_seen": true,
+      "expected": [
+        5546,
+        2,
+        2
+      ],
+      "native_ids": [
+        2661,
+        6405,
+        29889
+      ],
+      "edited_ids": [
+        2661,
+        6405,
+        29889
+      ],
+      "native": {
+        "accuracy": 0.0,
+        "token_accuracy": 0.0
+      },
+      "edited": {
+        "accuracy": 0.0,
+        "token_accuracy": 0.0
+      }
+    },
+    {
+      "attribute": "Country",
+      "group": "[{\"city\": \"%s\", \"country\": \"-val",
+      "pair_sha256": "68f4fe9980a9d78e0b53e4f2802e8c53e390901d6a098f151f552f9cc745e85c",
+      "entities": [
+        "Catanzaro",
+        "Jingmen"
+      ],
+      "donor_format_seen": true,
+      "expected": [
+        1451,
+        1099,
+        2
+      ],
+      "native_ids": [
+        10512,
+        29891,
+        613
+      ],
+      "edited_ids": [
+        10512,
+        29891,
+        613
+      ],
+      "native": {
+        "accuracy": 0.0,
+        "token_accuracy": 0.0
+      },
+      "edited": {
+        "accuracy": 0.0,
+        "token_accuracy": 0.0
+      }
+    },
+    {
+      "attribute": "Country",
+      "group": "[{\"city\": \"%s\", \"country\": \"-val",
+      "pair_sha256": "fa46711ae9d8394484fe73de905fb1ff7a2f362b71d1c31ab84bb9f17807fda9",
+      "entities": [
+        "Vejle",
+        "Almeria"
+      ],
+      "donor_format_seen": false,
+      "expected": [
+        5592,
+        475,
+        2
+      ],
+      "native_ids": [
+        29315,
+        3502,
+        613
+      ],
+      "edited_ids": [
+        29315,
+        3502,
+        613
+      ],
+      "native": {
+        "accuracy": 0.0,
+        "token_accuracy": 0.0
+      },
+      "edited": {
+        "accuracy": 0.0,
+        "token_accuracy": 0.0
+      }
+    },
+    {
+      "attribute": "Language",
+      "group": "[{\"city\": \"New York City\", \"lang\": \"English\"}, {\"city\": \"%s\", \"lang\": \"-val",
+      "pair_sha256": "eda0d425e7be957c90609b83810d4b9e861c6c6813018c2baeeaa9d3db2019a3",
+      "entities": [
+        "Stockholm",
+        "Aveiro"
+      ],
+      "donor_format_seen": true,
+      "expected": [
+        24636,
+        -100,
+        -100
+      ],
+      "native_ids": [
+        24636,
+        10758,
+        8853
+      ],
+      "edited_ids": [
+        24636,
+        29908,
+        6525
+      ],
+      "native": {
+        "accuracy": 1.0,
+        "token_accuracy": 1.0
+      },
+      "edited": {
+        "accuracy": 1.0,
+        "token_accuracy": 1.0
+      }
+    },
+    {
+      "attribute": "Language",
+      "group": "[{\"city\": \"New York City\", \"lang\": \"English\"}, {\"city\": \"%s\", \"lang\": \"-val",
+      "pair_sha256": "afbbded379e286558c5b8abeefd286500c6a5481f7ed013a0ca8d645cfb1b1c5",
+      "entities": [
+        "Schaffhausen",
+        "Hatay"
+      ],
+      "donor_format_seen": true,
+      "expected": [
+        29954,
+        3504,
+        -100
+      ],
+      "native_ids": [
+        29954,
+        3504,
+        29908
+      ],
+      "edited_ids": [
+        29954,
+        3504,
+        29908
+      ],
+      "native": {
+        "accuracy": 1.0,
+        "token_accuracy": 1.0
+      },
+      "edited": {
+        "accuracy": 1.0,
+        "token_accuracy": 1.0
+      }
+    },
+    {
+      "attribute": "Language",
+      "group": " \"country\": \"United Kingdom\"}, {\"city\": \"%s\", \"language\": \"-val",
+      "pair_sha256": "3e1babeb9b1f1add18fc997744fb1f706c46d3ce651cd9cf06e2784303ffcd94",
+      "entities": [
+        "Perugia",
+        "Malacca"
+      ],
+      "donor_format_seen": true,
+      "expected": [
+        10512,
+        713,
+        -100
+      ],
+      "native_ids": [
+        10512,
+        713,
+        613
+      ],
+      "edited_ids": [
+        10512,
+        713,
+        613
+      ],
+      "native": {
+        "accuracy": 1.0,
+        "token_accuracy": 1.0
+      },
+      "edited": {
+        "accuracy": 1.0,
+        "token_accuracy": 1.0
+      }
+    },
+    {
+      "attribute": "Language",
+      "group": " \"country\": \"United Kingdom\"}, {\"city\": \"%s\", \"language\": \"-val",
+      "pair_sha256": "be9436ef688d3f4f6682f761d0f5f06d0c4754df2925b06d7658349fe17bc560",
+      "entities": [
+        "Tver",
+        "Kielce"
+      ],
+      "donor_format_seen": true,
+      "expected": [
+        29878,
+        1558,
+        713
+      ],
+      "native_ids": [
+        29878,
+        1558,
+        713
+      ],
+      "edited_ids": [
+        582,
+        613,
+        376
+      ],
+      "native": {
+        "accuracy": 1.0,
+        "token_accuracy": 1.0
+      },
+      "edited": {
+        "accuracy": 0.0,
+        "token_accuracy": 0.0
+      }
+    },
+    {
+      "attribute": "Continent",
+      "group": "[{\"city\": \"Rio de Janeiro\", \"continent\": \"South America\"}, {\"city\": \"%s\", \"continent\": \"-val",
+      "pair_sha256": "1f9716b0fe8dce9a9a062e92234026cb05d35d48fe1fcc58c7e49ff409bd4ded",
+      "entities": [
+        "Olbia",
+        "Adigrat"
+      ],
+      "donor_format_seen": false,
+      "expected": [
+        15654,
+        -100,
+        -100
+      ],
+      "native_ids": [
+        15654,
+        10758,
+        8853
+      ],
+      "edited_ids": [
+        15654,
+        10758,
+        8853
+      ],
+      "native": {
+        "accuracy": 1.0,
+        "token_accuracy": 1.0
+      },
+      "edited": {
+        "accuracy": 1.0,
+        "token_accuracy": 1.0
+      }
+    },
+    {
+      "attribute": "Continent",
+      "group": "[{\"city\": \"Rio de Janeiro\", \"continent\": \"South America\"}, {\"city\": \"%s\", \"continent\": \"-val",
+      "pair_sha256": "ade8cc35f4ef30746746b77df329cc1d02d84d093cb9e93b6e65c433db21f910",
+      "entities": [
+        "Tangail",
+        "Amiens"
+      ],
+      "donor_format_seen": false,
+      "expected": [
+        2887,
+        423,
+        -100
+      ],
+      "native_ids": [
+        2887,
+        423,
+        10758
+      ],
+      "edited_ids": [
+        2887,
+        423,
+        10758
+      ],
+      "native": {
+        "accuracy": 1.0,
+        "token_accuracy": 1.0
+      },
+      "edited": {
+        "accuracy": 1.0,
+        "token_accuracy": 1.0
+      }
+    },
+    {
+      "attribute": "Continent",
+      "group": "[{\"city\": \"San Francisco\", \"continent\": \"North America\"}, {\"city\": \"%s\", \"continent\": \"-val",
+      "pair_sha256": "1481e5032384e459627bff1bea32882c0df47cbec87c1476d9f06f581ed0d010",
+      "entities": [
+        "Jakarta",
+        "Zadar"
+      ],
+      "donor_format_seen": false,
+      "expected": [
+        2887,
+        423,
+        -100
+      ],
+      "native_ids": [
+        2887,
+        423,
+        10758
+      ],
+      "edited_ids": [
+        2887,
+        423,
+        10758
+      ],
+      "native": {
+        "accuracy": 1.0,
+        "token_accuracy": 1.0
+      },
+      "edited": {
+        "accuracy": 1.0,
+        "token_accuracy": 1.0
+      }
+    },
+    {
+      "attribute": "Continent",
+      "group": "[{\"city\": \"San Francisco\", \"continent\": \"North America\"}, {\"city\": \"%s\", \"continent\": \"-val",
+      "pair_sha256": "69e4a7e0dcf694c716fb1a7e1cb42c353bf72b674d965160098c1f62712a53a6",
+      "entities": [
+        "Mainz",
+        "Takaoka"
+      ],
+      "donor_format_seen": false,
+      "expected": [
+        15654,
+        -100,
+        -100
+      ],
+      "native_ids": [
+        15654,
+        10758,
+        8853
+      ],
+      "edited_ids": [
+        15654,
+        10758,
+        8853
+      ],
+      "native": {
+        "accuracy": 1.0,
+        "token_accuracy": 1.0
+      },
+      "edited": {
+        "accuracy": 1.0,
+        "token_accuracy": 1.0
+      }
+    }
+  ]
+}
