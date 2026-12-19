@@ -49,3 +49,43 @@ No downloaded model checksum implies an inference score.
 Pinned TinyLlama FP32 safetensors identity:
 `9dc1c1a8c6b29e153dea7aaf2ed6c4d242163489add0e7c14c23889745437be4`
 (4,400,216,536 bytes); only weights loading was attempted, not any training.
+
+### Follow-up: actual bounded BF16 CPU generation succeeded
+
+After memory was released, the exact pinned FP32 input file was read in
+8 MiB streaming chunks and rounded to BF16 without loading an FP32 model.
+The derived safetensors SHA-256 is
+`37c9d8d6854b0df312f1a5e688ef9d3ff729081f42d37b892fd95a45df12230c`
+(2,200,119,864 bytes). This is a derived precision control, never a
+replacement for the pinned FP32 reference.
+
+The same 12 predeclared public context-test cases ran to completion on
+one CPU worker in 67.22 s (exit 0). No external RSS kill was encountered.
+The no-op matched the source Country on 0/2 and preserved base collateral
+on 10/10. Transplanting the full layer-14 residual matched the source
+Country on 2/2 but preserved only 1/10 collateral outputs (one Timezone
+case). The equal-weight macro is 0.50 vs 0.55. Report cause and isolation
+separately: the higher aggregate did **not** mean better isolation.
+These are zero-training smoke controls with TinyLlama and a local hook,
+not scores for a trained RAVEL method, MIB, or the published Llama2 model.
+
+To reproduce separately from the exact-model path:
+
+```sh
+mkdir -p "$ASSETS/bf16"
+for f in config.json generation_config.json special_tokens_map.json tokenizer.json tokenizer_config.json; do
+  ln -sf "../model/$f" "$ASSETS/bf16/$f"
+done
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 HF_HUB_OFFLINE=1
+timeout --kill-after=5s 120s python -B downcast_safetensors.py \
+  "$ASSETS/model/model.safetensors" "$ASSETS/bf16/model.safetensors"
+ulimit -v 6500000
+timeout --kill-after=5s 115s python -B run_tiny_ravel.py "$ASSETS" \
+  --model-dir "$ASSETS/bf16" --threads 1 --output tiny-bf16-receipt.json
+```
+
+The observed run additionally polled the model process RSS every 250 ms
+and terminated it if RSS exceeded 3,500,000 KiB. Keep this run separate
+from concurrent model training; the source+derived weights alone use
+approximately 6.6 GB disk. No aggregate should be compared across these
+different scopes as if it were a full benchmark.

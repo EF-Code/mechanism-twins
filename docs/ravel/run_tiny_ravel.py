@@ -5,6 +5,8 @@ from pathlib import Path
 p=argparse.ArgumentParser()
 p.add_argument('assets',type=Path)
 p.add_argument('--rows-per-attribute',type=int,default=2,choices=range(1,9))
+p.add_argument('--model-dir',type=Path,help='Optional local model/tokenizer directory')
+p.add_argument('--threads',type=int,choices=(1,2),default=2)
 p.add_argument('--device',choices=('cpu','cuda'),default='cpu')
 p.add_argument('--oracle-only',action='store_true',help='Check official scoring on gold labels without model generation')
 p.add_argument('--output',type=Path,required=True)
@@ -17,7 +19,7 @@ from transformers import AutoTokenizer,LlamaForCausalLM
 from utils.dataset_utils import get_dataloader,get_label_offset
 from utils.metric_utils import compute_metrics,compute_disentangle_score
 
-torch.set_num_threads(2);torch.set_num_interop_threads(1)
+torch.set_num_threads(a.threads);torch.set_num_interop_threads(1)
 disable_progress_bar()
 data=json.loads((root/'context.json').read_text())
 positions=json.loads((root/'positions.json').read_text())
@@ -31,7 +33,8 @@ for attr,templates in attrs.items():
                      and row['split'] in positions and row['source_split'] in positions][:a.rows_per_attribute])
                      for k in keys if sum(row['label']!=row['inv_label'] and row['split'] in positions
                       and row['source_split'] in positions for row in data[k])>=a.rows_per_attribute)
-tok=AutoTokenizer.from_pretrained(root/'model',local_files_only=True)
+model_dir=a.model_dir.resolve() if a.model_dir else root/'model'
+tok=AutoTokenizer.from_pretrained(model_dir,local_files_only=True)
 tok.pad_token=tok.eos_token;tok.padding_side='left'
 assert get_label_offset(tok)==3
 if a.oracle_only:
@@ -55,7 +58,7 @@ if a.oracle_only:
     sys.exit(0)
 if a.device=='cuda' and not torch.cuda.is_available():
     p.error('CUDA not available')
-model=LlamaForCausalLM.from_pretrained(root/'model',local_files_only=True,dtype=torch.bfloat16,
+model=LlamaForCausalLM.from_pretrained(model_dir,local_files_only=True,dtype=torch.bfloat16,
                                       low_cpu_mem_usage=True,device_map={'':a.device},
                                       use_safetensors=True).eval()
 layer=model.model.layers[14]

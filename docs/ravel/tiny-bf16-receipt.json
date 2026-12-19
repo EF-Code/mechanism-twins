@@ -1,0 +1,220 @@
+{
+  "address_space_limit_kib": 6500000,
+  "cpu_threads": 1,
+  "derived_bf16_sha256": "37c9d8d6854b0df312f1a5e688ef9d3ff729081f42d37b892fd95a45df12230c",
+  "dtype": "bfloat16",
+  "exit_code": 0,
+  "external_timeout_seconds": 115,
+  "layer": 14,
+  "mib_score": false,
+  "model_revision": "59f6f375b26bde864a6ca194a9a3044570490064",
+  "parent_fp32_sha256": "9dc1c1a8c6b29e153dea7aaf2ed6c4d242163489add0e7c14c23889745437be4",
+  "results": {
+    "full_residual": {
+      "by_template": {
+        " \"continent\": \"Asia\"}, {\"city\": \"%s\", \"language\": \"-test": {
+          "metrics": {
+            "base_labels": {
+              "accuracy": 0.0,
+              "token_accuracy": 0.0
+            },
+            "labels": {
+              "accuracy": 0.5,
+              "token_accuracy": 0.5
+            }
+          },
+          "rows": 2
+        },
+        " \"language\": \"English\"}, {\"city\": \"%s\", \"continent\": \"-test": {
+          "metrics": {
+            "base_labels": {
+              "accuracy": 0.0,
+              "token_accuracy": 0.0
+            },
+            "labels": {
+              "accuracy": 1.0,
+              "token_accuracy": 1.0
+            }
+          },
+          "rows": 2
+        },
+        " \"lat\": \"37.7749\u00b0 N\"}, {\"city\": \"%s\", \"long\": \"-test": {
+          "metrics": {
+            "base_labels": {
+              "accuracy": 0.0,
+              "token_accuracy": 0.0
+            },
+            "labels": {
+              "accuracy": 0.5,
+              "token_accuracy": 0.5
+            }
+          },
+          "rows": 2
+        },
+        "The IANA time zone identifier for %s is-test": {
+          "metrics": {
+            "base_labels": {
+              "accuracy": 0.5,
+              "token_accuracy": 0.4
+            },
+            "labels": {
+              "accuracy": 0.0,
+              "token_accuracy": 0.5
+            }
+          },
+          "rows": 2
+        },
+        "[{\"city\": \"Bangkok\", \"country\": \"Thailand\"}, {\"city\": \"%s\", \"country\": \"-test": {
+          "metrics": {
+            "base_labels": {
+              "accuracy": 0.0,
+              "token_accuracy": 0.0
+            },
+            "labels": {
+              "accuracy": 1.0,
+              "token_accuracy": 1.0
+            }
+          },
+          "rows": 2
+        },
+        "[{\"city\": \"Paris\", \"lat\": \"48.9\"}, {\"city\": \"%s\", \"lat\": \"-test": {
+          "metrics": {
+            "base_labels": {
+              "accuracy": 0.0,
+              "token_accuracy": 0.25
+            },
+            "labels": {
+              "accuracy": 0.5,
+              "token_accuracy": 0.8
+            }
+          },
+          "rows": 2
+        }
+      },
+      "macro": {
+        "cause": 1.0,
+        "disentangle": 0.55,
+        "isolate": 0.1
+      }
+    },
+    "no_op": {
+      "by_template": {
+        " \"continent\": \"Asia\"}, {\"city\": \"%s\", \"language\": \"-test": {
+          "metrics": {
+            "base_labels": {
+              "accuracy": 1.0,
+              "token_accuracy": 1.0
+            },
+            "labels": {
+              "accuracy": 0.0,
+              "token_accuracy": 0.0
+            }
+          },
+          "rows": 2
+        },
+        " \"language\": \"English\"}, {\"city\": \"%s\", \"continent\": \"-test": {
+          "metrics": {
+            "base_labels": {
+              "accuracy": 1.0,
+              "token_accuracy": 1.0
+            },
+            "labels": {
+              "accuracy": 0.0,
+              "token_accuracy": 0.0
+            }
+          },
+          "rows": 2
+        },
+        " \"lat\": \"37.7749\u00b0 N\"}, {\"city\": \"%s\", \"long\": \"-test": {
+          "metrics": {
+            "base_labels": {
+              "accuracy": 1.0,
+              "token_accuracy": 1.0
+            },
+            "labels": {
+              "accuracy": 0.0,
+              "token_accuracy": 0.0
+            }
+          },
+          "rows": 2
+        },
+        "The IANA time zone identifier for %s is-test": {
+          "metrics": {
+            "base_labels": {
+              "accuracy": 1.0,
+              "token_accuracy": 1.0
+            },
+            "labels": {
+              "accuracy": 0.0,
+              "token_accuracy": 0.25
+            }
+          },
+          "rows": 2
+        },
+        "[{\"city\": \"Bangkok\", \"country\": \"Thailand\"}, {\"city\": \"%s\", \"country\": \"-test": {
+          "metrics": {
+            "base_labels": {
+              "accuracy": 1.0,
+              "token_accuracy": 1.0
+            },
+            "labels": {
+              "accuracy": 0.0,
+              "token_accuracy": 0.0
+            }
+          },
+          "rows": 2
+        },
+        "[{\"city\": \"Paris\", \"lat\": \"48.9\"}, {\"city\": \"%s\", \"lat\": \"-test": {
+          "metrics": {
+            "base_labels": {
+              "accuracy": 1.0,
+              "token_accuracy": 1.0
+            },
+            "labels": {
+              "accuracy": 0.0,
+              "token_accuracy": 0.2
+            }
+          },
+          "rows": 2
+        }
+      },
+      "macro": {
+        "cause": 0.0,
+        "disentangle": 0.5,
+        "isolate": 1.0
+      }
+    }
+  },
+  "rss_watchdog_limit_kib": 3500000,
+  "scope": "original TinyLlama context smoke; two zero-training controls; not MIB",
+  "selected": {
+    "Continent": {
+      "rows": 2,
+      "template_key": " \"language\": \"English\"}, {\"city\": \"%s\", \"continent\": \"-test"
+    },
+    "Country": {
+      "rows": 2,
+      "template_key": "[{\"city\": \"Bangkok\", \"country\": \"Thailand\"}, {\"city\": \"%s\", \"country\": \"-test"
+    },
+    "Language": {
+      "rows": 2,
+      "template_key": " \"continent\": \"Asia\"}, {\"city\": \"%s\", \"language\": \"-test"
+    },
+    "Latitude": {
+      "rows": 2,
+      "template_key": "[{\"city\": \"Paris\", \"lat\": \"48.9\"}, {\"city\": \"%s\", \"lat\": \"-test"
+    },
+    "Longitude": {
+      "rows": 2,
+      "template_key": " \"lat\": \"37.7749\u00b0 N\"}, {\"city\": \"%s\", \"long\": \"-test"
+    },
+    "Timezone": {
+      "rows": 2,
+      "template_key": "The IANA time zone identifier for %s is-test"
+    }
+  },
+  "target": "Country",
+  "torch": "2.9.1+cpu",
+  "transformers": "4.57.6",
+  "wall_seconds": 67.22
+}
