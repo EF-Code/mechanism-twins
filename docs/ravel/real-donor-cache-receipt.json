@@ -1,0 +1,55 @@
+{
+  "base_positions": [
+    41,
+    42,
+    42,
+    42
+  ],
+  "cache_capture_seconds": 2.8631218069999704,
+  "cache_shape": [
+    4,
+    1,
+    2048
+  ],
+  "device": "cpu",
+  "greedy_ids_equal": true,
+  "layer": 14,
+  "parity": [
+    {
+      "gradient_error": 0.0,
+      "logit_error": 0.0,
+      "loss_difference": 0.0
+    },
+    {
+      "gradient_error": 0.0,
+      "logit_error": 0.0,
+      "loss_difference": 0.0
+    }
+  ],
+  "rank": 8,
+  "row_hashes_in_selection_order": [
+    "1f9fe83a22bb9d23f1e51ec48aa00d3d6a245a7bb714c3cabc968a08481b0e72",
+    "549dae9dc2719d6a8567edf5faf229cfa23fcd3071500964204c302e8c952152",
+    "4f9eb2050213681b309da860fcd7bfda0ab62d2cb8c02dd0572cd42f5054511b",
+    "0f520dcb0c5ccfd1770575a7a5b9f0a257e1f6ac6edc7f24da90d054aa343eb3"
+  ],
+  "scope": "One official RAVEL training batch; BF16 true-model engineering parity; no score",
+  "seed": 585,
+  "source_positions": [
+    45,
+    42,
+    36,
+    42
+  ],
+  "threads": 1,
+  "timing": {
+    "cached_train_seconds": [
+      4.401558421000118,
+      4.561083739999958
+    ],
+    "ordinary_train_seconds": [
+      7.423890233999828,
+      6.756154742000035
+    ]
+  }
+}

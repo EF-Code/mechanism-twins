@@ -77,3 +77,48 @@ key. Before changing the live protocol, verify cached/uncached equality
 on a blinded actual TinyLlama BF16 batch (logits, all trainable grads,
 greedy IDs and official scorer outputs), then time its true train/eval
 loop on matched batches. No real model or test suite was run here.
+
+## Real BF16 follow-up on one official training batch
+
+After the independent training process released memory, the paired test
+was rerun on the existing, pinned BF16 TinyLlama and the first-update
+MDAS training batch: two Country, one Language, and one Continent row
+selected from the official original RAVEL TinyLlama training release.
+The exact input/source row hashes, source/base positions and checkpoint
+identity are pinned in the companion script/receipt. It uses the same
+original multitask dataloader, block 14, rank 8, seed 585, and one CPU
+thread. Both arms used identical preprocessed inputs, loss evaluator,
+frozen model and intervention weights; no optimizer updates were made.
+No validation or test rows were loaded.
+
+| Measurement | Ordinary donor | Cached donor |
+|---|---:|---:|
+| Train forward + gradient, repeat 1 | 7.4239 s | 4.4016 s |
+| Train forward + gradient, repeat 2 (order reversed) | 6.7562 s | 4.5611 s |
+| Mean over the two repeats | 7.0900 s | 4.4813 s |
+
+Separate one-time backbone capture took 2.8631 s and produced the
+`[4,1,2048]` BF16 source tensor. The cache hit was about **1.58×** on
+this fixed batch. Including setup, first use was about 7.3444 s, so
+the gain amortized starting at the second use in this measurement.
+Both repeats had **zero** maximum logit, trainable gradient, and loss
+difference. Greedy generation token IDs were identical. The process
+completed in 60.67 s under the deployed 145 s timeout and 6,900,000 KiB
+virtual address cap.
+
+This verifies the exact-batch adapter on real BF16 inputs through greedy
+generation, not different packing, trainable donors, paper-score parity,
+or an aggregate speedup for an entire benchmark. Distinct donors need
+their own source capture, so the larger workload's benefit depends on
+measured reuse. To reproduce with assets staged as described in
+RAVEL-PREFLIGHT.md and the original demo's `tinyllama_city_train.json`
+and `tinyllama_city_prompt_to_entity_position.json` in a shared public
+data folder:
+
+```sh
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 HF_HUB_OFFLINE=1
+ulimit -v 6900000
+timeout --kill-after=5s 145s python -B check_real_donor_cache.py \
+  --ravel "$ASSETS/original" --data "$PUBLIC_RAVEL_DATA" \
+  --model "$ASSETS/bf16" --output real-donor-cache-receipt.json
+```
