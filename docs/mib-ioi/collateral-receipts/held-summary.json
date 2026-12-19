@@ -1,0 +1,90 @@
+{
+  "all": {
+    "n_cases": 52,
+    "n_prompts": 19,
+    "mse": {
+      "target_only": 2.1516523107689305,
+      "penalized": 2.314082107859856,
+      "paired_change": 0.1624297970909258,
+      "prompt_cluster_percentile_95": [
+        -0.07911329232885246,
+        0.4097376284861441
+      ]
+    },
+    "nuisance": {
+      "target_only": 0.1697804108978464,
+      "penalized": 0.1646590055897832,
+      "paired_change": -0.005121405308063214,
+      "prompt_cluster_percentile_95": [
+        -0.01074298561400469,
+        0.00035995445431520536
+      ]
+    }
+  },
+  "s1_io_flip_test": {
+    "n_cases": 17,
+    "n_prompts": 17,
+    "mse": {
+      "target_only": 2.5473906195393816,
+      "penalized": 2.5640807672085324,
+      "paired_change": 0.01669014766915044,
+      "prompt_cluster_percentile_95": [
+        -0.23831551930154946,
+        0.2760398282926282
+      ]
+    },
+    "nuisance": {
+      "target_only": 0.21213498185662663,
+      "penalized": 0.20344043260111527,
+      "paired_change": -0.00869454925551134,
+      "prompt_cluster_percentile_95": [
+        -0.013620145092992222,
+        -0.0036877811502884425
+      ]
+    }
+  },
+  "s2_io_flip_test": {
+    "n_cases": 17,
+    "n_prompts": 17,
+    "mse": {
+      "target_only": 1.8012958998408388,
+      "penalized": 1.8831085322753471,
+      "paired_change": 0.08181263243450838,
+      "prompt_cluster_percentile_95": [
+        -0.21129330226274973,
+        0.40662351523745127
+      ]
+    },
+    "nuisance": {
+      "target_only": 0.2635681749705006,
+      "penalized": 0.25496964003233347,
+      "paired_change": -0.008598534938167124,
+      "prompt_cluster_percentile_95": [
+        -0.0201720135176883,
+        0.0035079728264142485
+      ]
+    }
+  },
+  "s1_ioi_flip_s2_ioi_flip_test": {
+    "n_cases": 18,
+    "n_prompts": 18,
+    "mse": {
+      "target_only": 2.108791629473368,
+      "penalized": 2.4850028620825872,
+      "paired_change": 0.376211232609219,
+      "prompt_cluster_percentile_95": [
+        -0.032899196073412885,
+        0.8214846196067
+      ]
+    },
+    "nuisance": {
+      "target_only": 0.04120153892371389,
+      "penalized": 0.04273872532778316,
+      "paired_change": 0.0015371864040692647,
+      "prompt_cluster_percentile_95": [
+        -0.0032690032954431243,
+        0.006414175770866374
+      ]
+    }
+  }
+}
