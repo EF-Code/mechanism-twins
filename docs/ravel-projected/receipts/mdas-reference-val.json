@@ -1,0 +1,774 @@
+{
+  "manifest": {
+    "cause": [
+      "08a07653beaaa9a27e848da5a1f3e77cc7a254c5df7f9fd24ebc7015aaa1f178",
+      "010b19a7b0c602986665f71254f7a252bf575758d7f82c466b51d5da8b5e7811",
+      "43dac37381299c30cdaef37d54f4488e248c61e96d9dd68a5bbd048cdc2c1de6",
+      "447ccf292a9a1d7b224b8385e81e4f456ff578a1d4275d6493a41c15c3936745",
+      "05099ee58c949198de4b47f00cb4076dda98e3460c6271ad94ac2a2dcb1c4da0",
+      "53908df23d9546637d90a381b4009475bdaf98f66f169d5a65eb99d714db285d",
+      "df594a1b56c96bc0c8c7207f7828b6bb5a49d010ec337238aa1d0349e052dd94",
+      "49f73cbf468a2d037003bcb70d62efa26be49f0c4e0b2c265aa5d756626616d2",
+      "31ec92714daf37ccdc65ff6f31312106c8bb545028e92ce7d81bf6af61056952",
+      "2495698873d647272ead80e015db8ada6f26092405962fb8339ecbf5fe8f7d68",
+      "581ec3a3080f1f0fb2cda729d483fbe6c05b18a7b9b0197ddf7689d126bd9ebc",
+      "2fd84861a60b97c861e493bb39312364d97fd778ff583f5e6e2584dffaca750e",
+      "4b5987c3c6657223f88b9350e3dd81e300fa3051f73306e433e4737225c0aa2d",
+      "e92457c49161a5154ce26c6cb239ebadd530f643340ac567c11a076f9d0fb69c",
+      "e7422afae3fd698a68fa8b01bb445ca250dd1a632d1ddb9c2c568877069a044c",
+      "a6933fd737c122ef13011f6bd62ce547cbf05079c97c3551b1a7997f36d7f8e5",
+      "6892e7a5b8a17ce1d9a38a307d3ab4925bc92a910607fd811423fac99fd47bf5",
+      "4fb3acb8cfc092d7b356764f5941ec45b7dcf2502f389e7a30e8403d5ee07913",
+      "ca2e340f21a21635dec7add21744a5b8d84dae2ff6125e3af6424ed4b0837b67",
+      "2cc2243eb6f7511a7beeb1a4c5940dbca1a8e52aa22d7ebf2133873ac6693141",
+      "4f79c2c14751030296da5c004c1905ab0d1bc4b99f30a2e67fc0cfada05f4804",
+      "6d8883952ca7c12f3edceb43e0a64f64df46a3cc5945328397650b74dddf2a2b",
+      "968c19382078d5bbeb058966f18f88d2b328583a2adc10abe28184364dda4088",
+      "4b0265f75570a297612f058b3237eb1c1e71c1d5633b20b6a3a22d7db636a03d"
+    ],
+    "nuisance": {
+      "Language": [
+        "7cb997e299a484d2935d456c60fe22e83c9d06e8f9d0b1dc04398885979beeec",
+        "7055e50895f6c07087e8ab7b39ec613986f53f2f5892c76065632cf34b10edbf",
+        "0f03ddd4acc8b1c6e7619505ca64a37441a90baaf80b0c983805f79a7a5997b7",
+        "217538c2beb173306c6ca911f0d2b33113a08c6bef71c6fbb57b369fe73d0196",
+        "1d5ee1c60dc42a702ecf159e54b30a10abc5916e382d99ceb811754684ce326f",
+        "b060feacc2888fa576982aa5aee571c13cadbd1d835c5c68f13965d7833d0dd5",
+        "0a52c804e58e49e4e69dbad5cac66ea24a08f22d6848c12a85be8cd77fac9370",
+        "5e148779ad0276243aae3dc2b9c9c68bac60938d173f35a0acc2daead4d5f176",
+        "2ef2b77545fffe6611aa867a52633e544cb915b2da0d231d4f7066dbd8c71939",
+        "e2728fb72b645bd28c55827161718cbd509ac9c2b3dd38350d2be38d110ef568",
+        "c257c9bf727d105c404719b2a90fa0aac5bf3468e22025e115f9e78b1261b82a",
+        "a434ba0e45fa3b6f3664175810c5250d59bdb03af0266aac514cde149715be48"
+      ],
+      "Continent": [
+        "dd7a687e8efbad10a4c3ef00a9997160cc7b44c533444bfa92ae49917451e9ff",
+        "a9ed5a97ec20529697dd59b80a957bf0aca7883728cdf173406f30810e991c7e",
+        "443b3c03d51e8b16c276d5875a8e6b5eaa2c8d207a909ee9dfb1f06ca67694ee",
+        "fc2cf9151c7f1f11e68c4dec46997a6a7bfe0dae7362703988d9506f23cfd27e",
+        "61c08d0bc920058a286b31d26cae18f5e60e1360cbfb6e9703a7db5bc510f87e",
+        "272f803fd206b674b9afef2918e0c6ddaa79f52dca9264a05f5ceaba9a271c20",
+        "3314dc014518d9b0ef5d616aa16c7884b1073eb5c72820c46ba4b6479e594b13",
+        "b8dbfe0c37b917a9ce712ecddeee429a71d32dc3cb7ba98a6ecc650d74f64cb5",
+        "ba9721243cb49f2f93af6935b73cfe6b82cc76b671803fb151ee0fae15f2e44b",
+        "2a151fcc2649861984f1ead000b991e5565289bbfc7a35774647fb0ba7bda35c",
+        "6a77dc601097d13c539e1a1a0cb0f015608324f7d53969b72c39c231ea0fb6b4",
+        "8a497db00e0c8fd2da552d729879a18d9ab5ef2ee54b573180b775277e68791a"
+      ]
+    },
+    "calibration": {
+      "entity_test:Country": [
+        "1e8658b8dd5e5e58178f0c30a34f6ea840fa7954026ef7bb6ab3493a0e1486f7",
+        "d75fbca5791f22327561af53bf3e26c65de548b0c7e2c3c3592cf05f2420ce1e"
+      ],
+      "entity_test:Language": [
+        "5696d2f952f2d208873c039f1ab84d5f468f36359c3712aecce9d6c796271000",
+        "4742c5b60be0850c449112b49403fa7f4204c80e6cd3b69732bbfaf90e537aaa"
+      ],
+      "entity_test:Continent": [
+        "7737e90b0edbbc832aa1c7629c59527b44ac218a9904db83ba127d923ae02952",
+        "dcd7581734a0b9dfc0e88767fab4b470d298d73d2a2a577173f122194ae83136"
+      ]
+    },
+    "seed": 585,
+    "rank": 8,
+    "layer": 14,
+    "steps": 12,
+    "cap": 2,
+    "source": "e421fc9e132b3613b1d0020f856d539217fb30ca",
+    "offset": 96,
+    "fresh_groups": {
+      "entity_test:Country": [
+        "\"lang\": \"English\"}, {\"city\": \"%s\", \"country\": \""
+      ],
+      "entity_test:Language": [
+        "The official language of %s is"
+      ],
+      "entity_test:Continent": [
+        "[{\"city\": \"Toronto\", \"continent\": \"North America\"}, {\"city\": \"%s\", \"continent\": \""
+      ]
+    },
+    "fresh_entities": {
+      "entity_test:Country": [
+        "Bordeaux",
+        "Panevezys",
+        "Pori",
+        "Yelets"
+      ],
+      "entity_test:Language": [
+        "Cankiri",
+        "Cottbus",
+        "Tirana",
+        "Tokyo"
+      ],
+      "entity_test:Continent": [
+        "Jambi",
+        "Moscow",
+        "Pecs",
+        "Sasebo"
+      ]
+    },
+    "excluded_prior_entity_templates": [
+      "[{\"city\": \"%s\", \"continent\": \"-val",
+      "[{\"city\": \"%s\", \"official language\": \"-val",
+      "[{\"city\": \"St. Petersburg\", \"country\": \"Russia\"}, {\"city\": \"%s\", \"country\": \"-val"
+    ]
+  },
+  "result": [
+    [
+      {
+        "loss": 2.5625,
+        "correction": 0.0,
+        "seconds": 8.25656134399992,
+        "parameter_norms": [
+          2.828439712524414
+        ]
+      },
+      {
+        "loss": 2.015625,
+        "correction": 0.0,
+        "seconds": 8.395931889000167,
+        "parameter_norms": [
+          2.8284597396850586
+        ]
+      },
+      {
+        "loss": 2.25,
+        "correction": 0.0,
+        "seconds": 7.451693456999919,
+        "parameter_norms": [
+          2.828582286834717
+        ]
+      },
+      {
+        "loss": 2.515625,
+        "correction": 0.0,
+        "seconds": 7.40684520800005,
+        "parameter_norms": [
+          2.828641891479492
+        ]
+      },
+      {
+        "loss": 2.953125,
+        "correction": 0.0,
+        "seconds": 7.1562085569999,
+        "parameter_norms": [
+          2.8287429809570312
+        ]
+      },
+      {
+        "loss": 2.921875,
+        "correction": 0.0,
+        "seconds": 7.4050258469999335,
+        "parameter_norms": [
+          2.8288509845733643
+        ]
+      },
+      {
+        "loss": 3.515625,
+        "correction": 0.0,
+        "seconds": 8.360266593000006,
+        "parameter_norms": [
+          2.828981637954712
+        ]
+      },
+      {
+        "loss": 2.390625,
+        "correction": 0.0,
+        "seconds": 7.184889516000112,
+        "parameter_norms": [
+          2.8291282653808594
+        ]
+      },
+      {
+        "loss": 3.546875,
+        "correction": 0.0,
+        "seconds": 6.717328801999884,
+        "parameter_norms": [
+          2.829279899597168
+        ]
+      },
+      {
+        "loss": 3.640625,
+        "correction": 0.0,
+        "seconds": 6.571333068000058,
+        "parameter_norms": [
+          2.8294472694396973
+        ]
+      },
+      {
+        "loss": 3.859375,
+        "correction": 0.0,
+        "seconds": 6.063552695999988,
+        "parameter_norms": [
+          2.8296163082122803
+        ]
+      },
+      {
+        "loss": 4.34375,
+        "correction": 0.0,
+        "seconds": 5.872436319999906,
+        "parameter_norms": [
+          2.829798698425293
+        ]
+      }
+    ],
+    {
+      "cases": [
+        {
+          "stratum": "entity_test:Country",
+          "row": "1e8658b8dd5e5e58178f0c30a34f6ea840fa7954026ef7bb6ab3493a0e1486f7",
+          "metrics": {
+            "base_labels": {
+              "accuracy": 1.0,
+              "token_accuracy": 1.0
+            },
+            "labels": {
+              "accuracy": 0.0,
+              "token_accuracy": 0.0
+            }
+          },
+          "noop": {
+            "base_labels": {
+              "accuracy": 1.0,
+              "token_accuracy": 1.0
+            },
+            "labels": {
+              "accuracy": 0.0,
+              "token_accuracy": 0.0
+            }
+          },
+          "noop_ids": [
+            12881,
+            1049,
+            613
+          ],
+          "edited_ids": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            1,
+            376,
+            3893,
+            1115,
+            376,
+            24636,
+            10758,
+            8853,
+            12690,
+            1115,
+            376,
+            29925,
+            4170,
+            613,
+            376,
+            13509,
+            1115,
+            376,
+            12881,
+            1049,
+            613
+          ]
+        },
+        {
+          "stratum": "entity_test:Country",
+          "row": "d75fbca5791f22327561af53bf3e26c65de548b0c7e2c3c3592cf05f2420ce1e",
+          "metrics": {
+            "base_labels": {
+              "accuracy": 1.0,
+              "token_accuracy": 1.0
+            },
+            "labels": {
+              "accuracy": 0.0,
+              "token_accuracy": 0.0
+            }
+          },
+          "noop": {
+            "base_labels": {
+              "accuracy": 1.0,
+              "token_accuracy": 1.0
+            },
+            "labels": {
+              "accuracy": 0.0,
+              "token_accuracy": 0.0
+            }
+          },
+          "noop_ids": [
+            16066,
+            613,
+            376
+          ],
+          "edited_ids": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            1,
+            376,
+            3893,
+            1115,
+            376,
+            24636,
+            10758,
+            8853,
+            12690,
+            1115,
+            376,
+            29933,
+            24568,
+            2993,
+            613,
+            376,
+            13509,
+            1115,
+            376,
+            16066,
+            613,
+            376
+          ]
+        },
+        {
+          "stratum": "entity_test:Language",
+          "row": "5696d2f952f2d208873c039f1ab84d5f468f36359c3712aecce9d6c796271000",
+          "metrics": {
+            "base_labels": {
+              "accuracy": 1.0,
+              "token_accuracy": 1.0
+            },
+            "labels": {
+              "accuracy": 0.0,
+              "token_accuracy": 0.0
+            }
+          },
+          "noop": {
+            "base_labels": {
+              "accuracy": 1.0,
+              "token_accuracy": 1.0
+            },
+            "labels": {
+              "accuracy": 0.0,
+              "token_accuracy": 0.0
+            }
+          },
+          "noop_ids": [
+            21805,
+            713,
+            29889
+          ],
+          "edited_ids": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            1,
+            450,
+            6221,
+            4086,
+            310,
+            27810,
+            1648,
+            338,
+            21805,
+            713,
+            29889
+          ]
+        },
+        {
+          "stratum": "entity_test:Language",
+          "row": "4742c5b60be0850c449112b49403fa7f4204c80e6cd3b69732bbfaf90e537aaa",
+          "metrics": {
+            "base_labels": {
+              "accuracy": 1.0,
+              "token_accuracy": 1.0
+            },
+            "labels": {
+              "accuracy": 0.0,
+              "token_accuracy": 0.0
+            }
+          },
+          "noop": {
+            "base_labels": {
+              "accuracy": 1.0,
+              "token_accuracy": 1.0
+            },
+            "labels": {
+              "accuracy": 0.0,
+              "token_accuracy": 0.0
+            }
+          },
+          "noop_ids": [
+            24682,
+            29889,
+            13
+          ],
+          "edited_ids": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            1,
+            450,
+            6221,
+            4086,
+            310,
+            315,
+            804,
+            12737,
+            338,
+            24682,
+            29889,
+            13
+          ]
+        },
+        {
+          "stratum": "entity_test:Continent",
+          "row": "7737e90b0edbbc832aa1c7629c59527b44ac218a9904db83ba127d923ae02952",
+          "metrics": {
+            "base_labels": {
+              "accuracy": 1.0,
+              "token_accuracy": 1.0
+            },
+            "labels": {
+              "accuracy": 0.0,
+              "token_accuracy": 0.0
+            }
+          },
+          "noop": {
+            "base_labels": {
+              "accuracy": 1.0,
+              "token_accuracy": 1.0
+            },
+            "labels": {
+              "accuracy": 0.0,
+              "token_accuracy": 0.0
+            }
+          },
+          "noop_ids": [
+            15654,
+            10758,
+            8853
+          ],
+          "edited_ids": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            1,
+            518,
+            6377,
+            12690,
+            1115,
+            376,
+            29911,
+            272,
+            10268,
+            613,
+            376,
+            1285,
+            8946,
+            1115,
+            376,
+            29940,
+            2072,
+            6813,
+            10758,
+            8853,
+            12690,
+            1115,
+            376,
+            29925,
+            687,
+            29879,
+            613,
+            376,
+            1285,
+            8946,
+            1115,
+            376,
+            15654,
+            10758,
+            8853
+          ]
+        },
+        {
+          "stratum": "entity_test:Continent",
+          "row": "dcd7581734a0b9dfc0e88767fab4b470d298d73d2a2a577173f122194ae83136",
+          "metrics": {
+            "base_labels": {
+              "accuracy": 1.0,
+              "token_accuracy": 1.0
+            },
+            "labels": {
+              "accuracy": 0.0,
+              "token_accuracy": 0.0
+            }
+          },
+          "noop": {
+            "base_labels": {
+              "accuracy": 1.0,
+              "token_accuracy": 1.0
+            },
+            "labels": {
+              "accuracy": 0.0,
+              "token_accuracy": 0.0
+            }
+          },
+          "noop_ids": [
+            2887,
+            423,
+            10758
+          ],
+          "edited_ids": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            1,
+            518,
+            6377,
+            12690,
+            1115,
+            376,
+            29911,
+            272,
+            10268,
+            613,
+            376,
+            1285,
+            8946,
+            1115,
+            376,
+            29940,
+            2072,
+            6813,
+            10758,
+            8853,
+            12690,
+            1115,
+            376,
+            29903,
+            559,
+            833,
+            613,
+            376,
+            1285,
+            8946,
+            1115,
+            376,
+            2887,
+            423,
+            10758
+          ]
+        }
+      ],
+      "last_generation_batch": {
+        "all-val": {
+          "metrics": {
+            "base_labels": {
+              "accuracy": 1.0,
+              "token_accuracy": 1.0
+            },
+            "labels": {
+              "accuracy": 0.0,
+              "token_accuracy": 0.0
+            }
+          },
+          "inv_outputs": [
+            "Finland\",",
+            "France\", \"",
+            "Albanian.",
+            "Turkish.\n",
+            "Europe\"}, {\"",
+            "Asia\"},"
+          ],
+          "inv_labels": [
+            "Russia</s>",
+            "Lithu",
+            "Japanese</s></s>",
+            "German</s></s>",
+            "Asia</s>",
+            "Europe</s></s>"
+          ],
+          "base_labels": [
+            "Finland</s>",
+            "France</s></s>",
+            "Albanian</s>",
+            "Turkish</s></s>",
+            "Europe</s></s>",
+            "Asia</s>"
+          ]
+        }
+      },
+      "fixed_train_probe": [
+        {
+          "updates": 0,
+          "cause_train_ce": 5.070664405822754
+        },
+        {
+          "updates": 1,
+          "cause_train_ce": 5.0168914794921875
+        },
+        {
+          "updates": 4,
+          "cause_train_ce": 4.9461469650268555
+        },
+        {
+          "updates": 8,
+          "cause_train_ce": 4.791808605194092
+        },
+        {
+          "updates": 12,
+          "cause_train_ce": 4.662879943847656
+        }
+      ],
+      "wall_seconds": 127.82582479099983
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "trace": [
+    {
+      "loss": 2.5625,
+      "correction": 0.0,
+      "seconds": 8.25656134399992,
+      "parameter_norms": [
+        2.828439712524414
+      ]
+    },
+    {
+      "loss": 2.015625,
+      "correction": 0.0,
+      "seconds": 8.395931889000167,
+      "parameter_norms": [
+        2.8284597396850586
+      ]
+    },
+    {
+      "loss": 2.25,
+      "correction": 0.0,
+      "seconds": 7.451693456999919,
+      "parameter_norms": [
+        2.828582286834717
+      ]
+    },
+    {
+      "loss": 2.515625,
+      "correction": 0.0,
+      "seconds": 7.40684520800005,
+      "parameter_norms": [
+        2.828641891479492
+      ]
+    },
+    {
+      "loss": 2.953125,
+      "correction": 0.0,
+      "seconds": 7.1562085569999,
+      "parameter_norms": [
+        2.8287429809570312
+      ]
+    },
+    {
+      "loss": 2.921875,
+      "correction": 0.0,
+      "seconds": 7.4050258469999335,
+      "parameter_norms": [
+        2.8288509845733643
+      ]
+    },
+    {
+      "loss": 3.515625,
+      "correction": 0.0,
+      "seconds": 8.360266593000006,
+      "parameter_norms": [
+        2.828981637954712
+      ]
+    },
+    {
+      "loss": 2.390625,
+      "correction": 0.0,
+      "seconds": 7.184889516000112,
+      "parameter_norms": [
+        2.8291282653808594
+      ]
+    },
+    {
+      "loss": 3.546875,
+      "correction": 0.0,
+      "seconds": 6.717328801999884,
+      "parameter_norms": [
+        2.829279899597168
+      ]
+    },
+    {
+      "loss": 3.640625,
+      "correction": 0.0,
+      "seconds": 6.571333068000058,
+      "parameter_norms": [
+        2.8294472694396973
+      ]
+    },
+    {
+      "loss": 3.859375,
+      "correction": 0.0,
+      "seconds": 6.063552695999988,
+      "parameter_norms": [
+        2.8296163082122803
+      ]
+    },
+    {
+      "loss": 4.34375,
+      "correction": 0.0,
+      "seconds": 5.872436319999906,
+      "parameter_norms": [
+        2.829798698425293
+      ]
+    }
+  ],
+  "fixed_train_probe": [
+    {
+      "updates": 0,
+      "cause_train_ce": 5.070664405822754
+    },
+    {
+      "updates": 1,
+      "cause_train_ce": 5.0168914794921875
+    },
+    {
+      "updates": 4,
+      "cause_train_ce": 4.9461469650268555
+    },
+    {
+      "updates": 8,
+      "cause_train_ce": 4.791808605194092
+    },
+    {
+      "updates": 12,
+      "cause_train_ce": 4.662879943847656
+    }
+  ],
+  "wall_seconds": 104.73057890399991
+}
