@@ -87,3 +87,35 @@ Mixed greedy output IDs were identical. This is only evidence for the
 two verified 4×48 cases at the precise CPU/precision/site scope; it does
 not validate other batch sizes, partial-batch misses, throughput, or an
 official result.
+
+## Conservative optional row-cache state machine
+
+`row_donor_lru.py` is an independent helper, default disabled
+(`capacity=0`) with a hard cap of 3,000 unique row representations.
+That cap is about 11.72 MiB of raw 2,048-wide BF16 activation tensors,
+excluding keys/metadata. At capacity overflow, discard least-recently
+used rows. Caller passes a pinned or dynamically revalidated frozen
+runtime signature (checkpoint ID, layer/site, model tensors/versions,
+device, dtype, native backend and eval/autocast state).
+
+- Disabled: return no activations, so the caller uses the unmodified
+  native source path.
+- All row keys hit: stack the immutable entries in requested row order
+  and pass the resulting tensor in a new native PyVene mapping.
+- Any miss: capture the entire unchanged padded donor batch in ordinary
+  order, verify any already-seen keys against the new tensor, update the
+  store, and supply **only the wholly fresh batch values**. Do not mix
+  stale/new values on a partial miss, reuse smaller geometries, or
+  alter training order.
+- Model/runtime/layout change or same-key activation drift: fail closed;
+  clear stale state when drift/scope is detected. Change the scope only
+  after revalidation and explicitly rebuilding the cache.
+
+`check_row_cache_state.py` runs the same local tiny tests plus true
+2-of-4 partial hits in a mixed target batch with each original companion
+panel preloaded, for both FP32 and BF16. Each performed exactly one full
+4×18 capture, yielded zero native logit/gradient difference, then replayed
+4-of-4 hits with no capture. The test also checks the default-disabled
+path, deterministic eviction, store non-aliasing, and rejection of an
+intentionally drifted same-key activation. No actual-model partial-miss
+or production-loop speed measurement is part of this state-machine receipt.
