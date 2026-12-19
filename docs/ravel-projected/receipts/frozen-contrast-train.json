@@ -1,0 +1,275 @@
+{
+  "fit_pair_sha256": {
+    "Country": [
+      "1f9fe83a22bb9d23f1e51ec48aa00d3d6a245a7bb714c3cabc968a08481b0e72",
+      "3e95a4dfe606a35ccc1001724d24335a1bd6d7054e75429c45d16c522fe04a72",
+      "a892dea2fdb7e9ef17a6a2dbc97764c0b6aae7dec5d18f7f871566683db5f86a",
+      "1c82c1728fe72fbeebc811ee9651fb9f172cce4db24adde132b143e25adbd6ee",
+      "953a5e2bb7d7d3e226351645e2d35fe6cd040aaa10a9d3c8004fbf071f27162b",
+      "b8cfec5b0d4f341dad861902f5c46a16bb0ff46a8d018477c8a1e886ec2ccd57",
+      "08a07653beaaa9a27e848da5a1f3e77cc7a254c5df7f9fd24ebc7015aaa1f178",
+      "6892e7a5b8a17ce1d9a38a307d3ab4925bc92a910607fd811423fac99fd47bf5"
+    ],
+    "Language": [
+      "4f9eb2050213681b309da860fcd7bfda0ab62d2cb8c02dd0572cd42f5054511b",
+      "d48779a8fde290c188b929ad57e386e8182c4a1153190b36a539de662079e343",
+      "c1fc19e00eca1e04176c8eaf31785945570e14721efa9a2c32563b036827317f",
+      "6a54da64b6dcd716c6316fddbd5a514671761bdb2d5131e033167b11f275a0e6",
+      "1578697e69a4bb16df75675a75252bc26edeac318192e6f3373291dcb3c389bd",
+      "1c28b6647a1988c1697ad6fee8613c838bda4e7c7ee1cd42f08d44c5e6475b61",
+      "946038df04550017b45e95227a08624345716da4fe5342e3e90fdb35c1b09d49",
+      "8c35114ce5f126e5932bd4cee548aa4a83ab3807d053e7c1939bec20c0febf87"
+    ],
+    "Continent": [
+      "0f520dcb0c5ccfd1770575a7a5b9f0a257e1f6ac6edc7f24da90d054aa343eb3",
+      "9b2f3521a46b1e9e5f82b3fc72b98d469eea345d4aed3f588f8873443e853084",
+      "7e8a498f5a35efd02420f5d4ea2539ee3783d26740806926298504614f54564c",
+      "027c1110b5bd9fcc4f16bb18084f39f3c2d6add02dd7c3eae6f893545ecd2725",
+      "21bbf2d04a42971b0b7f04c182cacdc74eb7eaeb6ecbaa3802ebfbdb469a97af",
+      "571d1c1361dd3ddf1cd9ad3256e9cc9d555b1d58c6d55f838d968c6618f48cc2",
+      "b8774bd9587bdcf3a034f90f3354372952f266c8359d049f43240f701e542294",
+      "443b3c03d51e8b16c276d5875a8e6b5eaa2c8d207a909ee9dfb1f06ca67694ee"
+    ]
+  },
+  "scope": "Official training stream only, teacher-forced diagnostic, not generation",
+  "rank": 8,
+  "layer": 14,
+  "fit_pairs_per_attribute": 8,
+  "diagnostic_pairs_per_attribute": 4,
+  "training_feature_seconds": 27.005614059000095,
+  "diagnostic_and_fit_seconds": 70.51551138700006,
+  "top_contrast_eigenvalues": [
+    0.03847983588670234,
+    0.04504291955350245,
+    0.0562401141344864,
+    0.06897527866385057,
+    0.07764271987551151,
+    0.10245143028869412,
+    0.14259964356514448,
+    0.2381223959987868
+  ],
+  "rows": {
+    "Country": [
+      {
+        "pair": "0ecde16110655eba9c56a2d55d57c60b91f1c59dd2609ecf0a2dbe0bc026bccb",
+        "noop_ce": 10.96437931060791,
+        "delta_norm": 6.925260543823242,
+        "matched_dose": 1.7313151359558105,
+        "contrast": {
+          "ce": 10.530318260192871,
+          "energy_share": 0.2088533341884613
+        },
+        "pooled_pca": {
+          "ce": 9.888837814331055,
+          "energy_share": 0.4360176920890808
+        },
+        "random": {
+          "ce": 10.875965118408203,
+          "energy_share": 0.007679880131036043
+        }
+      },
+      {
+        "pair": "cdbb1fb9008b3e46c356faeeb86b95a80349421bac59abe9c9d9a17410a5d999",
+        "noop_ce": 6.504854679107666,
+        "delta_norm": 6.892080783843994,
+        "matched_dose": 1.7230201959609985,
+        "contrast": {
+          "ce": 6.18989896774292,
+          "energy_share": 0.0484626404941082
+        },
+        "pooled_pca": {
+          "ce": 6.074233531951904,
+          "energy_share": 0.37407737970352173
+        },
+        "random": {
+          "ce": 6.3053178787231445,
+          "energy_share": 0.0029583030845969915
+        }
+      },
+      {
+        "pair": "328707da1a8a123fd6e0681c508f04140b7a798b7ff238b6f3c1084aa26ce8cf",
+        "noop_ce": 2.330968141555786,
+        "delta_norm": 8.014195442199707,
+        "matched_dose": 2.0035488605499268,
+        "contrast": {
+          "ce": 2.061061382293701,
+          "energy_share": 0.11020738631486893
+        },
+        "pooled_pca": {
+          "ce": 1.66547429561615,
+          "energy_share": 0.32065507769584656
+        },
+        "random": {
+          "ce": 2.337618112564087,
+          "energy_share": 0.0029765074141323566
+        }
+      },
+      {
+        "pair": "9ab479f89ef26def39f5d51ff22640e1b6c824a7108fe1e7ccb012a5cded69e3",
+        "noop_ce": 3.7299766540527344,
+        "delta_norm": 7.736628532409668,
+        "matched_dose": 1.934157133102417,
+        "contrast": {
+          "ce": 3.3777806758880615,
+          "energy_share": 0.1968725025653839
+        },
+        "pooled_pca": {
+          "ce": 3.5541915893554688,
+          "energy_share": 0.3661448657512665
+        },
+        "random": {
+          "ce": 3.679149627685547,
+          "energy_share": 0.004446502309292555
+        }
+      }
+    ],
+    "Language": [
+      {
+        "pair": "0a89c83135155ce93d7e174d676c733c9d1eebc8976cd263afd5a2ec6b2aa8e0",
+        "noop_ce": 0.15450908243656158,
+        "delta_norm": 5.702282905578613,
+        "matched_dose": 1.4255707263946533,
+        "contrast": {
+          "ce": 0.19435317814350128,
+          "energy_share": 0.16988959908485413
+        },
+        "pooled_pca": {
+          "ce": 0.2024085968732834,
+          "energy_share": 0.4011399745941162
+        },
+        "random": {
+          "ce": 0.16630607843399048,
+          "energy_share": 0.0038073246832937002
+        }
+      },
+      {
+        "pair": "dc5c0b66a02dc771d692d393f04941cdf94ff8f8d353a27d98ce97ccdde17656",
+        "noop_ce": 0.11422459781169891,
+        "delta_norm": 7.2324066162109375,
+        "matched_dose": 1.8081016540527344,
+        "contrast": {
+          "ce": 0.10462131351232529,
+          "energy_share": 0.022825561463832855
+        },
+        "pooled_pca": {
+          "ce": 0.15244007110595703,
+          "energy_share": 0.08216281235218048
+        },
+        "random": {
+          "ce": 0.1081063449382782,
+          "energy_share": 0.004967296961694956
+        }
+      },
+      {
+        "pair": "054d35609b3243b0bbaf7c42ebe0373595366052440508ef1ac4fb145f2ca355",
+        "noop_ce": 0.04117311164736748,
+        "delta_norm": 8.307940483093262,
+        "matched_dose": 2.0769851207733154,
+        "contrast": {
+          "ce": 0.08579358458518982,
+          "energy_share": 0.1291537582874298
+        },
+        "pooled_pca": {
+          "ce": 0.05076485872268677,
+          "energy_share": 0.2751656472682953
+        },
+        "random": {
+          "ce": 0.039058659225702286,
+          "energy_share": 0.0011648613726720214
+        }
+      },
+      {
+        "pair": "74ae9ce0af10515105d122174075bc620d89d646b206b51d5e2e54c505853ba1",
+        "noop_ce": 1.0632328987121582,
+        "delta_norm": 8.734338760375977,
+        "matched_dose": 2.183584690093994,
+        "contrast": {
+          "ce": 1.2013014554977417,
+          "energy_share": 0.02531888335943222
+        },
+        "pooled_pca": {
+          "ce": 1.1953821182250977,
+          "energy_share": 0.03396417945623398
+        },
+        "random": {
+          "ce": 1.0505142211914062,
+          "energy_share": 0.004562946502119303
+        }
+      }
+    ],
+    "Continent": [
+      {
+        "pair": "aafb633979f4c47129c53e67d734a25467e11a78b277497d4e5c55b017d5938f",
+        "noop_ce": 0.20363126695156097,
+        "delta_norm": 7.346270561218262,
+        "matched_dose": 1.8365676403045654,
+        "contrast": {
+          "ce": 0.8626525402069092,
+          "energy_share": 0.22358691692352295
+        },
+        "pooled_pca": {
+          "ce": 0.41608017683029175,
+          "energy_share": 0.39583274722099304
+        },
+        "random": {
+          "ce": 0.25271284580230713,
+          "energy_share": 0.005417465232312679
+        }
+      },
+      {
+        "pair": "0a954b3469a18777814ce5e78e5ef13eac66fbac76ceaa17a8540f3b17ae7540",
+        "noop_ce": 0.7414196729660034,
+        "delta_norm": 7.051034927368164,
+        "matched_dose": 1.762758731842041,
+        "contrast": {
+          "ce": 0.7947760820388794,
+          "energy_share": 0.08763543516397476
+        },
+        "pooled_pca": {
+          "ce": 1.3207833766937256,
+          "energy_share": 0.34230926632881165
+        },
+        "random": {
+          "ce": 0.8494043946266174,
+          "energy_share": 0.0022577987983822823
+        }
+      },
+      {
+        "pair": "3b12964f475059f4ab7472a2681fd0199250557eee11695a10e55417877f4dfc",
+        "noop_ce": 0.03793353587388992,
+        "delta_norm": 6.550373554229736,
+        "matched_dose": 1.637593388557434,
+        "contrast": {
+          "ce": 0.24721837043762207,
+          "energy_share": 0.1790710687637329
+        },
+        "pooled_pca": {
+          "ce": 0.1443232297897339,
+          "energy_share": 0.3788197934627533
+        },
+        "random": {
+          "ce": 0.044519565999507904,
+          "energy_share": 0.0013433926505967975
+        }
+      },
+      {
+        "pair": "9b0e8b62fed15eee1bbb8213990cb3c33e463353b7dd8e0be235a13f0c39c5dc",
+        "noop_ce": 0.030809804797172546,
+        "delta_norm": 8.77046012878418,
+        "matched_dose": 2.192615032196045,
+        "contrast": {
+          "ce": 0.23274628818035126,
+          "energy_share": 0.24851590394973755
+        },
+        "pooled_pca": {
+          "ce": 0.046141643077135086,
+          "energy_share": 0.41721317172050476
+        },
+        "random": {
+          "ce": 0.048032570630311966,
+          "energy_share": 0.002239830559119582
+        }
+      }
+    ]
+  }
+}
