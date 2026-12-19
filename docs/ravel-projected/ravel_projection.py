@@ -45,12 +45,19 @@ def main():
     p.add_argument('--steps',type=int,default=2,choices=[1,2,4])
     p.add_argument('--cap',type=int,default=2,choices=[1,2,4])
     p.add_argument('--prepare-only',action='store_true')
+    p.add_argument('--cache-donors',action='store_true')
+    p.add_argument('--cache-profile',action='store_true')
     p.add_argument('--training-curve',action='store_true', help='Measure fixed train probe only, never load val/test')
     p.add_argument('--arm', choices=['das','mdas','projected'], help='Replay one arm after a timeout')
     a=p.parse_args()
     if a.toy:
         test_projection()
+        import torch
+        from frozen_ravel_donor import test_key
+        test_key(torch)
         return
+    if a.cache_profile and (not a.training_curve or a.steps!=4 or a.arm or a.cache_donors):
+        p.error('Profile needs four train-only steps and owns arm/cache selection')
     if not all((a.ravel,a.model,a.data,a.out)):
         p.error("ravel/model/data/out required")
     pin='e421fc9e132b3613b1d0020f856d539217fb30ca'
@@ -131,7 +138,8 @@ def main():
         ds=Dataset.from_list([decorate(r) for r in rows])
         return next(iter(get_multitask_dataloader(ds,tokenizer=tokenizer,batch_size=len(rows),
                         prompt_max_length=48,output_max_length=6,cause_tasks=cause_prompts,first_n=3)))
-    def state(arm):
+    from frozen_ravel_donor import FrozenCache
+    def state(arm, use_cache=False):
         seed()
         cfg=get_intervention_config(type(model),'block_output',14,LowRankRotatedSpaceIntervention,
                                     intervention_dimension=8)
@@ -141,6 +149,9 @@ def main():
         layers=[v[0] if isinstance(v,(tuple,list)) else v for v in x.interventions.values()]
         params=[p for v in layers for p in v.rotate_layer.parameters()]
         optim=torch.optim.AdamW(params,lr=1e-4,weight_decay=0)
+        cache=FrozenCache(x,14,torch) if use_cache else None
+        def sha(t):
+            return hashlib.sha256(t.detach().cpu().contiguous().view(torch.uint8).numpy().tobytes()).hexdigest()
         logs=[]
         probe=[]
         def train_probe(n_updates):
@@ -153,13 +164,16 @@ def main():
         start=time.monotonic()
         if a.training_curve:
             train_probe(0)
+        original_batch=None
         for step in range(a.steps):
+            i=[0,0,1,2][step] if a.cache_profile else step
             step_start=time.monotonic()
             # DAS repeats its two cause examples to match examples/steps, not iso exposure.
-            active=cause[2*step:2*step+2]
-            rows=active+active if arm=='das' else active+[nuisance[k][step] for k in other]
-            inputs=batch(rows)
-            f=train_intervention_step(x,inputs,positions,pad_token_id=tokenizer.pad_token_id)
+            active=cause[2*i:2*i+2]
+            rows=active+active if arm=='das' else active+[nuisance[k][i] for k in other]
+            inputs=original_batch if a.cache_profile and step==1 else batch(rows)
+            if a.cache_profile and step==0: original_batch=inputs
+            f=cache.step(inputs,positions,tokenizer.pad_token_id) if cache else train_intervention_step(x,inputs,positions,pad_token_id=tokenizer.pad_token_id)
             y=inputs['labels'][:,:3]
             ce=lambda pred, target: compute_cross_entropy_loss(pred,target,pad_token_id=tokenizer.pad_token_id,next_n_tokens=3)
             if arm=='projected':
@@ -174,9 +188,13 @@ def main():
                 loss,corr=ce(f.logits,y),0.
             assert torch.isfinite(loss)
             loss.backward()
+            if a.cache_profile:
+                trace=dict(logits=sha(f.logits),gradients=[sha(p.grad) for p in params])
             optim.step()
             optim.zero_grad(set_to_none=True)
             rec=dict(loss=float(loss.detach()),correction=corr)
+            if cache: rec['donor_cache']=cache.event
+            if a.cache_profile: rec['trace']={**trace,'parameters':[sha(p) for p in params]}
             if a.training_curve:
                 rec['seconds']=time.monotonic()-step_start
                 norms=[float(p.detach().float().norm()) for p in params]
@@ -209,8 +227,21 @@ def main():
                       for i,(k,r) in enumerate(ordered)]
         return logs,dict(cases=case_metrics,last_generation_batch=metrics)
     results={}
+    if a.cache_profile:
+        for name, mode in [('ordinary',False),('cached',True)]:
+            results[name]=state('projected',mode)
+            with (a.out/f'{name}.json').open('x') as f:
+                json.dump(dict(manifest=manifest,schedule=[0,0,1,2],result=results[name]),f,indent=2)
+            gc.collect()
+        off,on=results['ordinary'],results['cached']
+        assert off[1]['fixed_train_probe']==on[1]['fixed_train_probe']
+        assert [s['donor_cache']['hit'] for s in on[0]]==[False,True,False,False]
+        for r,s in zip(off[0],on[0],strict=True):
+            assert (r['loss'],r['correction'],r['trace'])==(s['loss'],s['correction'],s['trace'])
+        print('Exact real native/cache optimizer trace parity')
+        return
     for arm in ([a.arm] if a.arm else ['das','mdas','projected']):
-        results[arm]=state(arm)
+        results[arm]=state(arm,a.cache_donors)
         with (a.out/f'{arm}.json').open('x') as f:
             json.dump(dict(manifest=manifest,result=results[arm]),f,indent=2,
                       default=lambda x: x.item())
