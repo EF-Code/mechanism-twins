@@ -1,0 +1,178 @@
+"""Original RAVEL Country interchange: bounded three-arm calibration feasibility."""
+import argparse
+import gc
+import hashlib
+import json
+import random
+import re
+import subprocess
+import sys
+from pathlib import Path
+
+def projected_objective(cause, isolation, parameters, torch):
+    """Projection before AdamW, leaving the positive cause component intact."""
+    params = list(parameters)
+    a = torch.autograd.grad(cause, params, retain_graph=True, allow_unused=True)
+    b = torch.autograd.grad(isolation, params, retain_graph=True, allow_unused=True)
+    pairs = [(x.float(), y.float()) for x,y in zip(a,b) if x is not None and y is not None]
+    if not pairs:
+        raise ValueError("No shared gradient parameters")
+    with torch.no_grad():
+        dot = sum(torch.sum(x*y) for x,y in pairs)
+        norm = sum(x.square().sum() for x,y in pairs)
+        correction = (dot / norm.clamp_min(1e-12)).clamp(max=0.)
+    return (1.-correction)*cause + isolation, float(correction)
+
+def test_projection():
+    import torch
+    w=torch.tensor([0.,0.],requires_grad=True)
+    for iso, want, expected_correction in [((-2.,3.),(1.,3.),-2.),((2.,3.),(3.,3.),0.)]:
+        cause=w[0]
+        loss, correction=projected_objective(cause, (w*torch.tensor(iso)).sum(), [w], torch)
+        got,=torch.autograd.grad(loss,[w])
+        torch.testing.assert_close(got,torch.tensor(want))
+        assert correction==expected_correction
+    print("Passed opposing and aligned gradient checks")
+
+def main():
+    p=argparse.ArgumentParser()
+    p.add_argument('--toy',action='store_true')
+    p.add_argument('--ravel',type=Path)
+    p.add_argument('--model',type=Path)
+    p.add_argument('--data',type=Path)
+    p.add_argument('--out',type=Path)
+    p.add_argument('--steps',type=int,default=2,choices=[1,2,4])
+    p.add_argument('--cap',type=int,default=2,choices=[1,2,4])
+    p.add_argument('--prepare-only',action='store_true')
+    a=p.parse_args()
+    if a.toy:
+        test_projection()
+        return
+    if not all((a.ravel,a.model,a.data,a.out)):
+        p.error("ravel/model/data/out required")
+    pin='e421fc9e132b3613b1d0020f856d539217fb30ca'
+    if subprocess.check_output(['git','-C',str(a.ravel),'rev-parse','HEAD'],text=True).strip()!=pin:
+        raise ValueError("Incorrect original RAVEL checkout")
+    sys.path[:0]=[str(a.ravel/'src')]
+    import numpy as np
+    import torch
+    torch.set_num_threads(1)
+    torch.set_num_interop_threads(1)
+    from datasets import Dataset
+    from transformers import AutoTokenizer, AutoModelForCausalLM
+    from utils.dataset_utils import get_multitask_dataloader
+    from utils.metric_utils import compute_metrics,compute_cross_entropy_loss
+
+    def seed():
+        random.seed(585); np.random.seed(585); torch.manual_seed(585)
+    seed()
+    load=lambda stem: json.loads((a.data/f'tinyllama_city_{stem}.json').read_bytes())
+    positions = {k:{'max_input_length':48, 'inv_position':[48+v]}
+                 for k,v in load('prompt_to_entity_position').items()}
+    policy=a.ravel/'data.tgz'
+    import tarfile
+    with tarfile.open(policy) as f:
+        item,=[m for m in f.getmembers() if m.name.endswith('/ravel_city_attribute_to_prompts.json')]
+        prompt_to_attr = {prompt:k for k, prompts in json.load(f.extractfile(item)).items()
+                          for prompt in prompts}
+    raw_train=load('train')
+    def valid(row):
+        return row['label']!=row['inv_label'] and row['split'] in positions and row['source_split'] in positions
+    def decorate(row):
+        return {**row,'label':'0'+row['label'],'inv_label':'0'+row['inv_label']}
+    def key(r):
+        return (r['input'],r['source_input'])
+    def hash_key(r):
+        return hashlib.sha256(json.dumps(key(r),ensure_ascii=False).encode()).hexdigest()
+    def take(xs,n):
+        rows={}
+        for r in xs:
+            if valid(r):
+                rows.setdefault(key(r),r)
+                if len(rows)==n:
+                    return list(rows.values())
+        raise ValueError(f"Not enough eligible unique rows ({len(rows)} < {n})")
+    other = ['Language','Continent']
+    cause=take(raw_train['Country-train'],2*a.steps)
+    nuisance={k:take(raw_train[f'{k}-train'],a.steps) for k in other}
+    cal={}
+    for f in ('context_test','entity_test'):
+        # Public mixed JSON; -test entries are never joined into a dataset or scored.
+        rows=load(f)
+        for attr in ['Country',*other]:
+            candidates=[r for name, group in rows.items() if name.endswith('-val')
+                        and prompt_to_attr.get(name.removesuffix('-val'))==attr for r in group]
+            cal[f'{f}:{attr}']=take(candidates,a.cap)
+    train_keys = {key(r) for r in cause+[r for xs in nuisance.values() for r in xs]}
+    assert not train_keys & {key(r) for items in cal.values() for r in items}
+    a.out.mkdir(parents=True,exist_ok=True)
+    manifest=dict(cause=[hash_key(r) for r in cause],
+        nuisance={k:[hash_key(r) for r in v] for k,v in nuisance.items()},
+        calibration={k:[hash_key(r) for r in v] for k,v in cal.items()},
+        seed=585,rank=8,layer=14,steps=a.steps,cap=a.cap,source=pin)
+    print(json.dumps(manifest,indent=2))
+    if a.prepare_only:
+        return
+    from utils.intervention_utils import get_intervention_config,train_intervention_step,eval_with_interventions
+    from methods.distributed_alignment_search import LowRankRotatedSpaceIntervention
+    import pyvene as pv
+    tokenizer=AutoTokenizer.from_pretrained(a.model,local_files_only=True,padding_side='left')
+    tokenizer.pad_token=tokenizer.eos_token
+    model=AutoModelForCausalLM.from_pretrained(a.model,local_files_only=True,dtype=torch.bfloat16, device_map={'':'cpu'}, low_cpu_mem_usage=True, use_safetensors=True).eval()
+    assert not any(p.is_cuda for p in model.parameters())
+    cause_prompts={r['split'] for r in cause}
+    def batch(rows):
+        ds=Dataset.from_list([decorate(r) for r in rows])
+        return next(iter(get_multitask_dataloader(ds,tokenizer=tokenizer,batch_size=len(rows),
+                        prompt_max_length=48,output_max_length=6,cause_tasks=cause_prompts,first_n=3)))
+    def state(arm):
+        seed()
+        cfg=get_intervention_config(type(model),'block_output',14,LowRankRotatedSpaceIntervention,
+                                    intervention_dimension=8)
+        x=pv.IntervenableModel(cfg,model)
+        x.set_device(model.device)
+        x.disable_model_gradients()
+        layers=[v[0] if isinstance(v,(tuple,list)) else v for v in x.interventions.values()]
+        params=[p for v in layers for p in v.rotate_layer.parameters()]
+        optim=torch.optim.AdamW(params,lr=1e-4,weight_decay=0)
+        logs=[]
+        for step in range(a.steps):
+            # DAS repeats its two cause examples to match examples/steps, not iso exposure.
+            active=cause[2*step:2*step+2]
+            rows=active+active if arm=='das' else active+[nuisance[k][step] for k in other]
+            inputs=batch(rows)
+            f=train_intervention_step(x,inputs,positions,pad_token_id=tokenizer.pad_token_id)
+            y=inputs['labels'][:,:3]
+            ce=lambda pred, target: compute_cross_entropy_loss(pred,target,pad_token_id=tokenizer.pad_token_id,next_n_tokens=3)
+            if arm=='projected':
+                # Preserve MDAS's exact pooled token CE gradient when gradients are aligned.
+                idx=torch.tensor([z in cause_prompts for z in inputs['split']],dtype=torch.bool)
+                assert idx.sum()==2
+                n=(y!=tokenizer.pad_token_id)&(y>=0)
+                w=n[idx].sum()/n.sum()
+                loss,corr=projected_objective(w*ce(f.logits[idx],y[idx]),
+                    (1-w)*ce(f.logits[~idx],y[~idx]),params,torch)
+            else:
+                loss,corr=ce(f.logits,y),0.
+            assert torch.isfinite(loss)
+            loss.backward()
+            optim.step()
+            optim.zero_grad(set_to_none=True)
+            logs.append(dict(loss=float(loss.detach()),correction=corr))
+            del f,inputs
+        print(arm,logs,flush=True)
+        metrics=eval_with_interventions(x,
+            {k:Dataset.from_list([decorate(r) for r in rows]) for k,rows in cal.items()},
+            positions,tokenizer,compute_metrics,max_new_tokens=3,eval_batch_size=a.cap)
+        return logs,metrics
+    results={}
+    for arm in ('das','mdas','projected'):
+        results[arm]=state(arm)
+        with (a.out/f'{arm}.json').open('x') as f:
+            json.dump(dict(manifest=manifest,result=results[arm]),f,indent=2,
+                      default=lambda x: x.item())
+        gc.collect()
+    print("Three-arm calibration feasibility complete; no test metrics or promotion")
+
+if __name__=='__main__':
+    main()
