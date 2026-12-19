@@ -1,0 +1,88 @@
+{
+  "manifest": {
+    "cause": [
+      "1f9fe83a22bb9d23f1e51ec48aa00d3d6a245a7bb714c3cabc968a08481b0e72",
+      "549dae9dc2719d6a8567edf5faf229cfa23fcd3071500964204c302e8c952152",
+      "cd6657db84f5ccd8f11c031363469b264fddebfe966df3a62bc8c1180f19110e",
+      "239bd13927f1670bdc0c4fd96967584a34aaf82d3270aec734dfde3f9e52328f",
+      "f528c88e0f1621adb0b2e7e677450427823e06dd4cd924d20c509c85be488047",
+      "5c7f3bb18fdda383bd0c091ca7d8303abe8bd88b11d35ef946f5f963a69dc293",
+      "6df031c053f3e6cd08c3698eb67ebf579e4ef6a30fabb6363eeac7ced195ead5",
+      "c5b7e690831cdbb0f35fd1615b0e95fe927a8bfb19c643dfae76b1448d6968e8"
+    ],
+    "nuisance": {
+      "Language": [
+        "4f9eb2050213681b309da860fcd7bfda0ab62d2cb8c02dd0572cd42f5054511b",
+        "0c0552961fbd11333ecab03bdcc466d2655c58846dd76a3df2c6a5166499d5f8",
+        "f10d6f12290a1f1b9fce4b364484a6bc68f3eec9a3ee6c9155d3ab43fd49a07f",
+        "854f7de8ba2836eb059473eb185eeff669c0ab3eda9f7baa68f63f5de51050f8"
+      ],
+      "Continent": [
+        "0f520dcb0c5ccfd1770575a7a5b9f0a257e1f6ac6edc7f24da90d054aa343eb3",
+        "ba58579d92196a8df4acea28224dfd5d74c67a30d3f9f6c644cf6c48da574cef",
+        "6975289fe111354e98840b66165d35fd620c381050f7c914a5b069f53af1915b",
+        "52117a4524f8e6d8edd346bf7a52916ef1eb58fa8ffec7fe471ea481fa5fa27c"
+      ]
+    },
+    "calibration": {},
+    "seed": 585,
+    "rank": 8,
+    "layer": 14,
+    "steps": 4,
+    "cap": 1,
+    "source": "e421fc9e132b3613b1d0020f856d539217fb30ca"
+  },
+  "result": [
+    [
+      {
+        "loss": 3.1483027935028076,
+        "correction": -0.009751466102898121,
+        "seconds": 14.724669096999833,
+        "parameter_norms": [
+          2.828439712524414
+        ]
+      },
+      {
+        "loss": 2.495703935623169,
+        "correction": -0.005989879835397005,
+        "seconds": 12.08248823000008,
+        "parameter_norms": [
+          2.8284618854522705
+        ]
+      },
+      {
+        "loss": 2.5399131774902344,
+        "correction": -0.005585937760770321,
+        "seconds": 12.977818928000033,
+        "parameter_norms": [
+          2.828575611114502
+        ]
+      },
+      {
+        "loss": 2.4167380332946777,
+        "correction": -0.007843157276511192,
+        "seconds": 13.942723711000099,
+        "parameter_norms": [
+          2.828625440597534
+        ]
+      }
+    ],
+    {
+      "fixed_train_probe": [
+        {
+          "updates": 0,
+          "cause_train_ce": 8.126408576965332
+        },
+        {
+          "updates": 1,
+          "cause_train_ce": 8.063763618469238
+        },
+        {
+          "updates": 4,
+          "cause_train_ce": 7.949649333953857
+        }
+      ],
+      "wall_seconds": 72.86862776299995
+    }
+  ]
+}
