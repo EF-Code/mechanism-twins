@@ -1,0 +1,96 @@
+{
+  "overlap": {
+    "train/test": {
+      "entities": 0,
+      "templates": 64
+    },
+    "train/val": {
+      "entities": 0,
+      "templates": 64
+    },
+    "val/test": {
+      "entities": 529,
+      "templates": 64
+    }
+  },
+  "public": {
+    "test": {
+      "cases": {
+        "attribute": {
+          "base_raw_catalog_mismatch": 0,
+          "cause_changed": 908,
+          "cause_same": 92,
+          "donor_raw_catalog_mismatch": 0,
+          "isolate": 2000
+        },
+        "wikipedia": {
+          "base_raw_catalog_mismatch": 0,
+          "cause_changed": 901,
+          "cause_same": 99,
+          "donor_raw_catalog_mismatch": 0,
+          "isolate": 2000
+        }
+      },
+      "entities": 529,
+      "query": {
+        "Continent": 203,
+        "Country": 371,
+        "Language": 426
+      },
+      "rows": 1000,
+      "templates": 64
+    },
+    "train": {
+      "cases": {
+        "attribute": {
+          "base_raw_catalog_mismatch": 0,
+          "cause_changed": 90312,
+          "cause_same": 10035,
+          "donor_raw_catalog_mismatch": 0,
+          "isolate": 200694
+        },
+        "wikipedia": {
+          "base_raw_catalog_mismatch": 0,
+          "cause_changed": 90159,
+          "cause_same": 10188,
+          "donor_raw_catalog_mismatch": 0,
+          "isolate": 200694
+        }
+      },
+      "entities": 1567,
+      "query": {
+        "Continent": 28327,
+        "Country": 33553,
+        "Language": 38467
+      },
+      "rows": 100347,
+      "templates": 64
+    },
+    "val": {
+      "cases": {
+        "attribute": {
+          "base_raw_catalog_mismatch": 11,
+          "cause_changed": 14498,
+          "cause_same": 1452,
+          "donor_raw_catalog_mismatch": 32,
+          "isolate": 31900
+        },
+        "wikipedia": {
+          "base_raw_catalog_mismatch": 11,
+          "cause_changed": 14553,
+          "cause_same": 1397,
+          "donor_raw_catalog_mismatch": 14,
+          "isolate": 31900
+        }
+      },
+      "entities": 724,
+      "query": {
+        "Continent": 3346,
+        "Country": 5907,
+        "Language": 6697
+      },
+      "rows": 15950,
+      "templates": 64
+    }
+  }
+}
