@@ -1,0 +1,73 @@
+{
+  "checkpoint": "302a6d396808cc5c803fe10181bee415bce14d275421e948c7bf06ac784f0680",
+  "rows": [
+    {
+      "row": "447ccf292a9a1d7b224b8385e81e4f456ff578a1d4275d6493a41c15c3936745",
+      "noop": {
+        "ce": 9.12388801574707,
+        "first_target_logp": -9.12388801574707,
+        "first_margin": -9.0625,
+        "first_rank": 13,
+        "first_top1": false
+      },
+      "edited": {
+        "ce": 8.464780807495117,
+        "first_target_logp": -8.464780807495117,
+        "first_margin": -8.3125,
+        "first_rank": 12,
+        "first_top1": false
+      }
+    },
+    {
+      "row": "43dac37381299c30cdaef37d54f4488e248c61e96d9dd68a5bbd048cdc2c1de6",
+      "noop": {
+        "ce": 2.9978067874908447,
+        "first_target_logp": -8.81138801574707,
+        "first_margin": -8.75,
+        "first_rank": 10,
+        "first_top1": false
+      },
+      "edited": {
+        "ce": 2.7502171993255615,
+        "first_target_logp": -8.073125839233398,
+        "first_margin": -7.9375,
+        "first_rank": 9,
+        "first_top1": false
+      }
+    },
+    {
+      "row": "010b19a7b0c602986665f71254f7a252bf575758d7f82c466b51d5da8b5e7811",
+      "noop": {
+        "ce": 5.651697635650635,
+        "first_target_logp": -11.24888801574707,
+        "first_margin": -11.1875,
+        "first_rank": 46,
+        "first_top1": false
+      },
+      "edited": {
+        "ce": 5.170076370239258,
+        "first_target_logp": -10.299097061157227,
+        "first_margin": -10.0625,
+        "first_rank": 42,
+        "first_top1": false
+      }
+    },
+    {
+      "row": "08a07653beaaa9a27e848da5a1f3e77cc7a254c5df7f9fd24ebc7015aaa1f178",
+      "noop": {
+        "ce": 4.758235454559326,
+        "first_target_logp": -14.21763801574707,
+        "first_margin": -14.15625,
+        "first_rank": 201,
+        "first_top1": false
+      },
+      "edited": {
+        "ce": 4.32474946975708,
+        "first_target_logp": -12.930379867553711,
+        "first_margin": -12.71875,
+        "first_rank": 136,
+        "first_top1": false
+      }
+    }
+  ]
+}
