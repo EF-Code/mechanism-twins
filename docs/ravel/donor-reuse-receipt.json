@@ -1,0 +1,801 @@
+{
+  "batch_key": "ordered rows of exact padded source IDs, masks, logical position IDs and physical layer-14 hook",
+  "epochs": 3,
+  "model_scope": "frozen pinned TinyLlama layer-14 BF16; no weights loaded, no numerics claimed for repacking",
+  "runs": {
+    "das-128:585": {
+      "batch_size": 4,
+      "cause_quota": 128,
+      "each_iso_quota": 0,
+      "epochs": [
+        {
+          "all_rows_available_before_batch": 0,
+          "batches": 32,
+          "ordered_batch_lru8_hits": 0,
+          "ordered_batch_unlimited_hits": 0,
+          "row_hits_available_before_batch": 18,
+          "row_lru_8b_hits_including_inbatch_duplicates": 4,
+          "row_unlimited_hits_including_inbatch_duplicates": 18,
+          "rows": 128
+        },
+        {
+          "all_rows_available_before_batch": 32,
+          "batches": 32,
+          "ordered_batch_lru8_hits": 0,
+          "ordered_batch_unlimited_hits": 0,
+          "row_hits_available_before_batch": 128,
+          "row_lru_8b_hits_including_inbatch_duplicates": 12,
+          "row_unlimited_hits_including_inbatch_duplicates": 128,
+          "rows": 128
+        },
+        {
+          "all_rows_available_before_batch": 32,
+          "batches": 32,
+          "ordered_batch_lru8_hits": 0,
+          "ordered_batch_unlimited_hits": 0,
+          "row_hits_available_before_batch": 128,
+          "row_lru_8b_hits_including_inbatch_duplicates": 14,
+          "row_unlimited_hits_including_inbatch_duplicates": 128,
+          "rows": 128
+        }
+      ],
+      "exact_donors_seen": 110,
+      "padded_source_signatures_with_multiple_hooks": 0,
+      "raw_texts_with_multiple_hooks": 0,
+      "rows_sampled": 128,
+      "unique_exact_donors": 110,
+      "unique_padded_source_without_hook": 110,
+      "unique_source_texts": 110
+    },
+    "das-128:586": {
+      "batch_size": 4,
+      "cause_quota": 128,
+      "each_iso_quota": 0,
+      "epochs": [
+        {
+          "all_rows_available_before_batch": 0,
+          "batches": 32,
+          "ordered_batch_lru8_hits": 0,
+          "ordered_batch_unlimited_hits": 0,
+          "row_hits_available_before_batch": 15,
+          "row_lru_8b_hits_including_inbatch_duplicates": 8,
+          "row_unlimited_hits_including_inbatch_duplicates": 15,
+          "rows": 128
+        },
+        {
+          "all_rows_available_before_batch": 32,
+          "batches": 32,
+          "ordered_batch_lru8_hits": 0,
+          "ordered_batch_unlimited_hits": 0,
+          "row_hits_available_before_batch": 128,
+          "row_lru_8b_hits_including_inbatch_duplicates": 10,
+          "row_unlimited_hits_including_inbatch_duplicates": 128,
+          "rows": 128
+        },
+        {
+          "all_rows_available_before_batch": 32,
+          "batches": 32,
+          "ordered_batch_lru8_hits": 0,
+          "ordered_batch_unlimited_hits": 0,
+          "row_hits_available_before_batch": 128,
+          "row_lru_8b_hits_including_inbatch_duplicates": 11,
+          "row_unlimited_hits_including_inbatch_duplicates": 128,
+          "rows": 128
+        }
+      ],
+      "exact_donors_seen": 113,
+      "padded_source_signatures_with_multiple_hooks": 0,
+      "raw_texts_with_multiple_hooks": 0,
+      "rows_sampled": 128,
+      "unique_exact_donors": 113,
+      "unique_padded_source_without_hook": 113,
+      "unique_source_texts": 113
+    },
+    "das-128:587": {
+      "batch_size": 4,
+      "cause_quota": 128,
+      "each_iso_quota": 0,
+      "epochs": [
+        {
+          "all_rows_available_before_batch": 0,
+          "batches": 32,
+          "ordered_batch_lru8_hits": 0,
+          "ordered_batch_unlimited_hits": 0,
+          "row_hits_available_before_batch": 18,
+          "row_lru_8b_hits_including_inbatch_duplicates": 6,
+          "row_unlimited_hits_including_inbatch_duplicates": 18,
+          "rows": 128
+        },
+        {
+          "all_rows_available_before_batch": 32,
+          "batches": 32,
+          "ordered_batch_lru8_hits": 0,
+          "ordered_batch_unlimited_hits": 0,
+          "row_hits_available_before_batch": 128,
+          "row_lru_8b_hits_including_inbatch_duplicates": 15,
+          "row_unlimited_hits_including_inbatch_duplicates": 128,
+          "rows": 128
+        },
+        {
+          "all_rows_available_before_batch": 32,
+          "batches": 32,
+          "ordered_batch_lru8_hits": 0,
+          "ordered_batch_unlimited_hits": 0,
+          "row_hits_available_before_batch": 128,
+          "row_lru_8b_hits_including_inbatch_duplicates": 19,
+          "row_unlimited_hits_including_inbatch_duplicates": 128,
+          "rows": 128
+        }
+      ],
+      "exact_donors_seen": 110,
+      "padded_source_signatures_with_multiple_hooks": 0,
+      "raw_texts_with_multiple_hooks": 0,
+      "rows_sampled": 128,
+      "unique_exact_donors": 110,
+      "unique_padded_source_without_hook": 110,
+      "unique_source_texts": 110
+    },
+    "das-512:585": {
+      "batch_size": 16,
+      "cause_quota": 512,
+      "each_iso_quota": 0,
+      "epochs": [
+        {
+          "all_rows_available_before_batch": 0,
+          "batches": 32,
+          "ordered_batch_lru8_hits": 0,
+          "ordered_batch_unlimited_hits": 0,
+          "row_hits_available_before_batch": 169,
+          "row_lru_8b_hits_including_inbatch_duplicates": 103,
+          "row_unlimited_hits_including_inbatch_duplicates": 173,
+          "rows": 512
+        },
+        {
+          "all_rows_available_before_batch": 32,
+          "batches": 32,
+          "ordered_batch_lru8_hits": 0,
+          "ordered_batch_unlimited_hits": 0,
+          "row_hits_available_before_batch": 512,
+          "row_lru_8b_hits_including_inbatch_duplicates": 125,
+          "row_unlimited_hits_including_inbatch_duplicates": 512,
+          "rows": 512
+        },
+        {
+          "all_rows_available_before_batch": 32,
+          "batches": 32,
+          "ordered_batch_lru8_hits": 0,
+          "ordered_batch_unlimited_hits": 0,
+          "row_hits_available_before_batch": 512,
+          "row_lru_8b_hits_including_inbatch_duplicates": 140,
+          "row_unlimited_hits_including_inbatch_duplicates": 512,
+          "rows": 512
+        }
+      ],
+      "exact_donors_seen": 339,
+      "padded_source_signatures_with_multiple_hooks": 0,
+      "raw_texts_with_multiple_hooks": 0,
+      "rows_sampled": 512,
+      "unique_exact_donors": 339,
+      "unique_padded_source_without_hook": 339,
+      "unique_source_texts": 339
+    },
+    "das-512:586": {
+      "batch_size": 16,
+      "cause_quota": 512,
+      "each_iso_quota": 0,
+      "epochs": [
+        {
+          "all_rows_available_before_batch": 0,
+          "batches": 32,
+          "ordered_batch_lru8_hits": 0,
+          "ordered_batch_unlimited_hits": 0,
+          "row_hits_available_before_batch": 170,
+          "row_lru_8b_hits_including_inbatch_duplicates": 103,
+          "row_unlimited_hits_including_inbatch_duplicates": 175,
+          "rows": 512
+        },
+        {
+          "all_rows_available_before_batch": 32,
+          "batches": 32,
+          "ordered_batch_lru8_hits": 0,
+          "ordered_batch_unlimited_hits": 0,
+          "row_hits_available_before_batch": 512,
+          "row_lru_8b_hits_including_inbatch_duplicates": 147,
+          "row_unlimited_hits_including_inbatch_duplicates": 512,
+          "rows": 512
+        },
+        {
+          "all_rows_available_before_batch": 32,
+          "batches": 32,
+          "ordered_batch_lru8_hits": 0,
+          "ordered_batch_unlimited_hits": 0,
+          "row_hits_available_before_batch": 512,
+          "row_lru_8b_hits_including_inbatch_duplicates": 140,
+          "row_unlimited_hits_including_inbatch_duplicates": 512,
+          "rows": 512
+        }
+      ],
+      "exact_donors_seen": 337,
+      "padded_source_signatures_with_multiple_hooks": 0,
+      "raw_texts_with_multiple_hooks": 0,
+      "rows_sampled": 512,
+      "unique_exact_donors": 337,
+      "unique_padded_source_without_hook": 337,
+      "unique_source_texts": 337
+    },
+    "das-512:587": {
+      "batch_size": 16,
+      "cause_quota": 512,
+      "each_iso_quota": 0,
+      "epochs": [
+        {
+          "all_rows_available_before_batch": 0,
+          "batches": 32,
+          "ordered_batch_lru8_hits": 0,
+          "ordered_batch_unlimited_hits": 0,
+          "row_hits_available_before_batch": 170,
+          "row_lru_8b_hits_including_inbatch_duplicates": 99,
+          "row_unlimited_hits_including_inbatch_duplicates": 173,
+          "rows": 512
+        },
+        {
+          "all_rows_available_before_batch": 32,
+          "batches": 32,
+          "ordered_batch_lru8_hits": 0,
+          "ordered_batch_unlimited_hits": 0,
+          "row_hits_available_before_batch": 512,
+          "row_lru_8b_hits_including_inbatch_duplicates": 132,
+          "row_unlimited_hits_including_inbatch_duplicates": 512,
+          "rows": 512
+        },
+        {
+          "all_rows_available_before_batch": 32,
+          "batches": 32,
+          "ordered_batch_lru8_hits": 0,
+          "ordered_batch_unlimited_hits": 0,
+          "row_hits_available_before_batch": 512,
+          "row_lru_8b_hits_including_inbatch_duplicates": 139,
+          "row_unlimited_hits_including_inbatch_duplicates": 512,
+          "rows": 512
+        }
+      ],
+      "exact_donors_seen": 339,
+      "padded_source_signatures_with_multiple_hooks": 0,
+      "raw_texts_with_multiple_hooks": 0,
+      "rows_sampled": 512,
+      "unique_exact_donors": 339,
+      "unique_padded_source_without_hook": 339,
+      "unique_source_texts": 339
+    },
+    "mdas-2000-400:585": {
+      "batch_size": 16,
+      "cause_quota": 2000,
+      "each_iso_quota": 400,
+      "epochs": [
+        {
+          "all_rows_available_before_batch": 2,
+          "batches": 250,
+          "ordered_batch_lru8_hits": 0,
+          "ordered_batch_unlimited_hits": 0,
+          "row_hits_available_before_batch": 2405,
+          "row_lru_8b_hits_including_inbatch_duplicates": 373,
+          "row_unlimited_hits_including_inbatch_duplicates": 2406,
+          "rows": 4000
+        },
+        {
+          "all_rows_available_before_batch": 250,
+          "batches": 250,
+          "ordered_batch_lru8_hits": 0,
+          "ordered_batch_unlimited_hits": 0,
+          "row_hits_available_before_batch": 4000,
+          "row_lru_8b_hits_including_inbatch_duplicates": 389,
+          "row_unlimited_hits_including_inbatch_duplicates": 4000,
+          "rows": 4000
+        },
+        {
+          "all_rows_available_before_batch": 250,
+          "batches": 250,
+          "ordered_batch_lru8_hits": 0,
+          "ordered_batch_unlimited_hits": 0,
+          "row_hits_available_before_batch": 4000,
+          "row_lru_8b_hits_including_inbatch_duplicates": 368,
+          "row_unlimited_hits_including_inbatch_duplicates": 4000,
+          "rows": 4000
+        }
+      ],
+      "exact_donors_seen": 1594,
+      "padded_source_signatures_with_multiple_hooks": 0,
+      "raw_texts_with_multiple_hooks": 0,
+      "rows_sampled": 4000,
+      "unique_exact_donors": 1594,
+      "unique_padded_source_without_hook": 1594,
+      "unique_source_texts": 1594
+    },
+    "mdas-2000-400:586": {
+      "batch_size": 16,
+      "cause_quota": 2000,
+      "each_iso_quota": 400,
+      "epochs": [
+        {
+          "all_rows_available_before_batch": 5,
+          "batches": 250,
+          "ordered_batch_lru8_hits": 0,
+          "ordered_batch_unlimited_hits": 0,
+          "row_hits_available_before_batch": 2389,
+          "row_lru_8b_hits_including_inbatch_duplicates": 420,
+          "row_unlimited_hits_including_inbatch_duplicates": 2393,
+          "rows": 4000
+        },
+        {
+          "all_rows_available_before_batch": 250,
+          "batches": 250,
+          "ordered_batch_lru8_hits": 0,
+          "ordered_batch_unlimited_hits": 0,
+          "row_hits_available_before_batch": 4000,
+          "row_lru_8b_hits_including_inbatch_duplicates": 432,
+          "row_unlimited_hits_including_inbatch_duplicates": 4000,
+          "rows": 4000
+        },
+        {
+          "all_rows_available_before_batch": 250,
+          "batches": 250,
+          "ordered_batch_lru8_hits": 0,
+          "ordered_batch_unlimited_hits": 0,
+          "row_hits_available_before_batch": 4000,
+          "row_lru_8b_hits_including_inbatch_duplicates": 405,
+          "row_unlimited_hits_including_inbatch_duplicates": 4000,
+          "rows": 4000
+        }
+      ],
+      "exact_donors_seen": 1607,
+      "padded_source_signatures_with_multiple_hooks": 0,
+      "raw_texts_with_multiple_hooks": 0,
+      "rows_sampled": 4000,
+      "unique_exact_donors": 1607,
+      "unique_padded_source_without_hook": 1607,
+      "unique_source_texts": 1607
+    },
+    "mdas-2000-400:587": {
+      "batch_size": 16,
+      "cause_quota": 2000,
+      "each_iso_quota": 400,
+      "epochs": [
+        {
+          "all_rows_available_before_batch": 1,
+          "batches": 250,
+          "ordered_batch_lru8_hits": 0,
+          "ordered_batch_unlimited_hits": 0,
+          "row_hits_available_before_batch": 2381,
+          "row_lru_8b_hits_including_inbatch_duplicates": 413,
+          "row_unlimited_hits_including_inbatch_duplicates": 2391,
+          "rows": 4000
+        },
+        {
+          "all_rows_available_before_batch": 250,
+          "batches": 250,
+          "ordered_batch_lru8_hits": 0,
+          "ordered_batch_unlimited_hits": 0,
+          "row_hits_available_before_batch": 4000,
+          "row_lru_8b_hits_including_inbatch_duplicates": 428,
+          "row_unlimited_hits_including_inbatch_duplicates": 4000,
+          "rows": 4000
+        },
+        {
+          "all_rows_available_before_batch": 250,
+          "batches": 250,
+          "ordered_batch_lru8_hits": 0,
+          "ordered_batch_unlimited_hits": 0,
+          "row_hits_available_before_batch": 4000,
+          "row_lru_8b_hits_including_inbatch_duplicates": 378,
+          "row_unlimited_hits_including_inbatch_duplicates": 4000,
+          "rows": 4000
+        }
+      ],
+      "exact_donors_seen": 1609,
+      "padded_source_signatures_with_multiple_hooks": 0,
+      "raw_texts_with_multiple_hooks": 0,
+      "rows_sampled": 4000,
+      "unique_exact_donors": 1609,
+      "unique_padded_source_without_hook": 1609,
+      "unique_source_texts": 1609
+    },
+    "mdas-512-128:585": {
+      "batch_size": 16,
+      "cause_quota": 512,
+      "each_iso_quota": 128,
+      "epochs": [
+        {
+          "all_rows_available_before_batch": 0,
+          "batches": 72,
+          "ordered_batch_lru8_hits": 0,
+          "ordered_batch_unlimited_hits": 0,
+          "row_hits_available_before_batch": 325,
+          "row_lru_8b_hits_including_inbatch_duplicates": 93,
+          "row_unlimited_hits_including_inbatch_duplicates": 330,
+          "rows": 1152
+        },
+        {
+          "all_rows_available_before_batch": 72,
+          "batches": 72,
+          "ordered_batch_lru8_hits": 0,
+          "ordered_batch_unlimited_hits": 0,
+          "row_hits_available_before_batch": 1152,
+          "row_lru_8b_hits_including_inbatch_duplicates": 108,
+          "row_unlimited_hits_including_inbatch_duplicates": 1152,
+          "rows": 1152
+        },
+        {
+          "all_rows_available_before_batch": 72,
+          "batches": 72,
+          "ordered_batch_lru8_hits": 0,
+          "ordered_batch_unlimited_hits": 0,
+          "row_hits_available_before_batch": 1152,
+          "row_lru_8b_hits_including_inbatch_duplicates": 103,
+          "row_unlimited_hits_including_inbatch_duplicates": 1152,
+          "rows": 1152
+        }
+      ],
+      "exact_donors_seen": 822,
+      "padded_source_signatures_with_multiple_hooks": 0,
+      "raw_texts_with_multiple_hooks": 0,
+      "rows_sampled": 1152,
+      "unique_exact_donors": 822,
+      "unique_padded_source_without_hook": 822,
+      "unique_source_texts": 822
+    },
+    "mdas-512-128:586": {
+      "batch_size": 16,
+      "cause_quota": 512,
+      "each_iso_quota": 128,
+      "epochs": [
+        {
+          "all_rows_available_before_batch": 0,
+          "batches": 72,
+          "ordered_batch_lru8_hits": 0,
+          "ordered_batch_unlimited_hits": 0,
+          "row_hits_available_before_batch": 350,
+          "row_lru_8b_hits_including_inbatch_duplicates": 124,
+          "row_unlimited_hits_including_inbatch_duplicates": 353,
+          "rows": 1152
+        },
+        {
+          "all_rows_available_before_batch": 72,
+          "batches": 72,
+          "ordered_batch_lru8_hits": 0,
+          "ordered_batch_unlimited_hits": 0,
+          "row_hits_available_before_batch": 1152,
+          "row_lru_8b_hits_including_inbatch_duplicates": 136,
+          "row_unlimited_hits_including_inbatch_duplicates": 1152,
+          "rows": 1152
+        },
+        {
+          "all_rows_available_before_batch": 72,
+          "batches": 72,
+          "ordered_batch_lru8_hits": 0,
+          "ordered_batch_unlimited_hits": 0,
+          "row_hits_available_before_batch": 1152,
+          "row_lru_8b_hits_including_inbatch_duplicates": 120,
+          "row_unlimited_hits_including_inbatch_duplicates": 1152,
+          "rows": 1152
+        }
+      ],
+      "exact_donors_seen": 799,
+      "padded_source_signatures_with_multiple_hooks": 0,
+      "raw_texts_with_multiple_hooks": 0,
+      "rows_sampled": 1152,
+      "unique_exact_donors": 799,
+      "unique_padded_source_without_hook": 799,
+      "unique_source_texts": 799
+    },
+    "mdas-512-128:587": {
+      "batch_size": 16,
+      "cause_quota": 512,
+      "each_iso_quota": 128,
+      "epochs": [
+        {
+          "all_rows_available_before_batch": 0,
+          "batches": 72,
+          "ordered_batch_lru8_hits": 0,
+          "ordered_batch_unlimited_hits": 0,
+          "row_hits_available_before_batch": 340,
+          "row_lru_8b_hits_including_inbatch_duplicates": 100,
+          "row_unlimited_hits_including_inbatch_duplicates": 342,
+          "rows": 1152
+        },
+        {
+          "all_rows_available_before_batch": 72,
+          "batches": 72,
+          "ordered_batch_lru8_hits": 0,
+          "ordered_batch_unlimited_hits": 0,
+          "row_hits_available_before_batch": 1152,
+          "row_lru_8b_hits_including_inbatch_duplicates": 117,
+          "row_unlimited_hits_including_inbatch_duplicates": 1152,
+          "rows": 1152
+        },
+        {
+          "all_rows_available_before_batch": 72,
+          "batches": 72,
+          "ordered_batch_lru8_hits": 0,
+          "ordered_batch_unlimited_hits": 0,
+          "row_hits_available_before_batch": 1152,
+          "row_lru_8b_hits_including_inbatch_duplicates": 115,
+          "row_unlimited_hits_including_inbatch_duplicates": 1152,
+          "rows": 1152
+        }
+      ],
+      "exact_donors_seen": 810,
+      "padded_source_signatures_with_multiple_hooks": 0,
+      "raw_texts_with_multiple_hooks": 0,
+      "rows_sampled": 1152,
+      "unique_exact_donors": 810,
+      "unique_padded_source_without_hook": 810,
+      "unique_source_texts": 810
+    },
+    "mdas-64-16:585": {
+      "batch_size": 4,
+      "cause_quota": 64,
+      "each_iso_quota": 16,
+      "epochs": [
+        {
+          "all_rows_available_before_batch": 0,
+          "batches": 36,
+          "ordered_batch_lru8_hits": 0,
+          "ordered_batch_unlimited_hits": 0,
+          "row_hits_available_before_batch": 8,
+          "row_lru_8b_hits_including_inbatch_duplicates": 1,
+          "row_unlimited_hits_including_inbatch_duplicates": 8,
+          "rows": 144
+        },
+        {
+          "all_rows_available_before_batch": 36,
+          "batches": 36,
+          "ordered_batch_lru8_hits": 0,
+          "ordered_batch_unlimited_hits": 0,
+          "row_hits_available_before_batch": 144,
+          "row_lru_8b_hits_including_inbatch_duplicates": 7,
+          "row_unlimited_hits_including_inbatch_duplicates": 144,
+          "rows": 144
+        },
+        {
+          "all_rows_available_before_batch": 36,
+          "batches": 36,
+          "ordered_batch_lru8_hits": 0,
+          "ordered_batch_unlimited_hits": 0,
+          "row_hits_available_before_batch": 144,
+          "row_lru_8b_hits_including_inbatch_duplicates": 3,
+          "row_unlimited_hits_including_inbatch_duplicates": 144,
+          "rows": 144
+        }
+      ],
+      "exact_donors_seen": 136,
+      "padded_source_signatures_with_multiple_hooks": 0,
+      "raw_texts_with_multiple_hooks": 0,
+      "rows_sampled": 144,
+      "unique_exact_donors": 136,
+      "unique_padded_source_without_hook": 136,
+      "unique_source_texts": 136
+    },
+    "mdas-64-16:586": {
+      "batch_size": 4,
+      "cause_quota": 64,
+      "each_iso_quota": 16,
+      "epochs": [
+        {
+          "all_rows_available_before_batch": 0,
+          "batches": 36,
+          "ordered_batch_lru8_hits": 0,
+          "ordered_batch_unlimited_hits": 0,
+          "row_hits_available_before_batch": 9,
+          "row_lru_8b_hits_including_inbatch_duplicates": 5,
+          "row_unlimited_hits_including_inbatch_duplicates": 9,
+          "rows": 144
+        },
+        {
+          "all_rows_available_before_batch": 36,
+          "batches": 36,
+          "ordered_batch_lru8_hits": 0,
+          "ordered_batch_unlimited_hits": 0,
+          "row_hits_available_before_batch": 144,
+          "row_lru_8b_hits_including_inbatch_duplicates": 10,
+          "row_unlimited_hits_including_inbatch_duplicates": 144,
+          "rows": 144
+        },
+        {
+          "all_rows_available_before_batch": 36,
+          "batches": 36,
+          "ordered_batch_lru8_hits": 0,
+          "ordered_batch_unlimited_hits": 0,
+          "row_hits_available_before_batch": 144,
+          "row_lru_8b_hits_including_inbatch_duplicates": 7,
+          "row_unlimited_hits_including_inbatch_duplicates": 144,
+          "rows": 144
+        }
+      ],
+      "exact_donors_seen": 135,
+      "padded_source_signatures_with_multiple_hooks": 0,
+      "raw_texts_with_multiple_hooks": 0,
+      "rows_sampled": 144,
+      "unique_exact_donors": 135,
+      "unique_padded_source_without_hook": 135,
+      "unique_source_texts": 135
+    },
+    "mdas-64-16:587": {
+      "batch_size": 4,
+      "cause_quota": 64,
+      "each_iso_quota": 16,
+      "epochs": [
+        {
+          "all_rows_available_before_batch": 0,
+          "batches": 36,
+          "ordered_batch_lru8_hits": 0,
+          "ordered_batch_unlimited_hits": 0,
+          "row_hits_available_before_batch": 5,
+          "row_lru_8b_hits_including_inbatch_duplicates": 4,
+          "row_unlimited_hits_including_inbatch_duplicates": 5,
+          "rows": 144
+        },
+        {
+          "all_rows_available_before_batch": 36,
+          "batches": 36,
+          "ordered_batch_lru8_hits": 0,
+          "ordered_batch_unlimited_hits": 0,
+          "row_hits_available_before_batch": 144,
+          "row_lru_8b_hits_including_inbatch_duplicates": 6,
+          "row_unlimited_hits_including_inbatch_duplicates": 144,
+          "rows": 144
+        },
+        {
+          "all_rows_available_before_batch": 36,
+          "batches": 36,
+          "ordered_batch_lru8_hits": 0,
+          "ordered_batch_unlimited_hits": 0,
+          "row_hits_available_before_batch": 144,
+          "row_lru_8b_hits_including_inbatch_duplicates": 6,
+          "row_unlimited_hits_including_inbatch_duplicates": 144,
+          "rows": 144
+        }
+      ],
+      "exact_donors_seen": 139,
+      "padded_source_signatures_with_multiple_hooks": 0,
+      "raw_texts_with_multiple_hooks": 0,
+      "rows_sampled": 144,
+      "unique_exact_donors": 139,
+      "unique_padded_source_without_hook": 139,
+      "unique_source_texts": 139
+    },
+    "mdas-official:585": {
+      "batch_size": 16,
+      "cause_quota": 20000,
+      "each_iso_quota": 4000,
+      "epochs": [
+        {
+          "all_rows_available_before_batch": 1601,
+          "batches": 2441,
+          "ordered_batch_lru8_hits": 0,
+          "ordered_batch_unlimited_hits": 0,
+          "row_hits_available_before_batch": 36461,
+          "row_lru_8b_hits_including_inbatch_duplicates": 3749,
+          "row_unlimited_hits_including_inbatch_duplicates": 36470,
+          "rows": 39056
+        },
+        {
+          "all_rows_available_before_batch": 2441,
+          "batches": 2441,
+          "ordered_batch_lru8_hits": 0,
+          "ordered_batch_unlimited_hits": 0,
+          "row_hits_available_before_batch": 39056,
+          "row_lru_8b_hits_including_inbatch_duplicates": 3913,
+          "row_unlimited_hits_including_inbatch_duplicates": 39056,
+          "rows": 39056
+        },
+        {
+          "all_rows_available_before_batch": 2441,
+          "batches": 2441,
+          "ordered_batch_lru8_hits": 0,
+          "ordered_batch_unlimited_hits": 0,
+          "row_hits_available_before_batch": 39056,
+          "row_lru_8b_hits_including_inbatch_duplicates": 4033,
+          "row_unlimited_hits_including_inbatch_duplicates": 39056,
+          "rows": 39056
+        }
+      ],
+      "exact_donors_seen": 2586,
+      "padded_source_signatures_with_multiple_hooks": 0,
+      "raw_texts_with_multiple_hooks": 0,
+      "rows_sampled": 39056,
+      "unique_exact_donors": 2586,
+      "unique_padded_source_without_hook": 2586,
+      "unique_source_texts": 2586
+    },
+    "mdas-official:586": {
+      "batch_size": 16,
+      "cause_quota": 20000,
+      "each_iso_quota": 4000,
+      "epochs": [
+        {
+          "all_rows_available_before_batch": 1600,
+          "batches": 2441,
+          "ordered_batch_lru8_hits": 0,
+          "ordered_batch_unlimited_hits": 0,
+          "row_hits_available_before_batch": 36462,
+          "row_lru_8b_hits_including_inbatch_duplicates": 3913,
+          "row_unlimited_hits_including_inbatch_duplicates": 36473,
+          "rows": 39056
+        },
+        {
+          "all_rows_available_before_batch": 2441,
+          "batches": 2441,
+          "ordered_batch_lru8_hits": 0,
+          "ordered_batch_unlimited_hits": 0,
+          "row_hits_available_before_batch": 39056,
+          "row_lru_8b_hits_including_inbatch_duplicates": 3893,
+          "row_unlimited_hits_including_inbatch_duplicates": 39056,
+          "rows": 39056
+        },
+        {
+          "all_rows_available_before_batch": 2441,
+          "batches": 2441,
+          "ordered_batch_lru8_hits": 0,
+          "ordered_batch_unlimited_hits": 0,
+          "row_hits_available_before_batch": 39056,
+          "row_lru_8b_hits_including_inbatch_duplicates": 3869,
+          "row_unlimited_hits_including_inbatch_duplicates": 39056,
+          "rows": 39056
+        }
+      ],
+      "exact_donors_seen": 2583,
+      "padded_source_signatures_with_multiple_hooks": 0,
+      "raw_texts_with_multiple_hooks": 0,
+      "rows_sampled": 39056,
+      "unique_exact_donors": 2583,
+      "unique_padded_source_without_hook": 2583,
+      "unique_source_texts": 2583
+    },
+    "mdas-official:587": {
+      "batch_size": 16,
+      "cause_quota": 20000,
+      "each_iso_quota": 4000,
+      "epochs": [
+        {
+          "all_rows_available_before_batch": 1592,
+          "batches": 2441,
+          "ordered_batch_lru8_hits": 0,
+          "ordered_batch_unlimited_hits": 0,
+          "row_hits_available_before_batch": 36458,
+          "row_lru_8b_hits_including_inbatch_duplicates": 3892,
+          "row_unlimited_hits_including_inbatch_duplicates": 36466,
+          "rows": 39056
+        },
+        {
+          "all_rows_available_before_batch": 2441,
+          "batches": 2441,
+          "ordered_batch_lru8_hits": 0,
+          "ordered_batch_unlimited_hits": 0,
+          "row_hits_available_before_batch": 39056,
+          "row_lru_8b_hits_including_inbatch_duplicates": 3921,
+          "row_unlimited_hits_including_inbatch_duplicates": 39056,
+          "rows": 39056
+        },
+        {
+          "all_rows_available_before_batch": 2441,
+          "batches": 2441,
+          "ordered_batch_lru8_hits": 0,
+          "ordered_batch_unlimited_hits": 0,
+          "row_hits_available_before_batch": 39056,
+          "row_lru_8b_hits_including_inbatch_duplicates": 3785,
+          "row_unlimited_hits_including_inbatch_duplicates": 39056,
+          "rows": 39056
+        }
+      ],
+      "exact_donors_seen": 2590,
+      "padded_source_signatures_with_multiple_hooks": 0,
+      "raw_texts_with_multiple_hooks": 0,
+      "rows_sampled": 39056,
+      "unique_exact_donors": 2590,
+      "unique_padded_source_without_hook": 2590,
+      "unique_source_texts": 2590
+    }
+  },
+  "scope": "official original TinyLlama RAVEL public train only, seeded sampler-policy replay (not training-job trace)",
+  "torch": "2.9.1+cpu"
+}
