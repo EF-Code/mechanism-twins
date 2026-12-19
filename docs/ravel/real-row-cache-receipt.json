@@ -1,0 +1,110 @@
+{
+  "address_space_limit_kib": 6900000,
+  "batch_size": 4,
+  "capture_two_batches_seconds": 4.891569488999949,
+  "cases": {
+    "duplicate": {
+      "base_order": [
+        2,
+        1,
+        6,
+        0
+      ],
+      "base_positions": [
+        42,
+        42,
+        41,
+        41
+      ],
+      "base_row_hashes": [
+        "549dae9dc2719d6a8567edf5faf229cfa23fcd3071500964204c302e8c952152",
+        "4f9eb2050213681b309da860fcd7bfda0ab62d2cb8c02dd0572cd42f5054511b",
+        "ba58579d92196a8df4acea28224dfd5d74c67a30d3f9f6c644cf6c48da574cef",
+        "0f520dcb0c5ccfd1770575a7a5b9f0a257e1f6ac6edc7f24da90d054aa343eb3"
+      ],
+      "captured_donor_delta": 0.0,
+      "donor_order": [
+        6,
+        1,
+        6,
+        0
+      ],
+      "donor_row_hashes": [
+        "ba58579d92196a8df4acea28224dfd5d74c67a30d3f9f6c644cf6c48da574cef",
+        "4f9eb2050213681b309da860fcd7bfda0ab62d2cb8c02dd0572cd42f5054511b",
+        "ba58579d92196a8df4acea28224dfd5d74c67a30d3f9f6c644cf6c48da574cef",
+        "0f520dcb0c5ccfd1770575a7a5b9f0a257e1f6ac6edc7f24da90d054aa343eb3"
+      ],
+      "fresh_batch_gradient_delta": 0.0,
+      "fresh_batch_logit_delta": 0.0,
+      "fresh_batch_loss_delta": 0.0,
+      "row_cache_gradient_delta": 0.0,
+      "row_cache_logit_delta": 0.0,
+      "row_cache_loss_delta": 0.0,
+      "source_positions": [
+        41,
+        42,
+        41,
+        45
+      ]
+    },
+    "mixed": {
+      "base_order": [
+        7,
+        0,
+        4,
+        2
+      ],
+      "base_positions": [
+        42,
+        41,
+        42,
+        42
+      ],
+      "base_row_hashes": [
+        "cd6657db84f5ccd8f11c031363469b264fddebfe966df3a62bc8c1180f19110e",
+        "0f520dcb0c5ccfd1770575a7a5b9f0a257e1f6ac6edc7f24da90d054aa343eb3",
+        "239bd13927f1670bdc0c4fd96967584a34aaf82d3270aec734dfde3f9e52328f",
+        "549dae9dc2719d6a8567edf5faf229cfa23fcd3071500964204c302e8c952152"
+      ],
+      "captured_donor_delta": 0.0,
+      "donor_order": [
+        7,
+        0,
+        4,
+        2
+      ],
+      "donor_row_hashes": [
+        "cd6657db84f5ccd8f11c031363469b264fddebfe966df3a62bc8c1180f19110e",
+        "0f520dcb0c5ccfd1770575a7a5b9f0a257e1f6ac6edc7f24da90d054aa343eb3",
+        "239bd13927f1670bdc0c4fd96967584a34aaf82d3270aec734dfde3f9e52328f",
+        "549dae9dc2719d6a8567edf5faf229cfa23fcd3071500964204c302e8c952152"
+      ],
+      "fresh_batch_gradient_delta": 0.0,
+      "fresh_batch_logit_delta": 0.0,
+      "fresh_batch_loss_delta": 0.0,
+      "greedy_ids_equal": true,
+      "row_cache_gradient_delta": 0.0,
+      "row_cache_logit_delta": 0.0,
+      "row_cache_loss_delta": 0.0,
+      "source_positions": [
+        41,
+        45,
+        42,
+        36
+      ]
+    }
+  },
+  "exit_code": 0,
+  "layer": 14,
+  "model_bf16_sha256": "37c9d8d6854b0df312f1a5e688ef9d3ff729081f42d37b892fd95a45df12230c",
+  "prompt_length": 48,
+  "rank": 8,
+  "scope": "BF16 real TinyLlama engineering parity only; no optimizer update or metric",
+  "seed": 585,
+  "smaller_batch_reuse": false,
+  "store_rows": 8,
+  "threads": 1,
+  "timeout_seconds": 160,
+  "wall_seconds": 78.146
+}

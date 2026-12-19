@@ -47,3 +47,43 @@ OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 HF_HUB_OFFLINE=1 \
 python -B check_row_donor_cache.py --ravel PATH_TO_ORIGINAL_RAVEL \
   --output row-cache-receipt.json
 ```
+
+## Follow-up: one real BF16 same-shape test
+
+The real-model script uses the pinned TinyLlama BF16 derivative, native
+PyVene, original RAVEL rank 8/layer 14, and two batches constructed from
+public training rows only. Each panel has two Country rows, one Language
+row and one Continent row. It fixes 4×48 source geometry, composes new
+donor orders across both panels, and holds input/label tensors and
+optimization state identical across arms. No optimizer update is made.
+One case repeats an existing donor into two different base rows; this
+is an engineering control, not an intervention-accuracy observation.
+No smaller-batch lookup or miss repacking is enabled.
+
+A conservative candidate row-cache policy is: all keys present ⇒ scatter
+cached vectors back into the original shuffled batch order; any miss ⇒
+perform a full 4×48 donor capture and refresh the row store. Do not run
+a smaller partial batch to fill missing rows, and do not reorder training
+to manufacture hits. Both the padding geometry and numerical scope are
+part of the key. The manifest's coverage can guide evaluation, but do
+not extrapolate the exact-ordered batch benchmark speedup to a row store.
+
+Replay with the existing pinned RAVEL public train/positions files and
+derived BF16 checkpoint, under one thread:
+
+```sh
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 HF_HUB_OFFLINE=1
+ulimit -v 6900000
+timeout --kill-after=5s 160s python -B check_real_row_cache.py \
+  --ravel PATH_TO_ORIGINAL_RAVEL --data PUBLIC_TRAIN_DIR \
+  --model DERIVED_BF16_DIR --output real-row-cache-receipt.json
+```
+
+The pinned real BF16 follow-up completed in 78.146 s on one CPU thread.
+In both mixed and duplicate-donor cases, maximum differences versus
+native were zero for source representations, logits, intervention
+gradients and loss, with zero differences in fresh recapture controls.
+Mixed greedy output IDs were identical. This is only evidence for the
+two verified 4×48 cases at the precise CPU/precision/site scope; it does
+not validate other batch sizes, partial-batch misses, throughput, or an
+official result.
