@@ -113,7 +113,10 @@ def main():
     print(json.dumps(manifest,indent=2))
     if a.prepare_only:
         return
+    from utils import intervention_utils as scorer
     from utils.intervention_utils import get_intervention_config,train_intervention_step,eval_with_interventions
+    from functools import partial
+    scorer.get_dataloader=partial(scorer.get_dataloader,shuffle=False)
     from methods.distributed_alignment_search import LowRankRotatedSpaceIntervention
     import pyvene as pv
     tokenizer=AutoTokenizer.from_pretrained(a.model,local_files_only=True,padding_side='left')
@@ -161,10 +164,25 @@ def main():
             logs.append(dict(loss=float(loss.detach()),correction=corr))
             del f,inputs
         print(arm,logs,flush=True)
+        gathered={}
+        ordered=[(k,r) for k,rows in cal.items() for r in rows]
+        def record(preds,labels,eval_label_type,**kwargs):
+            result=compute_metrics(preds,labels,**kwargs)
+            pred=torch.cat(preds)
+            label=torch.cat(labels)
+            assert len(pred)==len(label)==len(ordered)
+            gathered[eval_label_type]=[
+                compute_metrics([p[None]],[y[None]],**kwargs)
+                for p,y in zip(pred,label,strict=True)]
+            return result
         metrics=eval_with_interventions(x,
-            {k:Dataset.from_list([decorate(r) for r in rows]) for k,rows in cal.items()},
-            positions,tokenizer,compute_metrics,max_new_tokens=3,eval_batch_size=a.cap)
-        return logs,metrics
+            {'all-val':Dataset.from_list([decorate(r) for _,r in ordered])},
+            positions,tokenizer,record,max_new_tokens=3,eval_batch_size=min(6,len(ordered)))
+        assert set(gathered)=={'labels','base_labels'}
+        case_metrics=[dict(stratum=k,row=hash_key(r),
+                         metrics={kind:scores[i] for kind,scores in gathered.items()})
+                      for i,(k,r) in enumerate(ordered)]
+        return logs,dict(cases=case_metrics,last_generation_batch=metrics)
     results={}
     for arm in ('das','mdas','projected'):
         results[arm]=state(arm)
