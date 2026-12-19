@@ -1,0 +1,173 @@
+{
+  "cases": {
+    "torch.bfloat16": {
+      "mixed_companions": {
+        "base_order": [
+          7,
+          0,
+          4,
+          2
+        ],
+        "captured_donor_delta": 0.0,
+        "donor_order": [
+          7,
+          0,
+          4,
+          2
+        ],
+        "fresh_batch_grad_delta": 0.0,
+        "fresh_batch_logit_delta": 0.0,
+        "row_cache_grad_delta": 0.0,
+        "row_cache_logit_delta": 0.0,
+        "wrong_donor_delta": 0.162109375
+      },
+      "mixed_duplicate_donor": {
+        "base_order": [
+          2,
+          1,
+          6,
+          0
+        ],
+        "captured_donor_delta": 0.0,
+        "donor_order": [
+          6,
+          1,
+          6,
+          0
+        ],
+        "fresh_batch_grad_delta": 0.0,
+        "fresh_batch_logit_delta": 0.0,
+        "row_cache_grad_delta": 0.0,
+        "row_cache_logit_delta": 0.0,
+        "wrong_donor_delta": 0.276123046875
+      },
+      "pure_permutation": {
+        "base_order": [
+          3,
+          1,
+          0,
+          2
+        ],
+        "captured_donor_delta": 0.0,
+        "donor_order": [
+          3,
+          1,
+          0,
+          2
+        ],
+        "fresh_batch_grad_delta": 0.0,
+        "fresh_batch_logit_delta": 0.0,
+        "row_cache_grad_delta": 0.0,
+        "row_cache_logit_delta": 0.0,
+        "wrong_donor_delta": 0.209716796875
+      },
+      "smaller_prefix_negative_stress": {
+        "base_order": [
+          7,
+          0
+        ],
+        "captured_donor_delta": 0.0,
+        "donor_order": [
+          7,
+          0
+        ],
+        "fresh_batch_grad_delta": 0.0,
+        "fresh_batch_logit_delta": 0.0,
+        "row_cache_grad_delta": 0.0,
+        "row_cache_logit_delta": 0.0,
+        "wrong_donor_delta": 0.162109375
+      }
+    },
+    "torch.float32": {
+      "mixed_companions": {
+        "base_order": [
+          7,
+          0,
+          4,
+          2
+        ],
+        "captured_donor_delta": 0.0,
+        "donor_order": [
+          7,
+          0,
+          4,
+          2
+        ],
+        "fresh_batch_grad_delta": 0.0,
+        "fresh_batch_logit_delta": 0.0,
+        "row_cache_grad_delta": 0.0,
+        "row_cache_logit_delta": 0.0,
+        "wrong_donor_delta": 0.16241386532783508
+      },
+      "mixed_duplicate_donor": {
+        "base_order": [
+          2,
+          1,
+          6,
+          0
+        ],
+        "captured_donor_delta": 0.0,
+        "donor_order": [
+          6,
+          1,
+          6,
+          0
+        ],
+        "fresh_batch_grad_delta": 0.0,
+        "fresh_batch_logit_delta": 0.0,
+        "row_cache_grad_delta": 0.0,
+        "row_cache_logit_delta": 0.0,
+        "wrong_donor_delta": 0.27657365798950195
+      },
+      "pure_permutation": {
+        "base_order": [
+          3,
+          1,
+          0,
+          2
+        ],
+        "captured_donor_delta": 0.0,
+        "donor_order": [
+          3,
+          1,
+          0,
+          2
+        ],
+        "fresh_batch_grad_delta": 0.0,
+        "fresh_batch_logit_delta": 0.0,
+        "row_cache_grad_delta": 0.0,
+        "row_cache_logit_delta": 0.0,
+        "wrong_donor_delta": 0.2105008065700531
+      },
+      "smaller_prefix_negative_stress": {
+        "base_order": [
+          7,
+          0
+        ],
+        "captured_donor_delta": 0.0,
+        "donor_order": [
+          7,
+          0
+        ],
+        "fresh_batch_grad_delta": 0.0,
+        "fresh_batch_logit_delta": 0.0,
+        "row_cache_grad_delta": 0.0,
+        "row_cache_logit_delta": 0.0,
+        "wrong_donor_delta": 0.16241386532783508
+      }
+    }
+  },
+  "guards_reject": [
+    "input_ids",
+    "attention_mask",
+    "position_ids",
+    "physical_hook",
+    "batch_shape",
+    "padding_width",
+    "model_version"
+  ],
+  "pyvene": "0.1.8",
+  "scope": "random local Llama + native pyvene + original RAVEL intervention; no real model loaded",
+  "torch": "2.9.1+cpu",
+  "transformers": "4.57.6"
+}
