@@ -36,6 +36,14 @@ for data,hit in [(batch,False),(batch,True),(shuffled,False),(shuffled,True)]:
     b=torch.autograd.grad(z.float().square().sum(),p)
     for ga,gb in zip(a,b,strict=True):torch.testing.assert_close(ga,gb,rtol=0,atol=0)
     assert cache.event['hit']==hit
+for i in range(1,10):
+    other={**batch,'source_input_ids':batch['source_input_ids'].clone()}
+    other['source_input_ids'][0,-1]=17+i
+    cache.step(other,sites,0)
+    assert cache.event['hit'] is False and len(cache.entries)<=8
+assert len(cache.entries)==8
+cache.step(batch,sites,0)
+assert cache.event['hit'] is False and len(cache.entries)==8, 'Old donor should have evicted'
 with torch.no_grad():
     next(m.parameters()).add_(0)
 try:
@@ -44,4 +52,4 @@ except ValueError as exc:
     assert 'changed' in str(exc)
 else:
     raise AssertionError('Stale model cache was accepted')
-print('Native PyVene toy logits/gradients exact on all four cases; reordered batch misses; stale model rejected')
+print('Native PyVene toy logits/gradients exact on all four cases; reorder misses; eight-entry eviction and stale-model rejection verified')
