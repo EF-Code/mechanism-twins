@@ -6,6 +6,7 @@ PIN="e421fc9e132b3613b1d0020f856d539217fb30ca"
 DIGESTS={"train.json":"8834d42f01b5140bf30a99c37c23f1e93d2408a28932b9f04268282b9ad9f3e1",
          "positions.json":"d7abd91087075debc010408106e6cca4e7148ad2bde4f76842de523e5b547567"}
 MODEL="37c9d8d6854b0df312f1a5e688ef9d3ff729081f42d37b892fd95a45df12230c"
+FP32="9dc1c1a8c6b29e153dea7aaf2ed6c4d242163489add0e7c14c23889745437be4"
 ATTR=("Country","Language","Continent","Latitude","Longitude","Timezone")
 LAYERS=(6,10,14,18)
 ARMS=("no_edit","zero14","entity6","entity10","entity14","entity18","spread10_14_18","readout18")
@@ -68,6 +69,7 @@ def main():
     ar=argparse.ArgumentParser()
     for n in ("ravel","data","model","manifest","out"):ar.add_argument("--"+n,type=Path,required=True)
     ar.add_argument("--lock",action="store_true")
+    ar.add_argument("--precision",choices=("bf16","fp32"),default="bf16")
     ar.add_argument("--threads",type=int,default=3)
     ar.add_argument("--batch",type=int,default=7)
     a=ar.parse_args()
@@ -81,7 +83,8 @@ def main():
         return
     if raw!=a.manifest.read_text():raise ValueError("Manifest changed")
     if a.out.exists():raise ValueError("Output already exists")
-    if digest(a.model/"model.safetensors")!=MODEL:raise ValueError("Incorrect BF16 weights")
+    expected=MODEL if a.precision=="bf16" else FP32
+    if digest(a.model/"model.safetensors")!=expected:raise ValueError("Incorrect pinned weights")
     sys.path.insert(0,str(a.ravel/'src'))
     import torch
     from datasets import Dataset,disable_progress_bar
@@ -91,7 +94,7 @@ def main():
     disable_progress_bar()
     torch.set_num_threads(a.threads);torch.set_num_interop_threads(1)
     t=time.monotonic()
-    model=LlamaForCausalLM.from_pretrained(a.model,local_files_only=True,dtype=torch.bfloat16,
+    model=LlamaForCausalLM.from_pretrained(a.model,local_files_only=True,dtype=torch.bfloat16 if a.precision=="bf16" else torch.float32,
            device_map={"":"cpu"},use_safetensors=True,low_cpu_mem_usage=True).eval()
     tok=AutoTokenizer.from_pretrained(a.model,local_files_only=True,padding_side="left")
     tok.pad_token=tok.eos_token
@@ -170,7 +173,7 @@ def main():
             batchrun(cases[start:start+a.batch])
             print(len(results),"/",len(cases),"seconds",round(time.monotonic()-t,2),flush=True)
     summary={arm:{attr:sum(r["correct"][arm] for r in results if r["attr"]==attr) for attr in ATTR} for arm in ARMS}
-    with a.out.open("x") as f:json.dump(dict(scope="train-stream calibration only",pin=PIN,bf16_sha=MODEL,manifest_sha=hx(raw.encode()),
+    with a.out.open("x") as f:json.dump(dict(scope="train-stream calibration only",pin=PIN,precision=a.precision,model_sha=expected,manifest_sha=hx(raw.encode()),
            rows=results,summary=summary,seconds=time.monotonic()-t),f,indent=2)
     print(summary,flush=True)
 if __name__=="__main__":main()
