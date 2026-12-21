@@ -1,0 +1,9 @@
+# Gate for a Mechanism Twins paper candidate
+
+The routing study is an exploratory diagnostic. A new intervention is not a paper result merely because it beats a single whole-vector edit on the 42-pair calibration. It must be compared against a tuned, same-model MDAS and a matched intervention-strength linear baseline, with the untouched model as an absolute collateral control.
+
+Freeze independently held entities and recipient/source prompt formats before fitting. Predeclare the edited attribute, layer/site policy, optimizer, dose-selection rule, intended generation metric, and all non-target attributes. Separate accepted greedy sequences from teacher-forced logit margin and report harmful and beneficial paired flips separately. Evaluate equally budgeted comparators on identical pairs under the same model, precision, and scorer. Do not select a checkpoint according to held outcomes.
+
+Suggested go/no-go: a positive one-sided 95% lower confidence bound on improvement in intended sequence success over the strongest eligible comparator, and a one-sided 95% upper bound of at most five percentage points on added non-target errors, with adequate group counts rather than treating prompts sharing an entity or template as independent. If non-target accuracy is poor before editing, separately report losses on originally correct examples. Check the conclusion with a second model or benchmark before making broad claims. For a claim of frontier performance, reproduce official benchmark comparators on their supported model and protocol; this TinyLlama train-stream experiment alone cannot establish it.
+
+A simple independent-case planning sanity check: zero failures in 30 trials still permits a one-sided exact 95% upper failure bound of 9.5%. To put the corresponding upper bound below 5% with zero observed failures takes at least 59 independent trials. Clustering makes the small routing reserve less conclusive still; it is not a publication gate.
