@@ -1,0 +1,95 @@
+{
+  "other_donor_hits": {
+    "no_edit": 1,
+    "full14": 17,
+    "null8": 10,
+    "random_null8": 16,
+    "attenuate": 18,
+    "removed_component": 4
+  },
+  "fold_targets_and_other_hits": {
+    "0": {
+      "no_edit": [
+        0,
+        9
+      ],
+      "full14": [
+        4,
+        2
+      ],
+      "null8": [
+        3,
+        3
+      ],
+      "random_null8": [
+        4,
+        2
+      ],
+      "attenuate": [
+        4,
+        1
+      ],
+      "removed_component": [
+        1,
+        6
+      ]
+    },
+    "1": {
+      "no_edit": [
+        0,
+        10
+      ],
+      "full14": [
+        4,
+        0
+      ],
+      "null8": [
+        3,
+        3
+      ],
+      "random_null8": [
+        4,
+        0
+      ],
+      "attenuate": [
+        4,
+        0
+      ],
+      "removed_component": [
+        0,
+        4
+      ]
+    },
+    "2": {
+      "no_edit": [
+        0,
+        10
+      ],
+      "full14": [
+        3,
+        1
+      ],
+      "null8": [
+        2,
+        1
+      ],
+      "random_null8": [
+        3,
+        1
+      ],
+      "attenuate": [
+        3,
+        1
+      ],
+      "removed_component": [
+        0,
+        7
+      ]
+    }
+  },
+  "fraction_full_dose_remaining": {
+    "min": 0.9615828469984139,
+    "median": 0.9850365578191388,
+    "max": 0.9955560877692732
+  }
+}

@@ -1,0 +1,2538 @@
+{
+  "scope": "cross-fitted diagnostic on the previously-scored public train calibration panel; reserve unopened",
+  "pin": "e421fc9e132b3613b1d0020f856d539217fb30ca",
+  "precision": "fp32",
+  "model_sha": "9dc1c1a8c6b29e153dea7aaf2ed6c4d242163489add0e7c14c23889745437be4",
+  "manifest_sha": "ca9f59d83083c1fbce3f7edb6b919e6797e041c1cdab5d9c81fd4c4f82e1aa30",
+  "rows": [
+    {
+      "fold": 0,
+      "attr": "Country",
+      "pair_sha": "caa2dca587622f2d223de06c5478ee15e96fc89de035a2727ae0aacb6533d0bb",
+      "template": "\"lang\": \"English\"}, {\"city\": \"%s\", \"country\": \"",
+      "target": [
+        29934,
+        2480,
+        423
+      ],
+      "ids": {
+        "no_edit": [
+          2568,
+          423,
+          613
+        ],
+        "full14": [
+          29934,
+          2480,
+          423
+        ],
+        "null8": [
+          29934,
+          2480,
+          423
+        ],
+        "random_null8": [
+          29934,
+          2480,
+          423
+        ],
+        "attenuate": [
+          29934,
+          2480,
+          423
+        ],
+        "removed_component": [
+          2568,
+          423,
+          613
+        ]
+      },
+      "correct": {
+        "no_edit": 0.0,
+        "full14": 1.0,
+        "null8": 1.0,
+        "random_null8": 1.0,
+        "attenuate": 1.0,
+        "removed_component": 0.0
+      },
+      "dose": {
+        "no_edit": 0.0,
+        "full14": 8.792261123657227,
+        "null8": 8.753189086914062,
+        "random_null8": 8.753190040588379,
+        "attenuate": 8.753190040588379,
+        "removed_component": 0.8279716372489929
+      }
+    },
+    {
+      "fold": 0,
+      "attr": "Country",
+      "pair_sha": "837f10911ad6d989a800b254870c1b73495b52996afb5002a3de21031f22f659",
+      "template": "\"lang\": \"English\"}, {\"city\": \"%s\", \"country\": \"",
+      "target": [
+        16066,
+        2,
+        2
+      ],
+      "ids": {
+        "no_edit": [
+          7713,
+          392,
+          613
+        ],
+        "full14": [
+          16066,
+          613,
+          376
+        ],
+        "null8": [
+          7713,
+          392,
+          613
+        ],
+        "random_null8": [
+          16066,
+          613,
+          376
+        ],
+        "attenuate": [
+          16066,
+          613,
+          376
+        ],
+        "removed_component": [
+          16066,
+          613,
+          376
+        ]
+      },
+      "correct": {
+        "no_edit": 0.0,
+        "full14": 1.0,
+        "null8": 0.0,
+        "random_null8": 1.0,
+        "attenuate": 1.0,
+        "removed_component": 1.0
+      },
+      "dose": {
+        "no_edit": 0.0,
+        "full14": 9.376241683959961,
+        "null8": 9.016033172607422,
+        "random_null8": 9.016033172607422,
+        "attenuate": 9.016035079956055,
+        "removed_component": 2.5739192962646484
+      }
+    },
+    {
+      "fold": 0,
+      "attr": "Country",
+      "pair_sha": "9acda7d7b8353016ec87c226d401bd4847462a2020815d8cb4c61ea66fa02ccc",
+      "template": "\"lang\": \"English\"}, {\"city\": \"%s\", \"country\": \"",
+      "target": [
+        29967,
+        21419,
+        2
+      ],
+      "ids": {
+        "no_edit": [
+          29933,
+          352,
+          29887
+        ],
+        "full14": [
+          29967,
+          21419,
+          613
+        ],
+        "null8": [
+          29967,
+          21419,
+          613
+        ],
+        "random_null8": [
+          29967,
+          21419,
+          613
+        ],
+        "attenuate": [
+          29967,
+          21419,
+          613
+        ],
+        "removed_component": [
+          29933,
+          352,
+          29887
+        ]
+      },
+      "correct": {
+        "no_edit": 0.0,
+        "full14": 1.0,
+        "null8": 1.0,
+        "random_null8": 1.0,
+        "attenuate": 1.0,
+        "removed_component": 0.0
+      },
+      "dose": {
+        "no_edit": 0.0,
+        "full14": 7.438252925872803,
+        "null8": 7.2997050285339355,
+        "random_null8": 7.299705505371094,
+        "attenuate": 7.299705982208252,
+        "removed_component": 1.4289531707763672
+      }
+    },
+    {
+      "fold": 0,
+      "attr": "Country",
+      "pair_sha": "ea78b7bb7f5b672c8ae0b61c246ac080c4e491009c964025edafa9484ab4c5a2",
+      "template": "\"lang\": \"English\"}, {\"city\": \"%s\", \"country\": \"",
+      "target": [
+        2568,
+        423,
+        2
+      ],
+      "ids": {
+        "no_edit": [
+          29954,
+          837,
+          1384
+        ],
+        "full14": [
+          2568,
+          423,
+          613
+        ],
+        "null8": [
+          2568,
+          423,
+          613
+        ],
+        "random_null8": [
+          2568,
+          423,
+          613
+        ],
+        "attenuate": [
+          2568,
+          423,
+          613
+        ],
+        "removed_component": [
+          29954,
+          837,
+          1384
+        ]
+      },
+      "correct": {
+        "no_edit": 0.0,
+        "full14": 1.0,
+        "null8": 1.0,
+        "random_null8": 1.0,
+        "attenuate": 1.0,
+        "removed_component": 0.0
+      },
+      "dose": {
+        "no_edit": 0.0,
+        "full14": 6.875983238220215,
+        "null8": 6.812742710113525,
+        "random_null8": 6.812743186950684,
+        "attenuate": 6.812743663787842,
+        "removed_component": 0.9304192662239075
+      }
+    },
+    {
+      "fold": 0,
+      "attr": "Language",
+      "pair_sha": "918cb8d78e0bd7228807d4f58a4fe50a69163b085882310faaa7fe970be0942d",
+      "template": " \"country\": \"United Kingdom\"}, {\"city\": \"%s\", \"language\": \"",
+      "target": [
+        15495,
+        728,
+        -100
+      ],
+      "ids": {
+        "no_edit": [
+          15495,
+          728,
+          613
+        ],
+        "full14": [
+          24636,
+          613,
+          376
+        ],
+        "null8": [
+          24636,
+          613,
+          376
+        ],
+        "random_null8": [
+          24636,
+          613,
+          376
+        ],
+        "attenuate": [
+          24636,
+          613,
+          376
+        ],
+        "removed_component": [
+          15495,
+          728,
+          613
+        ]
+      },
+      "correct": {
+        "no_edit": 1.0,
+        "full14": 0.0,
+        "null8": 0.0,
+        "random_null8": 0.0,
+        "attenuate": 0.0,
+        "removed_component": 1.0
+      },
+      "dose": {
+        "no_edit": 0.0,
+        "full14": 7.712549686431885,
+        "null8": 7.604129314422607,
+        "random_null8": 7.604128360748291,
+        "attenuate": 7.604128360748291,
+        "removed_component": 1.2886602878570557
+      }
+    },
+    {
+      "fold": 0,
+      "attr": "Language",
+      "pair_sha": "cd47c4e056207276377349aa4424df5e07d32718ba3e86cc79a279868ba77d9b",
+      "template": " \"country\": \"United Kingdom\"}, {\"city\": \"%s\", \"language\": \"",
+      "target": [
+        24636,
+        -100,
+        -100
+      ],
+      "ids": {
+        "no_edit": [
+          24636,
+          613,
+          376
+        ],
+        "full14": [
+          7713,
+          728,
+          613
+        ],
+        "null8": [
+          24636,
+          613,
+          376
+        ],
+        "random_null8": [
+          7713,
+          728,
+          613
+        ],
+        "attenuate": [
+          7713,
+          728,
+          613
+        ],
+        "removed_component": [
+          24636,
+          613,
+          376
+        ]
+      },
+      "correct": {
+        "no_edit": 1.0,
+        "full14": 0.0,
+        "null8": 1.0,
+        "random_null8": 0.0,
+        "attenuate": 0.0,
+        "removed_component": 1.0
+      },
+      "dose": {
+        "no_edit": 0.0,
+        "full14": 7.805771827697754,
+        "null8": 7.628125190734863,
+        "random_null8": 7.628125190734863,
+        "attenuate": 7.628123760223389,
+        "removed_component": 1.655829906463623
+      }
+    },
+    {
+      "fold": 0,
+      "attr": "Continent",
+      "pair_sha": "66c0d09553b36c595d41956c67a8c47b5e07db007210e01d522a0509212717fc",
+      "template": "[{\"city\": \"Rio de Janeiro\", \"continent\": \"South America\"}, {\"city\": \"%s\", \"continent\": \"",
+      "target": [
+        15654,
+        -100,
+        -100
+      ],
+      "ids": {
+        "no_edit": [
+          15654,
+          10758,
+          8853
+        ],
+        "full14": [
+          15654,
+          10758,
+          8853
+        ],
+        "null8": [
+          15654,
+          10758,
+          8853
+        ],
+        "random_null8": [
+          15654,
+          10758,
+          8853
+        ],
+        "attenuate": [
+          15654,
+          10758,
+          8853
+        ],
+        "removed_component": [
+          15654,
+          10758,
+          8853
+        ]
+      },
+      "correct": {
+        "no_edit": 1.0,
+        "full14": 1.0,
+        "null8": 1.0,
+        "random_null8": 1.0,
+        "attenuate": 1.0,
+        "removed_component": 1.0
+      },
+      "dose": {
+        "no_edit": 0.0,
+        "full14": 8.349708557128906,
+        "null8": 8.24820327758789,
+        "random_null8": 8.24820327758789,
+        "attenuate": 8.248202323913574,
+        "removed_component": 1.2979880571365356
+      }
+    },
+    {
+      "fold": 0,
+      "attr": "Continent",
+      "pair_sha": "952cfa367797caa25a4b0a7ddfd22b24a440adf27910c2317e4be07c4d977955",
+      "template": "[{\"city\": \"Rio de Janeiro\", \"continent\": \"South America\"}, {\"city\": \"%s\", \"continent\": \"",
+      "target": [
+        15654,
+        -100,
+        -100
+      ],
+      "ids": {
+        "no_edit": [
+          15654,
+          10758,
+          8853
+        ],
+        "full14": [
+          29903,
+          2438,
+          6813
+        ],
+        "null8": [
+          29903,
+          2438,
+          6813
+        ],
+        "random_null8": [
+          29903,
+          2438,
+          6813
+        ],
+        "attenuate": [
+          29903,
+          2438,
+          6813
+        ],
+        "removed_component": [
+          15654,
+          10758,
+          8853
+        ]
+      },
+      "correct": {
+        "no_edit": 1.0,
+        "full14": 0.0,
+        "null8": 0.0,
+        "random_null8": 0.0,
+        "attenuate": 0.0,
+        "removed_component": 1.0
+      },
+      "dose": {
+        "no_edit": 0.0,
+        "full14": 6.480780124664307,
+        "null8": 6.309681415557861,
+        "random_null8": 6.309681415557861,
+        "attenuate": 6.309680938720703,
+        "removed_component": 1.4793366193771362
+      }
+    },
+    {
+      "fold": 0,
+      "attr": "Latitude",
+      "pair_sha": "fbb5f609f12525bafe2bd6bd8befc1129d4957f6063546b723752f5596edecc9",
+      "template": "[{\"city\": \"Beijing\", \"lat\": \"40\"}, {\"city\": \"%s\", \"lat\": \"",
+      "target": [
+        29946,
+        29900,
+        -100
+      ],
+      "ids": {
+        "no_edit": [
+          29946,
+          29900,
+          10758
+        ],
+        "full14": [
+          29906,
+          29941,
+          29889
+        ],
+        "null8": [
+          29941,
+          29947,
+          29889
+        ],
+        "random_null8": [
+          29906,
+          29929,
+          29889
+        ],
+        "attenuate": [
+          29906,
+          29941,
+          29889
+        ],
+        "removed_component": [
+          29896,
+          29900,
+          10758
+        ]
+      },
+      "correct": {
+        "no_edit": 1.0,
+        "full14": 0.0,
+        "null8": 0.0,
+        "random_null8": 0.0,
+        "attenuate": 0.0,
+        "removed_component": 0.0
+      },
+      "dose": {
+        "no_edit": 0.0,
+        "full14": 6.413290977478027,
+        "null8": 6.317253112792969,
+        "random_null8": 6.317252159118652,
+        "attenuate": 6.317253112792969,
+        "removed_component": 1.1057223081588745
+      }
+    },
+    {
+      "fold": 0,
+      "attr": "Latitude",
+      "pair_sha": "f3fa1d2a3366e2310d429b6014eac39c913b369eb147802714761ace6dc7b204",
+      "template": "[{\"city\": \"Beijing\", \"lat\": \"40\"}, {\"city\": \"%s\", \"lat\": \"",
+      "target": [
+        29946,
+        29906,
+        -100
+      ],
+      "ids": {
+        "no_edit": [
+          29946,
+          29906,
+          10758
+        ],
+        "full14": [
+          29946,
+          29906,
+          10758
+        ],
+        "null8": [
+          29946,
+          29941,
+          29889
+        ],
+        "random_null8": [
+          29946,
+          29906,
+          10758
+        ],
+        "attenuate": [
+          29946,
+          29941,
+          29889
+        ],
+        "removed_component": [
+          29946,
+          29906,
+          10758
+        ]
+      },
+      "correct": {
+        "no_edit": 1.0,
+        "full14": 1.0,
+        "null8": 0.0,
+        "random_null8": 1.0,
+        "attenuate": 0.0,
+        "removed_component": 1.0
+      },
+      "dose": {
+        "no_edit": 0.0,
+        "full14": 8.240267753601074,
+        "null8": 8.095788955688477,
+        "random_null8": 8.095788955688477,
+        "attenuate": 8.095788955688477,
+        "removed_component": 1.5362952947616577
+      }
+    },
+    {
+      "fold": 0,
+      "attr": "Longitude",
+      "pair_sha": "5feb44d377d66d13dc48c1a5d241fe0cab6b2249c15edd450a7e13eee2bdfa0f",
+      "template": " \"long\": \"122.4\"}, {\"city\": \"%s\", \"long\": \"",
+      "target": [
+        29896,
+        29906,
+        29906
+      ],
+      "ids": {
+        "no_edit": [
+          29896,
+          29941,
+          29900
+        ],
+        "full14": [
+          29896,
+          29941,
+          29889
+        ],
+        "null8": [
+          29896,
+          29906,
+          29906
+        ],
+        "random_null8": [
+          29896,
+          29941,
+          29889
+        ],
+        "attenuate": [
+          29896,
+          29941,
+          29889
+        ],
+        "removed_component": [
+          29896,
+          29941,
+          29900
+        ]
+      },
+      "correct": {
+        "no_edit": 0.0,
+        "full14": 0.0,
+        "null8": 1.0,
+        "random_null8": 0.0,
+        "attenuate": 0.0,
+        "removed_component": 0.0
+      },
+      "dose": {
+        "no_edit": 0.0,
+        "full14": 7.0269455909729,
+        "null8": 6.880123615264893,
+        "random_null8": 6.880123615264893,
+        "attenuate": 6.880123615264893,
+        "removed_component": 1.428937554359436
+      }
+    },
+    {
+      "fold": 0,
+      "attr": "Longitude",
+      "pair_sha": "1d7862fdca091bd90d794e3026c572332136a0be088b7c41678e90baae72f849",
+      "template": " \"long\": \"122.4\"}, {\"city\": \"%s\", \"long\": \"",
+      "target": [
+        29896,
+        29941,
+        29906
+      ],
+      "ids": {
+        "no_edit": [
+          29896,
+          29941,
+          29906
+        ],
+        "full14": [
+          29896,
+          29900,
+          29896
+        ],
+        "null8": [
+          29896,
+          29900,
+          29896
+        ],
+        "random_null8": [
+          29896,
+          29900,
+          29889
+        ],
+        "attenuate": [
+          29896,
+          29900,
+          29896
+        ],
+        "removed_component": [
+          29896,
+          29906,
+          29906
+        ]
+      },
+      "correct": {
+        "no_edit": 1.0,
+        "full14": 0.0,
+        "null8": 0.0,
+        "random_null8": 0.0,
+        "attenuate": 0.0,
+        "removed_component": 0.0
+      },
+      "dose": {
+        "no_edit": 0.0,
+        "full14": 7.334991455078125,
+        "null8": 7.194267749786377,
+        "random_null8": 7.194267749786377,
+        "attenuate": 7.194268226623535,
+        "removed_component": 1.4299026727676392
+      }
+    },
+    {
+      "fold": 0,
+      "attr": "Timezone",
+      "pair_sha": "5324cd18032c77cc1c9c1a0a08be921a9a125022633ccc39b04d6fb520a4b820",
+      "template": "[{\"city\": \"Buenos Aires\", \"timezone\": \"UTC-03:00\"}, {\"city\": \"%s\", \"timezone\": \"UTC",
+      "target": [
+        29974,
+        29900,
+        29941
+      ],
+      "ids": {
+        "no_edit": [
+          29974,
+          29900,
+          29941
+        ],
+        "full14": [
+          29974,
+          29900,
+          29906
+        ],
+        "null8": [
+          29974,
+          29900,
+          29947
+        ],
+        "random_null8": [
+          29974,
+          29900,
+          29906
+        ],
+        "attenuate": [
+          29974,
+          29900,
+          29906
+        ],
+        "removed_component": [
+          29974,
+          29900,
+          29941
+        ]
+      },
+      "correct": {
+        "no_edit": 1.0,
+        "full14": 0.0,
+        "null8": 0.0,
+        "random_null8": 0.0,
+        "attenuate": 0.0,
+        "removed_component": 1.0
+      },
+      "dose": {
+        "no_edit": 0.0,
+        "full14": 6.465473651885986,
+        "null8": 6.264842510223389,
+        "random_null8": 6.264842510223389,
+        "attenuate": 6.264842510223389,
+        "removed_component": 1.598156213760376
+      }
+    },
+    {
+      "fold": 0,
+      "attr": "Timezone",
+      "pair_sha": "63a4ed78acd75525a13909e1609fca2ba65fb5837c1913d019dff46c34bf849e",
+      "template": "[{\"city\": \"Buenos Aires\", \"timezone\": \"UTC-03:00\"}, {\"city\": \"%s\", \"timezone\": \"UTC",
+      "target": [
+        29974,
+        29900,
+        29896
+      ],
+      "ids": {
+        "no_edit": [
+          29974,
+          29900,
+          29896
+        ],
+        "full14": [
+          29899,
+          29900,
+          29941
+        ],
+        "null8": [
+          29974,
+          29900,
+          29906
+        ],
+        "random_null8": [
+          29899,
+          29900,
+          29941
+        ],
+        "attenuate": [
+          29899,
+          29900,
+          29941
+        ],
+        "removed_component": [
+          29899,
+          29900,
+          29941
+        ]
+      },
+      "correct": {
+        "no_edit": 1.0,
+        "full14": 0.0,
+        "null8": 0.0,
+        "random_null8": 0.0,
+        "attenuate": 0.0,
+        "removed_component": 0.0
+      },
+      "dose": {
+        "no_edit": 0.0,
+        "full14": 7.669764518737793,
+        "null8": 7.580204486846924,
+        "random_null8": 7.580205917358398,
+        "attenuate": 7.580205917358398,
+        "removed_component": 1.168666958808899
+      }
+    },
+    {
+      "fold": 1,
+      "attr": "Country",
+      "pair_sha": "c7526369aaf11434c9133f0ef034d57bd5dfad59a6ede6753803e96c98b76697",
+      "template": "[{\"city\": \"%s\", \"country\": \"",
+      "target": [
+        16066,
+        2,
+        2
+      ],
+      "ids": {
+        "no_edit": [
+          29934,
+          2480,
+          423
+        ],
+        "full14": [
+          16066,
+          613,
+          376
+        ],
+        "null8": [
+          16066,
+          613,
+          376
+        ],
+        "random_null8": [
+          16066,
+          613,
+          376
+        ],
+        "attenuate": [
+          16066,
+          613,
+          376
+        ],
+        "removed_component": [
+          29934,
+          2480,
+          423
+        ]
+      },
+      "correct": {
+        "no_edit": 0.0,
+        "full14": 1.0,
+        "null8": 1.0,
+        "random_null8": 1.0,
+        "attenuate": 1.0,
+        "removed_component": 0.0
+      },
+      "dose": {
+        "no_edit": 0.0,
+        "full14": 6.584449768066406,
+        "null8": 6.495180130004883,
+        "random_null8": 6.495179653167725,
+        "attenuate": 6.495180130004883,
+        "removed_component": 1.0805624723434448
+      }
+    },
+    {
+      "fold": 1,
+      "attr": "Country",
+      "pair_sha": "8707417d0f06e6fec0018e553d3839155d0ff498758a279195f19e02a58989bc",
+      "template": "[{\"city\": \"%s\", \"country\": \"",
+      "target": [
+        16066,
+        2,
+        2
+      ],
+      "ids": {
+        "no_edit": [
+          29923,
+          28779,
+          613
+        ],
+        "full14": [
+          16066,
+          613,
+          376
+        ],
+        "null8": [
+          16066,
+          613,
+          376
+        ],
+        "random_null8": [
+          16066,
+          613,
+          376
+        ],
+        "attenuate": [
+          16066,
+          613,
+          376
+        ],
+        "removed_component": [
+          29923,
+          28779,
+          613
+        ]
+      },
+      "correct": {
+        "no_edit": 0.0,
+        "full14": 1.0,
+        "null8": 1.0,
+        "random_null8": 1.0,
+        "attenuate": 1.0,
+        "removed_component": 0.0
+      },
+      "dose": {
+        "no_edit": 0.0,
+        "full14": 6.845929145812988,
+        "null8": 6.669185161590576,
+        "random_null8": 6.669185161590576,
+        "attenuate": 6.669185161590576,
+        "removed_component": 1.545546293258667
+      }
+    },
+    {
+      "fold": 1,
+      "attr": "Country",
+      "pair_sha": "d94fd8ec059acccf81f81ad1d86b50179e2496b65d690166716f3c2b9fe26f81",
+      "template": "[{\"city\": \"%s\", \"country\": \"",
+      "target": [
+        2568,
+        2873,
+        423
+      ],
+      "ids": {
+        "no_edit": [
+          29911,
+          348,
+          275
+        ],
+        "full14": [
+          2568,
+          2873,
+          423
+        ],
+        "null8": [
+          2568,
+          2873,
+          423
+        ],
+        "random_null8": [
+          2568,
+          2873,
+          423
+        ],
+        "attenuate": [
+          2568,
+          2873,
+          423
+        ],
+        "removed_component": [
+          29911,
+          348,
+          275
+        ]
+      },
+      "correct": {
+        "no_edit": 0.0,
+        "full14": 1.0,
+        "null8": 1.0,
+        "random_null8": 1.0,
+        "attenuate": 1.0,
+        "removed_component": 0.0
+      },
+      "dose": {
+        "no_edit": 0.0,
+        "full14": 8.066650390625,
+        "null8": 7.983421325683594,
+        "random_null8": 7.983420372009277,
+        "attenuate": 7.983421802520752,
+        "removed_component": 1.1557813882827759
+      }
+    },
+    {
+      "fold": 1,
+      "attr": "Country",
+      "pair_sha": "af4a86d0b266c45a66cfb6b3c0ff026f4cb66871167679d169d8193d2f3ea66b",
+      "template": "[{\"city\": \"%s\", \"country\": \"",
+      "target": [
+        16066,
+        2,
+        2
+      ],
+      "ids": {
+        "no_edit": [
+          29924,
+          2606,
+          613
+        ],
+        "full14": [
+          16066,
+          613,
+          376
+        ],
+        "null8": [
+          29933,
+          29641,
+          1099
+        ],
+        "random_null8": [
+          16066,
+          613,
+          376
+        ],
+        "attenuate": [
+          16066,
+          613,
+          376
+        ],
+        "removed_component": [
+          29924,
+          2606,
+          613
+        ]
+      },
+      "correct": {
+        "no_edit": 0.0,
+        "full14": 1.0,
+        "null8": 0.0,
+        "random_null8": 1.0,
+        "attenuate": 1.0,
+        "removed_component": 0.0
+      },
+      "dose": {
+        "no_edit": 0.0,
+        "full14": 7.877070426940918,
+        "null8": 7.803336143493652,
+        "random_null8": 7.803335666656494,
+        "attenuate": 7.803335189819336,
+        "removed_component": 1.0752594470977783
+      }
+    },
+    {
+      "fold": 1,
+      "attr": "Language",
+      "pair_sha": "2ec9c79e5994f6ff90d31c93b2399e1c6e8dffbea8eba9efe61aefe161d7e03a",
+      "template": "The official language of %s is",
+      "target": [
+        5176,
+        -100,
+        -100
+      ],
+      "ids": {
+        "no_edit": [
+          5176,
+          29889,
+          13
+        ],
+        "full14": [
+          5332,
+          29889,
+          13
+        ],
+        "null8": [
+          5332,
+          29889,
+          13
+        ],
+        "random_null8": [
+          5332,
+          29889,
+          13
+        ],
+        "attenuate": [
+          5332,
+          29889,
+          13
+        ],
+        "removed_component": [
+          5176,
+          29889,
+          13
+        ]
+      },
+      "correct": {
+        "no_edit": 1.0,
+        "full14": 0.0,
+        "null8": 0.0,
+        "random_null8": 0.0,
+        "attenuate": 0.0,
+        "removed_component": 1.0
+      },
+      "dose": {
+        "no_edit": 0.0,
+        "full14": 8.629307746887207,
+        "null8": 8.486957550048828,
+        "random_null8": 8.486958503723145,
+        "attenuate": 8.486957550048828,
+        "removed_component": 1.5609325170516968
+      }
+    },
+    {
+      "fold": 1,
+      "attr": "Language",
+      "pair_sha": "d507906690fa3bceaa196ce4d6b50fcb199950f30a8302587eaaf0c1ab42a6c2",
+      "template": "The official language of %s is",
+      "target": [
+        19919,
+        -100,
+        -100
+      ],
+      "ids": {
+        "no_edit": [
+          19919,
+          29889,
+          13
+        ],
+        "full14": [
+          5176,
+          29889,
+          13
+        ],
+        "null8": [
+          5176,
+          29889,
+          13
+        ],
+        "random_null8": [
+          5176,
+          29889,
+          13
+        ],
+        "attenuate": [
+          5176,
+          29889,
+          13
+        ],
+        "removed_component": [
+          19919,
+          29889,
+          13
+        ]
+      },
+      "correct": {
+        "no_edit": 1.0,
+        "full14": 0.0,
+        "null8": 0.0,
+        "random_null8": 0.0,
+        "attenuate": 0.0,
+        "removed_component": 1.0
+      },
+      "dose": {
+        "no_edit": 0.0,
+        "full14": 7.38075590133667,
+        "null8": 7.229440689086914,
+        "random_null8": 7.229440212249756,
+        "attenuate": 7.229440689086914,
+        "removed_component": 1.4868584871292114
+      }
+    },
+    {
+      "fold": 1,
+      "attr": "Continent",
+      "pair_sha": "712ac81d5f23cff7702f07118f2f7dd34c3cd8787729be2f3ac4e6d64c60082f",
+      "template": "[{\"city\": \"San Francisco\", \"continent\": \"North America\"}, {\"city\": \"%s\", \"continent\": \"",
+      "target": [
+        15654,
+        -100,
+        -100
+      ],
+      "ids": {
+        "no_edit": [
+          15654,
+          10758,
+          8853
+        ],
+        "full14": [
+          2887,
+          423,
+          10758
+        ],
+        "null8": [
+          15654,
+          10758,
+          8853
+        ],
+        "random_null8": [
+          2887,
+          423,
+          10758
+        ],
+        "attenuate": [
+          2887,
+          423,
+          10758
+        ],
+        "removed_component": [
+          2887,
+          423,
+          10758
+        ]
+      },
+      "correct": {
+        "no_edit": 1.0,
+        "full14": 0.0,
+        "null8": 1.0,
+        "random_null8": 0.0,
+        "attenuate": 0.0,
+        "removed_component": 0.0
+      },
+      "dose": {
+        "no_edit": 0.0,
+        "full14": 9.087702751159668,
+        "null8": 8.879310607910156,
+        "random_null8": 8.879310607910156,
+        "attenuate": 8.879311561584473,
+        "removed_component": 1.9349888563156128
+      }
+    },
+    {
+      "fold": 1,
+      "attr": "Continent",
+      "pair_sha": "7787951b6fafc16c705a039dd764ec16bd949251049aa0443a14521536d9e230",
+      "template": "[{\"city\": \"San Francisco\", \"continent\": \"North America\"}, {\"city\": \"%s\", \"continent\": \"",
+      "target": [
+        15654,
+        -100,
+        -100
+      ],
+      "ids": {
+        "no_edit": [
+          15654,
+          10758,
+          8853
+        ],
+        "full14": [
+          2887,
+          423,
+          10758
+        ],
+        "null8": [
+          15654,
+          10758,
+          8853
+        ],
+        "random_null8": [
+          2887,
+          423,
+          10758
+        ],
+        "attenuate": [
+          2887,
+          423,
+          10758
+        ],
+        "removed_component": [
+          15654,
+          10758,
+          8853
+        ]
+      },
+      "correct": {
+        "no_edit": 1.0,
+        "full14": 0.0,
+        "null8": 1.0,
+        "random_null8": 0.0,
+        "attenuate": 0.0,
+        "removed_component": 1.0
+      },
+      "dose": {
+        "no_edit": 0.0,
+        "full14": 8.642975807189941,
+        "null8": 8.55580997467041,
+        "random_null8": 8.55580997467041,
+        "attenuate": 8.55580997467041,
+        "removed_component": 1.224398136138916
+      }
+    },
+    {
+      "fold": 1,
+      "attr": "Latitude",
+      "pair_sha": "145e8eb4552831adbb40c1dd6552bb724d2253ef8f16c19f3f7f6ae65111bc28",
+      "template": "[{\"city\": \"Rome\", \"lat\": \"41.9\"}, {\"city\": \"%s\", \"lat\": \"",
+      "target": [
+        29941,
+        29946,
+        -100
+      ],
+      "ids": {
+        "no_edit": [
+          29941,
+          29946,
+          29889
+        ],
+        "full14": [
+          29941,
+          29929,
+          29889
+        ],
+        "null8": [
+          29941,
+          29929,
+          29889
+        ],
+        "random_null8": [
+          29946,
+          29941,
+          29889
+        ],
+        "attenuate": [
+          29941,
+          29929,
+          29889
+        ],
+        "removed_component": [
+          29946,
+          29906,
+          29889
+        ]
+      },
+      "correct": {
+        "no_edit": 1.0,
+        "full14": 0.0,
+        "null8": 0.0,
+        "random_null8": 0.0,
+        "attenuate": 0.0,
+        "removed_component": 0.0
+      },
+      "dose": {
+        "no_edit": 0.0,
+        "full14": 8.265019416809082,
+        "null8": 8.198935508728027,
+        "random_null8": 8.198934555053711,
+        "attenuate": 8.198935508728027,
+        "removed_component": 1.043074131011963
+      }
+    },
+    {
+      "fold": 1,
+      "attr": "Latitude",
+      "pair_sha": "4e963fc51e2b4ab12de6b672e3791c2651f4d54b4a0b173e12512caea38d9fbf",
+      "template": "[{\"city\": \"Rome\", \"lat\": \"41.9\"}, {\"city\": \"%s\", \"lat\": \"",
+      "target": [
+        29946,
+        29945,
+        -100
+      ],
+      "ids": {
+        "no_edit": [
+          29946,
+          29945,
+          29889
+        ],
+        "full14": [
+          29946,
+          29906,
+          29889
+        ],
+        "null8": [
+          29946,
+          29906,
+          29889
+        ],
+        "random_null8": [
+          29946,
+          29906,
+          29889
+        ],
+        "attenuate": [
+          29946,
+          29906,
+          29889
+        ],
+        "removed_component": [
+          29946,
+          29941,
+          29889
+        ]
+      },
+      "correct": {
+        "no_edit": 1.0,
+        "full14": 0.0,
+        "null8": 0.0,
+        "random_null8": 0.0,
+        "attenuate": 0.0,
+        "removed_component": 0.0
+      },
+      "dose": {
+        "no_edit": 0.0,
+        "full14": 5.944398403167725,
+        "null8": 5.788427352905273,
+        "random_null8": 5.788427829742432,
+        "attenuate": 5.788427352905273,
+        "removed_component": 1.3527673482894897
+      }
+    },
+    {
+      "fold": 1,
+      "attr": "Longitude",
+      "pair_sha": "c216de3f93db67524b1338cf9d44dfea9b893a25941430d4b54e50ecb5cdd143",
+      "template": "[{\"city\": \"Hong Kong\", \"long\": \"114.2\"}, {\"city\": \"%s\", \"long\": \"",
+      "target": [
+        29896,
+        29941,
+        -100
+      ],
+      "ids": {
+        "no_edit": [
+          29896,
+          29941,
+          29889
+        ],
+        "full14": [
+          29896,
+          29900,
+          29889
+        ],
+        "null8": [
+          29896,
+          29906,
+          29889
+        ],
+        "random_null8": [
+          29896,
+          29900,
+          29889
+        ],
+        "attenuate": [
+          29896,
+          29900,
+          29889
+        ],
+        "removed_component": [
+          29896,
+          29896,
+          29889
+        ]
+      },
+      "correct": {
+        "no_edit": 1.0,
+        "full14": 0.0,
+        "null8": 0.0,
+        "random_null8": 0.0,
+        "attenuate": 0.0,
+        "removed_component": 0.0
+      },
+      "dose": {
+        "no_edit": 0.0,
+        "full14": 9.12557601928711,
+        "null8": 8.956145286560059,
+        "random_null8": 8.956143379211426,
+        "attenuate": 8.956144332885742,
+        "removed_component": 1.7503193616867065
+      }
+    },
+    {
+      "fold": 1,
+      "attr": "Longitude",
+      "pair_sha": "e44e710359ec9566594832497869de50d55a6afdff92cabd4afe25e4179d853e",
+      "template": "[{\"city\": \"Hong Kong\", \"long\": \"114.2\"}, {\"city\": \"%s\", \"long\": \"",
+      "target": [
+        29896,
+        29906,
+        -100
+      ],
+      "ids": {
+        "no_edit": [
+          29896,
+          29906,
+          29889
+        ],
+        "full14": [
+          29899,
+          29946,
+          29941
+        ],
+        "null8": [
+          29896,
+          29906,
+          29889
+        ],
+        "random_null8": [
+          29899,
+          29946,
+          29941
+        ],
+        "attenuate": [
+          29899,
+          29946,
+          29941
+        ],
+        "removed_component": [
+          29896,
+          29946,
+          29889
+        ]
+      },
+      "correct": {
+        "no_edit": 1.0,
+        "full14": 0.0,
+        "null8": 1.0,
+        "random_null8": 0.0,
+        "attenuate": 0.0,
+        "removed_component": 0.0
+      },
+      "dose": {
+        "no_edit": 0.0,
+        "full14": 6.898390769958496,
+        "null8": 6.799276828765869,
+        "random_null8": 6.799275875091553,
+        "attenuate": 6.799276351928711,
+        "removed_component": 1.1651771068572998
+      }
+    },
+    {
+      "fold": 1,
+      "attr": "Timezone",
+      "pair_sha": "08c437c5286b45cd6c0495cb9705610d22f9e935713bca80fa84d94a0ad70450",
+      "template": "[{\"city\": \"Cape Town\", \"timezone\": \"UTC+02:00\"}, {\"city\": \"%s\", \"timezone\": \"UTC",
+      "target": [
+        29974,
+        29900,
+        29929
+      ],
+      "ids": {
+        "no_edit": [
+          29974,
+          29900,
+          29929
+        ],
+        "full14": [
+          29974,
+          29900,
+          29896
+        ],
+        "null8": [
+          29974,
+          29900,
+          29906
+        ],
+        "random_null8": [
+          29974,
+          29900,
+          29896
+        ],
+        "attenuate": [
+          29974,
+          29900,
+          29896
+        ],
+        "removed_component": [
+          29974,
+          29900,
+          29896
+        ]
+      },
+      "correct": {
+        "no_edit": 1.0,
+        "full14": 0.0,
+        "null8": 0.0,
+        "random_null8": 0.0,
+        "attenuate": 0.0,
+        "removed_component": 0.0
+      },
+      "dose": {
+        "no_edit": 0.0,
+        "full14": 6.554785251617432,
+        "null8": 6.35454797744751,
+        "random_null8": 6.354548931121826,
+        "attenuate": 6.354548454284668,
+        "removed_component": 1.6077699661254883
+      }
+    },
+    {
+      "fold": 1,
+      "attr": "Timezone",
+      "pair_sha": "06487da092395f75d2554eedd4ed8a4bbd71dfebf5c8a20d0721f4a666b15308",
+      "template": "[{\"city\": \"Cape Town\", \"timezone\": \"UTC+02:00\"}, {\"city\": \"%s\", \"timezone\": \"UTC",
+      "target": [
+        29974,
+        29896,
+        29900
+      ],
+      "ids": {
+        "no_edit": [
+          29974,
+          29896,
+          29900
+        ],
+        "full14": [
+          29974,
+          29900,
+          29929
+        ],
+        "null8": [
+          29974,
+          29900,
+          29929
+        ],
+        "random_null8": [
+          29974,
+          29900,
+          29929
+        ],
+        "attenuate": [
+          29974,
+          29900,
+          29929
+        ],
+        "removed_component": [
+          29974,
+          29896,
+          29900
+        ]
+      },
+      "correct": {
+        "no_edit": 1.0,
+        "full14": 0.0,
+        "null8": 0.0,
+        "random_null8": 0.0,
+        "attenuate": 0.0,
+        "removed_component": 1.0
+      },
+      "dose": {
+        "no_edit": 0.0,
+        "full14": 7.692427635192871,
+        "null8": 7.618714332580566,
+        "random_null8": 7.618714809417725,
+        "attenuate": 7.618714809417725,
+        "removed_component": 1.0623725652694702
+      }
+    },
+    {
+      "fold": 2,
+      "attr": "Country",
+      "pair_sha": "292b86f77c5395e6ba2fd93b1064e2a6864ce6f5721d5c365d235ed81b814db8",
+      "template": "[{\"city\": \"St. Petersburg\", \"country\": \"Russia\"}, {\"city\": \"%s\", \"country\": \"",
+      "target": [
+        16066,
+        2,
+        2
+      ],
+      "ids": {
+        "no_edit": [
+          23002,
+          423,
+          10758
+        ],
+        "full14": [
+          23002,
+          423,
+          10758
+        ],
+        "null8": [
+          23002,
+          423,
+          10758
+        ],
+        "random_null8": [
+          23002,
+          423,
+          10758
+        ],
+        "attenuate": [
+          23002,
+          423,
+          10758
+        ],
+        "removed_component": [
+          23002,
+          423,
+          10758
+        ]
+      },
+      "correct": {
+        "no_edit": 0.0,
+        "full14": 0.0,
+        "null8": 0.0,
+        "random_null8": 0.0,
+        "attenuate": 0.0,
+        "removed_component": 0.0
+      },
+      "dose": {
+        "no_edit": 0.0,
+        "full14": 8.640625953674316,
+        "null8": 8.511430740356445,
+        "random_null8": 8.511431694030762,
+        "attenuate": 8.511431694030762,
+        "removed_component": 1.4886140823364258
+      }
+    },
+    {
+      "fold": 2,
+      "attr": "Country",
+      "pair_sha": "8b77272158db2a4166b9363694a3cb2395a08635fee00627179727908f7970c1",
+      "template": "[{\"city\": \"St. Petersburg\", \"country\": \"Russia\"}, {\"city\": \"%s\", \"country\": \"",
+      "target": [
+        29911,
+        332,
+        1989
+      ],
+      "ids": {
+        "no_edit": [
+          29934,
+          2480,
+          423
+        ],
+        "full14": [
+          29911,
+          332,
+          1989
+        ],
+        "null8": [
+          23002,
+          423,
+          10758
+        ],
+        "random_null8": [
+          29911,
+          332,
+          1989
+        ],
+        "attenuate": [
+          29911,
+          332,
+          1989
+        ],
+        "removed_component": [
+          29934,
+          2480,
+          423
+        ]
+      },
+      "correct": {
+        "no_edit": 0.0,
+        "full14": 1.0,
+        "null8": 0.0,
+        "random_null8": 1.0,
+        "attenuate": 1.0,
+        "removed_component": 0.0
+      },
+      "dose": {
+        "no_edit": 0.0,
+        "full14": 9.003462791442871,
+        "null8": 8.865179061889648,
+        "random_null8": 8.865180015563965,
+        "attenuate": 8.865179061889648,
+        "removed_component": 1.5719213485717773
+      }
+    },
+    {
+      "fold": 2,
+      "attr": "Country",
+      "pair_sha": "2052b1e9ced60e679d7f81371828d2b28e255d5db6c85b73c55dc3aa85c76559",
+      "template": "[{\"city\": \"St. Petersburg\", \"country\": \"Russia\"}, {\"city\": \"%s\", \"country\": \"",
+      "target": [
+        29933,
+        352,
+        29887
+      ],
+      "ids": {
+        "no_edit": [
+          29954,
+          837,
+          1384
+        ],
+        "full14": [
+          29933,
+          352,
+          29887
+        ],
+        "null8": [
+          29933,
+          352,
+          29887
+        ],
+        "random_null8": [
+          29933,
+          352,
+          29887
+        ],
+        "attenuate": [
+          29933,
+          352,
+          29887
+        ],
+        "removed_component": [
+          29954,
+          837,
+          1384
+        ]
+      },
+      "correct": {
+        "no_edit": 0.0,
+        "full14": 1.0,
+        "null8": 1.0,
+        "random_null8": 1.0,
+        "attenuate": 1.0,
+        "removed_component": 0.0
+      },
+      "dose": {
+        "no_edit": 0.0,
+        "full14": 7.083248615264893,
+        "null8": 7.029707908630371,
+        "random_null8": 7.029707431793213,
+        "attenuate": 7.029707431793213,
+        "removed_component": 0.869258463382721
+      }
+    },
+    {
+      "fold": 2,
+      "attr": "Country",
+      "pair_sha": "94f2fd8fee41caefface6c499fe279dcc12edad003a872f51253589e7fce2965",
+      "template": "[{\"city\": \"St. Petersburg\", \"country\": \"Russia\"}, {\"city\": \"%s\", \"country\": \"",
+      "target": [
+        10840,
+        6424,
+        2
+      ],
+      "ids": {
+        "no_edit": [
+          2568,
+          423,
+          10758
+        ],
+        "full14": [
+          10840,
+          6424,
+          29908
+        ],
+        "null8": [
+          10840,
+          6424,
+          10758
+        ],
+        "random_null8": [
+          10840,
+          6424,
+          29908
+        ],
+        "attenuate": [
+          10840,
+          6424,
+          29908
+        ],
+        "removed_component": [
+          2568,
+          423,
+          10758
+        ]
+      },
+      "correct": {
+        "no_edit": 0.0,
+        "full14": 1.0,
+        "null8": 1.0,
+        "random_null8": 1.0,
+        "attenuate": 1.0,
+        "removed_component": 0.0
+      },
+      "dose": {
+        "no_edit": 0.0,
+        "full14": 6.754520893096924,
+        "null8": 6.624758243560791,
+        "random_null8": 6.624759197235107,
+        "attenuate": 6.624758720397949,
+        "removed_component": 1.3176251649856567
+      }
+    },
+    {
+      "fold": 2,
+      "attr": "Language",
+      "pair_sha": "3f80a8691a166eb8c0ae260cfab44bb94ecb034e30d4fb87a6265da9be51e098",
+      "template": "[{\"city\": \"Kuala Lumpur\", \"lang\": \"Malay\"}, {\"city\": \"%s\", \"lang\": \"",
+      "target": [
+        29943,
+        2559,
+        728
+      ],
+      "ids": {
+        "no_edit": [
+          29943,
+          2559,
+          728
+        ],
+        "full14": [
+          29954,
+          3504,
+          10758
+        ],
+        "null8": [
+          24636,
+          29908,
+          6525
+        ],
+        "random_null8": [
+          29954,
+          3504,
+          10758
+        ],
+        "attenuate": [
+          29954,
+          3504,
+          10758
+        ],
+        "removed_component": [
+          29943,
+          2559,
+          728
+        ]
+      },
+      "correct": {
+        "no_edit": 1.0,
+        "full14": 0.0,
+        "null8": 0.0,
+        "random_null8": 0.0,
+        "attenuate": 0.0,
+        "removed_component": 1.0
+      },
+      "dose": {
+        "no_edit": 0.0,
+        "full14": 9.048785209655762,
+        "null8": 9.002664566040039,
+        "random_null8": 9.002664566040039,
+        "attenuate": 9.002663612365723,
+        "removed_component": 0.9124405384063721
+      }
+    },
+    {
+      "fold": 2,
+      "attr": "Language",
+      "pair_sha": "1b6b3e316cb7ce718efc2023ec9396b4658fd7b3f6d561fe772985eac3c6b604",
+      "template": "[{\"city\": \"Kuala Lumpur\", \"lang\": \"Malay\"}, {\"city\": \"%s\", \"lang\": \"",
+      "target": [
+        29911,
+        29641,
+        728
+      ],
+      "ids": {
+        "no_edit": [
+          29911,
+          29641,
+          728
+        ],
+        "full14": [
+          29943,
+          4615,
+          10758
+        ],
+        "null8": [
+          29943,
+          4615,
+          10758
+        ],
+        "random_null8": [
+          29943,
+          4615,
+          10758
+        ],
+        "attenuate": [
+          29943,
+          4615,
+          10758
+        ],
+        "removed_component": [
+          29911,
+          29641,
+          728
+        ]
+      },
+      "correct": {
+        "no_edit": 1.0,
+        "full14": 0.0,
+        "null8": 0.0,
+        "random_null8": 0.0,
+        "attenuate": 0.0,
+        "removed_component": 1.0
+      },
+      "dose": {
+        "no_edit": 0.0,
+        "full14": 7.191194534301758,
+        "null8": 7.0459489822387695,
+        "random_null8": 7.045947551727295,
+        "attenuate": 7.045948505401611,
+        "removed_component": 1.4380122423171997
+      }
+    },
+    {
+      "fold": 2,
+      "attr": "Continent",
+      "pair_sha": "054bbf4f1a7f2083d00dd28a5e4bf027a913247a2813e4a85d475adf162c03f3",
+      "template": "[{\"city\": \"Toronto\", \"continent\": \"North America\"}, {\"city\": \"%s\", \"continent\": \"",
+      "target": [
+        2887,
+        423,
+        -100
+      ],
+      "ids": {
+        "no_edit": [
+          2887,
+          423,
+          10758
+        ],
+        "full14": [
+          15654,
+          10758,
+          8853
+        ],
+        "null8": [
+          15654,
+          10758,
+          8853
+        ],
+        "random_null8": [
+          15654,
+          10758,
+          8853
+        ],
+        "attenuate": [
+          15654,
+          10758,
+          8853
+        ],
+        "removed_component": [
+          2887,
+          423,
+          10758
+        ]
+      },
+      "correct": {
+        "no_edit": 1.0,
+        "full14": 0.0,
+        "null8": 0.0,
+        "random_null8": 0.0,
+        "attenuate": 0.0,
+        "removed_component": 1.0
+      },
+      "dose": {
+        "no_edit": 0.0,
+        "full14": 8.034717559814453,
+        "null8": 7.976932525634766,
+        "random_null8": 7.976933002471924,
+        "attenuate": 7.976932048797607,
+        "removed_component": 0.9618913531303406
+      }
+    },
+    {
+      "fold": 2,
+      "attr": "Continent",
+      "pair_sha": "e88d22fee095b1f79def080882ec35d82dadd3d151a0ca4708c49d1045f88292",
+      "template": "[{\"city\": \"Toronto\", \"continent\": \"North America\"}, {\"city\": \"%s\", \"continent\": \"",
+      "target": [
+        15654,
+        -100,
+        -100
+      ],
+      "ids": {
+        "no_edit": [
+          15654,
+          10758,
+          8853
+        ],
+        "full14": [
+          2887,
+          423,
+          10758
+        ],
+        "null8": [
+          2887,
+          423,
+          10758
+        ],
+        "random_null8": [
+          2887,
+          423,
+          10758
+        ],
+        "attenuate": [
+          2887,
+          423,
+          10758
+        ],
+        "removed_component": [
+          15654,
+          10758,
+          8853
+        ]
+      },
+      "correct": {
+        "no_edit": 1.0,
+        "full14": 0.0,
+        "null8": 0.0,
+        "random_null8": 0.0,
+        "attenuate": 0.0,
+        "removed_component": 1.0
+      },
+      "dose": {
+        "no_edit": 0.0,
+        "full14": 6.935309410095215,
+        "null8": 6.880161285400391,
+        "random_null8": 6.880162239074707,
+        "attenuate": 6.880160331726074,
+        "removed_component": 0.8728668093681335
+      }
+    },
+    {
+      "fold": 2,
+      "attr": "Latitude",
+      "pair_sha": "75914ace394d48029ee6f03cfa214b84771c48b124999cf8a33f0d337d44124d",
+      "template": "[{\"city\": \"Rome\", \"lat\": \"42\"}, {\"city\": \"%s\", \"lat\": \"",
+      "target": [
+        29945,
+        29906,
+        -100
+      ],
+      "ids": {
+        "no_edit": [
+          29945,
+          29906,
+          10758
+        ],
+        "full14": [
+          29946,
+          29941,
+          10758
+        ],
+        "null8": [
+          29946,
+          29906,
+          10758
+        ],
+        "random_null8": [
+          29946,
+          29941,
+          10758
+        ],
+        "attenuate": [
+          29946,
+          29941,
+          10758
+        ],
+        "removed_component": [
+          29945,
+          29906,
+          10758
+        ]
+      },
+      "correct": {
+        "no_edit": 1.0,
+        "full14": 0.0,
+        "null8": 0.0,
+        "random_null8": 0.0,
+        "attenuate": 0.0,
+        "removed_component": 1.0
+      },
+      "dose": {
+        "no_edit": 0.0,
+        "full14": 8.588375091552734,
+        "null8": 8.54565715789795,
+        "random_null8": 8.545656204223633,
+        "attenuate": 8.54565715789795,
+        "removed_component": 0.8555194735527039
+      }
+    },
+    {
+      "fold": 2,
+      "attr": "Latitude",
+      "pair_sha": "77d161a92d51250e565fe74b39cac864eb7311a397b2b920ee5d84d2aa9464d7",
+      "template": "[{\"city\": \"Rome\", \"lat\": \"42\"}, {\"city\": \"%s\", \"lat\": \"",
+      "target": [
+        29946,
+        29906,
+        -100
+      ],
+      "ids": {
+        "no_edit": [
+          29946,
+          29906,
+          29908
+        ],
+        "full14": [
+          29946,
+          29906,
+          29908
+        ],
+        "null8": [
+          29946,
+          29906,
+          29908
+        ],
+        "random_null8": [
+          29946,
+          29906,
+          29908
+        ],
+        "attenuate": [
+          29946,
+          29906,
+          29908
+        ],
+        "removed_component": [
+          29946,
+          29906,
+          29908
+        ]
+      },
+      "correct": {
+        "no_edit": 1.0,
+        "full14": 1.0,
+        "null8": 1.0,
+        "random_null8": 1.0,
+        "attenuate": 1.0,
+        "removed_component": 1.0
+      },
+      "dose": {
+        "no_edit": 0.0,
+        "full14": 7.329835891723633,
+        "null8": 7.272474765777588,
+        "random_null8": 7.27247428894043,
+        "attenuate": 7.272474765777588,
+        "removed_component": 0.9152082204818726
+      }
+    },
+    {
+      "fold": 2,
+      "attr": "Longitude",
+      "pair_sha": "4bbdbacede89110cba8c6abebce034cb09439bf2c59b7495da397de8e5a1c7a6",
+      "template": "[{\"city\": \"Sydney\", \"long\": \"151.2\"}, {\"city\": \"%s\", \"long\": \"",
+      "target": [
+        29896,
+        29941,
+        29941
+      ],
+      "ids": {
+        "no_edit": [
+          29896,
+          29941,
+          29941
+        ],
+        "full14": [
+          29941,
+          29929,
+          29889
+        ],
+        "null8": [
+          29941,
+          29947,
+          29889
+        ],
+        "random_null8": [
+          29941,
+          29929,
+          29889
+        ],
+        "attenuate": [
+          29941,
+          29929,
+          29889
+        ],
+        "removed_component": [
+          29941,
+          29941,
+          29889
+        ]
+      },
+      "correct": {
+        "no_edit": 1.0,
+        "full14": 0.0,
+        "null8": 0.0,
+        "random_null8": 0.0,
+        "attenuate": 0.0,
+        "removed_component": 0.0
+      },
+      "dose": {
+        "no_edit": 0.0,
+        "full14": 6.519254207611084,
+        "null8": 6.4619317054748535,
+        "random_null8": 6.461930751800537,
+        "attenuate": 6.4619317054748535,
+        "removed_component": 0.8626213669776917
+      }
+    },
+    {
+      "fold": 2,
+      "attr": "Longitude",
+      "pair_sha": "d0cf771a7bdad79a1e898febfbc6119efdce16af36b35b2fd601b882ebcdb7ef",
+      "template": "[{\"city\": \"Sydney\", \"long\": \"151.2\"}, {\"city\": \"%s\", \"long\": \"",
+      "target": [
+        29906,
+        29941,
+        -100
+      ],
+      "ids": {
+        "no_edit": [
+          29906,
+          29941,
+          29889
+        ],
+        "full14": [
+          29896,
+          29906,
+          29889
+        ],
+        "null8": [
+          29896,
+          29946,
+          29889
+        ],
+        "random_null8": [
+          29896,
+          29906,
+          29889
+        ],
+        "attenuate": [
+          29896,
+          29906,
+          29889
+        ],
+        "removed_component": [
+          29906,
+          29900,
+          29889
+        ]
+      },
+      "correct": {
+        "no_edit": 1.0,
+        "full14": 0.0,
+        "null8": 0.0,
+        "random_null8": 0.0,
+        "attenuate": 0.0,
+        "removed_component": 0.0
+      },
+      "dose": {
+        "no_edit": 0.0,
+        "full14": 8.42263412475586,
+        "null8": 8.291482925415039,
+        "random_null8": 8.291482925415039,
+        "attenuate": 8.291482925415039,
+        "removed_component": 1.4805692434310913
+      }
+    },
+    {
+      "fold": 2,
+      "attr": "Timezone",
+      "pair_sha": "631336435c7899fc0d6ef4df705ab2d47dc5b6d4f4e874219d20e7c79f40ae91",
+      "template": "[{\"city\": \"Paris\", \"timezone\": \"UTC+1:00\"}, {\"city\": \"%s\", \"timezone\": \"UTC",
+      "target": [
+        29974,
+        29896,
+        29900
+      ],
+      "ids": {
+        "no_edit": [
+          29974,
+          29896,
+          29900
+        ],
+        "full14": [
+          29974,
+          29896,
+          29901
+        ],
+        "null8": [
+          29974,
+          29896,
+          29901
+        ],
+        "random_null8": [
+          29974,
+          29896,
+          29901
+        ],
+        "attenuate": [
+          29974,
+          29896,
+          29901
+        ],
+        "removed_component": [
+          29974,
+          29896,
+          29901
+        ]
+      },
+      "correct": {
+        "no_edit": 1.0,
+        "full14": 0.0,
+        "null8": 0.0,
+        "random_null8": 0.0,
+        "attenuate": 0.0,
+        "removed_component": 0.0
+      },
+      "dose": {
+        "no_edit": 0.0,
+        "full14": 8.200997352600098,
+        "null8": 8.040197372436523,
+        "random_null8": 8.040197372436523,
+        "attenuate": 8.040196418762207,
+        "removed_component": 1.6160390377044678
+      }
+    },
+    {
+      "fold": 2,
+      "attr": "Timezone",
+      "pair_sha": "3d92a0b51e374e3ae5a97aeab8c79da93380eb634eb30cbb58988f0aa1639327",
+      "template": "[{\"city\": \"Paris\", \"timezone\": \"UTC+1:00\"}, {\"city\": \"%s\", \"timezone\": \"UTC",
+      "target": [
+        29974,
+        29947,
+        29901
+      ],
+      "ids": {
+        "no_edit": [
+          29974,
+          29947,
+          29901
+        ],
+        "full14": [
+          29974,
+          29900,
+          29953
+        ],
+        "null8": [
+          29974,
+          29900,
+          29953
+        ],
+        "random_null8": [
+          29974,
+          29900,
+          29953
+        ],
+        "attenuate": [
+          29974,
+          29900,
+          29953
+        ],
+        "removed_component": [
+          29974,
+          29947,
+          29901
+        ]
+      },
+      "correct": {
+        "no_edit": 1.0,
+        "full14": 0.0,
+        "null8": 0.0,
+        "random_null8": 0.0,
+        "attenuate": 0.0,
+        "removed_component": 1.0
+      },
+      "dose": {
+        "no_edit": 0.0,
+        "full14": 8.122304916381836,
+        "null8": 8.020317077636719,
+        "random_null8": 8.020316123962402,
+        "attenuate": 8.020316123962402,
+        "removed_component": 1.2831053733825684
+      }
+    }
+  ],
+  "summary": {
+    "no_edit": {
+      "Country": 0.0,
+      "Language": 6.0,
+      "Continent": 6.0,
+      "Latitude": 6.0,
+      "Longitude": 5.0,
+      "Timezone": 6.0
+    },
+    "full14": {
+      "Country": 11.0,
+      "Language": 0.0,
+      "Continent": 1.0,
+      "Latitude": 2.0,
+      "Longitude": 0.0,
+      "Timezone": 0.0
+    },
+    "null8": {
+      "Country": 8.0,
+      "Language": 1.0,
+      "Continent": 3.0,
+      "Latitude": 1.0,
+      "Longitude": 2.0,
+      "Timezone": 0.0
+    },
+    "random_null8": {
+      "Country": 11.0,
+      "Language": 0.0,
+      "Continent": 1.0,
+      "Latitude": 2.0,
+      "Longitude": 0.0,
+      "Timezone": 0.0
+    },
+    "attenuate": {
+      "Country": 11.0,
+      "Language": 0.0,
+      "Continent": 1.0,
+      "Latitude": 1.0,
+      "Longitude": 0.0,
+      "Timezone": 0.0
+    },
+    "removed_component": {
+      "Country": 1.0,
+      "Language": 6.0,
+      "Continent": 5.0,
+      "Latitude": 3.0,
+      "Longitude": 0.0,
+      "Timezone": 3.0
+    }
+  },
+  "seconds": 188.13711372900002
+}

@@ -1,0 +1,56 @@
+{
+  "no_edit": {
+    "target_hits": 0,
+    "target_gained_vs_attenuate": 0,
+    "target_lost_vs_attenuate": 11,
+    "other_hits": 29,
+    "other_lost_vs_no_edit": 0,
+    "other_gained_vs_attenuate": 27,
+    "other_lost_vs_attenuate": 0
+  },
+  "full14": {
+    "target_hits": 11,
+    "target_gained_vs_attenuate": 0,
+    "target_lost_vs_attenuate": 0,
+    "other_hits": 3,
+    "other_lost_vs_no_edit": 26,
+    "other_gained_vs_attenuate": 1,
+    "other_lost_vs_attenuate": 0
+  },
+  "null8": {
+    "target_hits": 8,
+    "target_gained_vs_attenuate": 0,
+    "target_lost_vs_attenuate": 3,
+    "other_hits": 7,
+    "other_lost_vs_no_edit": 23,
+    "other_gained_vs_attenuate": 5,
+    "other_lost_vs_attenuate": 0
+  },
+  "random_null8": {
+    "target_hits": 11,
+    "target_gained_vs_attenuate": 0,
+    "target_lost_vs_attenuate": 0,
+    "other_hits": 3,
+    "other_lost_vs_no_edit": 26,
+    "other_gained_vs_attenuate": 1,
+    "other_lost_vs_attenuate": 0
+  },
+  "attenuate": {
+    "target_hits": 11,
+    "target_gained_vs_attenuate": 0,
+    "target_lost_vs_attenuate": 0,
+    "other_hits": 2,
+    "other_lost_vs_no_edit": 27,
+    "other_gained_vs_attenuate": 0,
+    "other_lost_vs_attenuate": 0
+  },
+  "removed_component": {
+    "target_hits": 1,
+    "target_gained_vs_attenuate": 0,
+    "target_lost_vs_attenuate": 10,
+    "other_hits": 17,
+    "other_lost_vs_no_edit": 12,
+    "other_gained_vs_attenuate": 15,
+    "other_lost_vs_attenuate": 0
+  }
+}
