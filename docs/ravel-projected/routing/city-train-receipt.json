@@ -1,0 +1,2622 @@
+{
+  "receipt": "known diagnostic, not frontier",
+  "model_sha": "9dc1c1a8c6b29e153dea7aaf2ed6c4d242163489add0e7c14c23889745437be4",
+  "manifest_sha": "8b9008296e7b9936cbb94349b7a584f497989be6feb4753494400c6384fbf006",
+  "fit": {
+    "mdas8": [
+      {
+        "main": 2.2906582355499268,
+        "city": 1.0657304525375366,
+        "qualified": 2,
+        "gradient": 14.327360153198242,
+        "mean_dose": 5.298444747924805
+      },
+      {
+        "main": 1.4829633235931396,
+        "city": 2.680128812789917,
+        "qualified": 2,
+        "gradient": 8.297417640686035,
+        "mean_dose": 4.743091106414795
+      },
+      {
+        "main": 2.995135545730591,
+        "city": 0.990364134311676,
+        "qualified": 2,
+        "gradient": 13.058310508728027,
+        "mean_dose": 4.26720666885376
+      },
+      {
+        "main": 2.423159122467041,
+        "city": 1.7511581182479858,
+        "qualified": 2,
+        "gradient": 9.123130798339844,
+        "mean_dose": 5.032248020172119
+      },
+      {
+        "main": 4.236790657043457,
+        "city": 1.7172906398773193,
+        "qualified": 2,
+        "gradient": 7.780584335327148,
+        "mean_dose": 3.5146617889404297
+      },
+      {
+        "main": 2.593356132507324,
+        "city": 1.3855023384094238,
+        "qualified": 2,
+        "gradient": 19.85431671142578,
+        "mean_dose": 3.5892813205718994
+      },
+      {
+        "main": 4.262343883514404,
+        "city": 1.5510334968566895,
+        "qualified": 2,
+        "gradient": 14.318081855773926,
+        "mean_dose": 4.06980037689209
+      },
+      {
+        "main": 4.7885422706604,
+        "city": 1.7486107349395752,
+        "qualified": 2,
+        "gradient": 7.556903839111328,
+        "mean_dose": 3.702511787414551
+      }
+    ],
+    "complement8": [
+      {
+        "main": 3.036686897277832,
+        "city": 1.6101484298706055,
+        "qualified": 2,
+        "gradient": 16.352767944335938,
+        "mean_dose": 7.507678031921387
+      },
+      {
+        "main": 0.7387596368789673,
+        "city": 3.313478946685791,
+        "qualified": 2,
+        "gradient": 4.448544025421143,
+        "mean_dose": 7.564171314239502
+      },
+      {
+        "main": 1.5040043592453003,
+        "city": 1.5777943134307861,
+        "qualified": 2,
+        "gradient": 15.291743278503418,
+        "mean_dose": 7.606359004974365
+      },
+      {
+        "main": 2.095968008041382,
+        "city": 1.78153395652771,
+        "qualified": 2,
+        "gradient": 8.879690170288086,
+        "mean_dose": 7.666734218597412
+      },
+      {
+        "main": 1.8348872661590576,
+        "city": 2.2910447120666504,
+        "qualified": 2,
+        "gradient": 11.185144424438477,
+        "mean_dose": 6.95789909362793
+      },
+      {
+        "main": 1.475442886352539,
+        "city": 2.4900801181793213,
+        "qualified": 2,
+        "gradient": 7.6388702392578125,
+        "mean_dose": 7.220328330993652
+      },
+      {
+        "main": 3.6734604835510254,
+        "city": 1.7787824869155884,
+        "qualified": 2,
+        "gradient": 13.886100769042969,
+        "mean_dose": 7.641970157623291
+      },
+      {
+        "main": 1.5932307243347168,
+        "city": 1.427802562713623,
+        "qualified": 2,
+        "gradient": 7.949494361877441,
+        "mean_dose": 7.357623100280762
+      }
+    ],
+    "city_complement8": [
+      {
+        "main": 3.036686897277832,
+        "city": 1.6101484298706055,
+        "qualified": 2,
+        "gradient": 17.974437713623047,
+        "mean_dose": 7.507678031921387
+      },
+      {
+        "main": 1.3831822872161865,
+        "city": 1.2493271827697754,
+        "qualified": 2,
+        "gradient": 18.399940490722656,
+        "mean_dose": 7.564170837402344
+      },
+      {
+        "main": 1.2229912281036377,
+        "city": 1.6933130025863647,
+        "qualified": 2,
+        "gradient": 14.21308708190918,
+        "mean_dose": 7.606359481811523
+      },
+      {
+        "main": 2.242917537689209,
+        "city": 0.8646221160888672,
+        "qualified": 2,
+        "gradient": 9.286279678344727,
+        "mean_dose": 7.666734218597412
+      },
+      {
+        "main": 2.364670515060425,
+        "city": 2.239386558532715,
+        "qualified": 2,
+        "gradient": 14.870854377746582,
+        "mean_dose": 6.95789909362793
+      },
+      {
+        "main": 1.7063084840774536,
+        "city": 2.013855457305908,
+        "qualified": 2,
+        "gradient": 11.739970207214355,
+        "mean_dose": 7.220327854156494
+      },
+      {
+        "main": 2.856549024581909,
+        "city": 2.702360153198242,
+        "qualified": 2,
+        "gradient": 13.48250675201416,
+        "mean_dose": 7.641970157623291
+      },
+      {
+        "main": 1.5223414897918701,
+        "city": 2.1515982151031494,
+        "qualified": 2,
+        "gradient": 8.135327339172363,
+        "mean_dose": 7.357623100280762
+      }
+    ]
+  },
+  "rows": [
+    {
+      "pair_sha": "c7526369aaf11434c9133f0ef034d57bd5dfad59a6ede6753803e96c98b76697",
+      "attr": "Country",
+      "gold": [
+        16066,
+        2,
+        2
+      ],
+      "ok": {
+        "no_edit": false,
+        "full14": true,
+        "mdas8": false,
+        "complement8": true,
+        "city_complement8": true
+      },
+      "ids": {
+        "no_edit": [
+          29934,
+          2480,
+          423
+        ],
+        "full14": [
+          16066,
+          613,
+          376
+        ],
+        "mdas8": [
+          29934,
+          2480,
+          423
+        ],
+        "complement8": [
+          16066,
+          613,
+          376
+        ],
+        "city_complement8": [
+          16066,
+          613,
+          376
+        ]
+      },
+      "doses": {
+        "no_edit": 0.0,
+        "full14": 6.584449768066406,
+        "mdas8": 2.3666317462921143,
+        "complement8": 6.485683441162109,
+        "city_complement8": 6.485682964324951
+      }
+    },
+    {
+      "pair_sha": "8707417d0f06e6fec0018e553d3839155d0ff498758a279195f19e02a58989bc",
+      "attr": "Country",
+      "gold": [
+        16066,
+        2,
+        2
+      ],
+      "ok": {
+        "no_edit": false,
+        "full14": true,
+        "mdas8": false,
+        "complement8": true,
+        "city_complement8": true
+      },
+      "ids": {
+        "no_edit": [
+          29923,
+          28779,
+          613
+        ],
+        "full14": [
+          16066,
+          613,
+          376
+        ],
+        "mdas8": [
+          29923,
+          28779,
+          613
+        ],
+        "complement8": [
+          16066,
+          613,
+          376
+        ],
+        "city_complement8": [
+          16066,
+          613,
+          376
+        ]
+      },
+      "doses": {
+        "no_edit": 0.0,
+        "full14": 6.84592866897583,
+        "mdas8": 1.3037798404693604,
+        "complement8": 6.743239879608154,
+        "city_complement8": 6.743240833282471
+      }
+    },
+    {
+      "pair_sha": "d94fd8ec059acccf81f81ad1d86b50179e2496b65d690166716f3c2b9fe26f81",
+      "attr": "Country",
+      "gold": [
+        2568,
+        2873,
+        423
+      ],
+      "ok": {
+        "no_edit": false,
+        "full14": true,
+        "mdas8": false,
+        "complement8": true,
+        "city_complement8": true
+      },
+      "ids": {
+        "no_edit": [
+          29911,
+          348,
+          275
+        ],
+        "full14": [
+          2568,
+          2873,
+          423
+        ],
+        "mdas8": [
+          29911,
+          348,
+          275
+        ],
+        "complement8": [
+          2568,
+          2873,
+          423
+        ],
+        "city_complement8": [
+          2568,
+          2873,
+          423
+        ]
+      },
+      "doses": {
+        "no_edit": 0.0,
+        "full14": 8.066649436950684,
+        "mdas8": 1.6390520334243774,
+        "complement8": 7.945648670196533,
+        "city_complement8": 7.945649147033691
+      }
+    },
+    {
+      "pair_sha": "af4a86d0b266c45a66cfb6b3c0ff026f4cb66871167679d169d8193d2f3ea66b",
+      "attr": "Country",
+      "gold": [
+        16066,
+        2,
+        2
+      ],
+      "ok": {
+        "no_edit": false,
+        "full14": true,
+        "mdas8": false,
+        "complement8": false,
+        "city_complement8": true
+      },
+      "ids": {
+        "no_edit": [
+          29924,
+          2606,
+          613
+        ],
+        "full14": [
+          16066,
+          613,
+          376
+        ],
+        "mdas8": [
+          29924,
+          2606,
+          613
+        ],
+        "complement8": [
+          2499,
+          914,
+          423
+        ],
+        "city_complement8": [
+          16066,
+          613,
+          376
+        ]
+      },
+      "doses": {
+        "no_edit": 0.0,
+        "full14": 7.877070903778076,
+        "mdas8": 1.952559232711792,
+        "complement8": 7.758915424346924,
+        "city_complement8": 7.758915424346924
+      }
+    },
+    {
+      "pair_sha": "292b86f77c5395e6ba2fd93b1064e2a6864ce6f5721d5c365d235ed81b814db8",
+      "attr": "Country",
+      "gold": [
+        16066,
+        2,
+        2
+      ],
+      "ok": {
+        "no_edit": false,
+        "full14": false,
+        "mdas8": false,
+        "complement8": true,
+        "city_complement8": true
+      },
+      "ids": {
+        "no_edit": [
+          23002,
+          423,
+          10758
+        ],
+        "full14": [
+          23002,
+          423,
+          10758
+        ],
+        "mdas8": [
+          23002,
+          423,
+          10758
+        ],
+        "complement8": [
+          16066,
+          10758,
+          8853
+        ],
+        "city_complement8": [
+          16066,
+          10758,
+          8853
+        ]
+      },
+      "doses": {
+        "no_edit": 0.0,
+        "full14": 8.640626907348633,
+        "mdas8": 2.828397035598755,
+        "complement8": 8.511017799377441,
+        "city_complement8": 8.511017799377441
+      }
+    },
+    {
+      "pair_sha": "8b77272158db2a4166b9363694a3cb2395a08635fee00627179727908f7970c1",
+      "attr": "Country",
+      "gold": [
+        29911,
+        332,
+        1989
+      ],
+      "ok": {
+        "no_edit": false,
+        "full14": true,
+        "mdas8": false,
+        "complement8": true,
+        "city_complement8": true
+      },
+      "ids": {
+        "no_edit": [
+          29934,
+          2480,
+          423
+        ],
+        "full14": [
+          29911,
+          332,
+          1989
+        ],
+        "mdas8": [
+          29934,
+          2480,
+          423
+        ],
+        "complement8": [
+          29911,
+          332,
+          1989
+        ],
+        "city_complement8": [
+          29911,
+          332,
+          1989
+        ]
+      },
+      "doses": {
+        "no_edit": 0.0,
+        "full14": 9.003461837768555,
+        "mdas8": 2.821809768676758,
+        "complement8": 8.868409156799316,
+        "city_complement8": 8.86841106414795
+      }
+    },
+    {
+      "pair_sha": "2052b1e9ced60e679d7f81371828d2b28e255d5db6c85b73c55dc3aa85c76559",
+      "attr": "Country",
+      "gold": [
+        29933,
+        352,
+        29887
+      ],
+      "ok": {
+        "no_edit": false,
+        "full14": true,
+        "mdas8": false,
+        "complement8": true,
+        "city_complement8": true
+      },
+      "ids": {
+        "no_edit": [
+          29954,
+          837,
+          1384
+        ],
+        "full14": [
+          29933,
+          352,
+          29887
+        ],
+        "mdas8": [
+          29954,
+          837,
+          1384
+        ],
+        "complement8": [
+          29933,
+          352,
+          29887
+        ],
+        "city_complement8": [
+          29933,
+          352,
+          29887
+        ]
+      },
+      "doses": {
+        "no_edit": 0.0,
+        "full14": 7.083248138427734,
+        "mdas8": 2.5045711994171143,
+        "complement8": 6.976999759674072,
+        "city_complement8": 6.976998329162598
+      }
+    },
+    {
+      "pair_sha": "94f2fd8fee41caefface6c499fe279dcc12edad003a872f51253589e7fce2965",
+      "attr": "Country",
+      "gold": [
+        10840,
+        6424,
+        2
+      ],
+      "ok": {
+        "no_edit": false,
+        "full14": true,
+        "mdas8": false,
+        "complement8": true,
+        "city_complement8": true
+      },
+      "ids": {
+        "no_edit": [
+          2568,
+          423,
+          10758
+        ],
+        "full14": [
+          10840,
+          6424,
+          29908
+        ],
+        "mdas8": [
+          2568,
+          423,
+          10758
+        ],
+        "complement8": [
+          10840,
+          6424,
+          10758
+        ],
+        "city_complement8": [
+          10840,
+          6424,
+          29908
+        ]
+      },
+      "doses": {
+        "no_edit": 0.0,
+        "full14": 6.754520893096924,
+        "mdas8": 1.6806005239486694,
+        "complement8": 6.65320348739624,
+        "city_complement8": 6.653202533721924
+      }
+    },
+    {
+      "pair_sha": "caa2dca587622f2d223de06c5478ee15e96fc89de035a2727ae0aacb6533d0bb",
+      "attr": "Country",
+      "gold": [
+        29934,
+        2480,
+        423
+      ],
+      "ok": {
+        "no_edit": false,
+        "full14": true,
+        "mdas8": false,
+        "complement8": true,
+        "city_complement8": false
+      },
+      "ids": {
+        "no_edit": [
+          2568,
+          423,
+          613
+        ],
+        "full14": [
+          29934,
+          2480,
+          423
+        ],
+        "mdas8": [
+          2568,
+          423,
+          613
+        ],
+        "complement8": [
+          29934,
+          2480,
+          423
+        ],
+        "city_complement8": [
+          1451,
+          1099,
+          613
+        ]
+      },
+      "doses": {
+        "no_edit": 0.0,
+        "full14": 8.792261123657227,
+        "mdas8": 2.404684543609619,
+        "complement8": 8.660377502441406,
+        "city_complement8": 8.660378456115723
+      }
+    },
+    {
+      "pair_sha": "837f10911ad6d989a800b254870c1b73495b52996afb5002a3de21031f22f659",
+      "attr": "Country",
+      "gold": [
+        16066,
+        2,
+        2
+      ],
+      "ok": {
+        "no_edit": false,
+        "full14": true,
+        "mdas8": false,
+        "complement8": true,
+        "city_complement8": true
+      },
+      "ids": {
+        "no_edit": [
+          7713,
+          392,
+          613
+        ],
+        "full14": [
+          16066,
+          613,
+          376
+        ],
+        "mdas8": [
+          7713,
+          392,
+          613
+        ],
+        "complement8": [
+          16066,
+          613,
+          376
+        ],
+        "city_complement8": [
+          16066,
+          613,
+          376
+        ]
+      },
+      "doses": {
+        "no_edit": 0.0,
+        "full14": 9.376240730285645,
+        "mdas8": 2.305211305618286,
+        "complement8": 9.23559856414795,
+        "city_complement8": 9.235597610473633
+      }
+    },
+    {
+      "pair_sha": "9acda7d7b8353016ec87c226d401bd4847462a2020815d8cb4c61ea66fa02ccc",
+      "attr": "Country",
+      "gold": [
+        29967,
+        21419,
+        2
+      ],
+      "ok": {
+        "no_edit": false,
+        "full14": true,
+        "mdas8": false,
+        "complement8": true,
+        "city_complement8": true
+      },
+      "ids": {
+        "no_edit": [
+          29933,
+          352,
+          29887
+        ],
+        "full14": [
+          29967,
+          21419,
+          613
+        ],
+        "mdas8": [
+          29933,
+          352,
+          29887
+        ],
+        "complement8": [
+          29967,
+          21419,
+          613
+        ],
+        "city_complement8": [
+          29967,
+          21419,
+          613
+        ]
+      },
+      "doses": {
+        "no_edit": 0.0,
+        "full14": 7.4382524490356445,
+        "mdas8": 2.7763662338256836,
+        "complement8": 7.326679229736328,
+        "city_complement8": 7.3266777992248535
+      }
+    },
+    {
+      "pair_sha": "ea78b7bb7f5b672c8ae0b61c246ac080c4e491009c964025edafa9484ab4c5a2",
+      "attr": "Country",
+      "gold": [
+        2568,
+        423,
+        2
+      ],
+      "ok": {
+        "no_edit": false,
+        "full14": true,
+        "mdas8": false,
+        "complement8": false,
+        "city_complement8": false
+      },
+      "ids": {
+        "no_edit": [
+          29954,
+          837,
+          1384
+        ],
+        "full14": [
+          2568,
+          423,
+          613
+        ],
+        "mdas8": [
+          29954,
+          837,
+          1384
+        ],
+        "complement8": [
+          29954,
+          837,
+          1384
+        ],
+        "city_complement8": [
+          29954,
+          837,
+          1384
+        ]
+      },
+      "doses": {
+        "no_edit": 0.0,
+        "full14": 6.875982761383057,
+        "mdas8": 2.211752414703369,
+        "complement8": 6.7728424072265625,
+        "city_complement8": 6.772843837738037
+      }
+    },
+    {
+      "pair_sha": "3f80a8691a166eb8c0ae260cfab44bb94ecb034e30d4fb87a6265da9be51e098",
+      "attr": "Language",
+      "gold": [
+        29943,
+        2559,
+        728
+      ],
+      "ok": {
+        "no_edit": true,
+        "full14": false,
+        "mdas8": true,
+        "complement8": false,
+        "city_complement8": false
+      },
+      "ids": {
+        "no_edit": [
+          29943,
+          2559,
+          728
+        ],
+        "full14": [
+          29954,
+          3504,
+          10758
+        ],
+        "mdas8": [
+          29943,
+          2559,
+          728
+        ],
+        "complement8": [
+          29954,
+          3504,
+          10758
+        ],
+        "city_complement8": [
+          29954,
+          3504,
+          10758
+        ]
+      },
+      "doses": {
+        "no_edit": 0.0,
+        "full14": 9.048786163330078,
+        "mdas8": 1.5689525604248047,
+        "complement8": 8.913053512573242,
+        "city_complement8": 8.913054466247559
+      }
+    },
+    {
+      "pair_sha": "1b6b3e316cb7ce718efc2023ec9396b4658fd7b3f6d561fe772985eac3c6b604",
+      "attr": "Language",
+      "gold": [
+        29911,
+        29641,
+        728
+      ],
+      "ok": {
+        "no_edit": true,
+        "full14": false,
+        "mdas8": true,
+        "complement8": false,
+        "city_complement8": false
+      },
+      "ids": {
+        "no_edit": [
+          29911,
+          29641,
+          728
+        ],
+        "full14": [
+          29943,
+          4615,
+          10758
+        ],
+        "mdas8": [
+          29911,
+          29641,
+          728
+        ],
+        "complement8": [
+          24636,
+          29908,
+          6525
+        ],
+        "city_complement8": [
+          24636,
+          29908,
+          6525
+        ]
+      },
+      "doses": {
+        "no_edit": 0.0,
+        "full14": 7.191194534301758,
+        "mdas8": 1.6259534358978271,
+        "complement8": 7.08332633972168,
+        "city_complement8": 7.083327293395996
+      }
+    },
+    {
+      "pair_sha": "2ec9c79e5994f6ff90d31c93b2399e1c6e8dffbea8eba9efe61aefe161d7e03a",
+      "attr": "Language",
+      "gold": [
+        5176,
+        -100,
+        -100
+      ],
+      "ok": {
+        "no_edit": true,
+        "full14": false,
+        "mdas8": true,
+        "complement8": false,
+        "city_complement8": false
+      },
+      "ids": {
+        "no_edit": [
+          5176,
+          29889,
+          13
+        ],
+        "full14": [
+          5332,
+          29889,
+          13
+        ],
+        "mdas8": [
+          5176,
+          29889,
+          13
+        ],
+        "complement8": [
+          10387,
+          293,
+          29889
+        ],
+        "city_complement8": [
+          5332,
+          29889,
+          13
+        ]
+      },
+      "doses": {
+        "no_edit": 0.0,
+        "full14": 8.629307746887207,
+        "mdas8": 2.201571464538574,
+        "complement8": 8.499869346618652,
+        "city_complement8": 8.499868392944336
+      }
+    },
+    {
+      "pair_sha": "d507906690fa3bceaa196ce4d6b50fcb199950f30a8302587eaaf0c1ab42a6c2",
+      "attr": "Language",
+      "gold": [
+        19919,
+        -100,
+        -100
+      ],
+      "ok": {
+        "no_edit": true,
+        "full14": false,
+        "mdas8": true,
+        "complement8": false,
+        "city_complement8": false
+      },
+      "ids": {
+        "no_edit": [
+          19919,
+          29889,
+          13
+        ],
+        "full14": [
+          5176,
+          29889,
+          13
+        ],
+        "mdas8": [
+          19919,
+          29889,
+          13
+        ],
+        "complement8": [
+          5176,
+          29889,
+          13
+        ],
+        "city_complement8": [
+          5176,
+          29889,
+          13
+        ]
+      },
+      "doses": {
+        "no_edit": 0.0,
+        "full14": 7.38075590133667,
+        "mdas8": 1.3366316556930542,
+        "complement8": 7.270044803619385,
+        "city_complement8": 7.270044803619385
+      }
+    },
+    {
+      "pair_sha": "918cb8d78e0bd7228807d4f58a4fe50a69163b085882310faaa7fe970be0942d",
+      "attr": "Language",
+      "gold": [
+        15495,
+        728,
+        -100
+      ],
+      "ok": {
+        "no_edit": true,
+        "full14": false,
+        "mdas8": true,
+        "complement8": false,
+        "city_complement8": false
+      },
+      "ids": {
+        "no_edit": [
+          15495,
+          728,
+          613
+        ],
+        "full14": [
+          24636,
+          613,
+          376
+        ],
+        "mdas8": [
+          15495,
+          728,
+          613
+        ],
+        "complement8": [
+          24636,
+          613,
+          376
+        ],
+        "city_complement8": [
+          24636,
+          613,
+          376
+        ]
+      },
+      "doses": {
+        "no_edit": 0.0,
+        "full14": 7.712549686431885,
+        "mdas8": 2.0768721103668213,
+        "complement8": 7.596861839294434,
+        "city_complement8": 7.596861839294434
+      }
+    },
+    {
+      "pair_sha": "cd47c4e056207276377349aa4424df5e07d32718ba3e86cc79a279868ba77d9b",
+      "attr": "Language",
+      "gold": [
+        24636,
+        -100,
+        -100
+      ],
+      "ok": {
+        "no_edit": true,
+        "full14": false,
+        "mdas8": true,
+        "complement8": true,
+        "city_complement8": true
+      },
+      "ids": {
+        "no_edit": [
+          24636,
+          613,
+          376
+        ],
+        "full14": [
+          7713,
+          728,
+          613
+        ],
+        "mdas8": [
+          24636,
+          613,
+          376
+        ],
+        "complement8": [
+          24636,
+          613,
+          376
+        ],
+        "city_complement8": [
+          24636,
+          613,
+          376
+        ]
+      },
+      "doses": {
+        "no_edit": 0.0,
+        "full14": 7.805772304534912,
+        "mdas8": 2.2991294860839844,
+        "complement8": 7.688685417175293,
+        "city_complement8": 7.688686370849609
+      }
+    },
+    {
+      "pair_sha": "054bbf4f1a7f2083d00dd28a5e4bf027a913247a2813e4a85d475adf162c03f3",
+      "attr": "Continent",
+      "gold": [
+        2887,
+        423,
+        -100
+      ],
+      "ok": {
+        "no_edit": true,
+        "full14": false,
+        "mdas8": true,
+        "complement8": true,
+        "city_complement8": true
+      },
+      "ids": {
+        "no_edit": [
+          2887,
+          423,
+          10758
+        ],
+        "full14": [
+          15654,
+          10758,
+          8853
+        ],
+        "mdas8": [
+          2887,
+          423,
+          10758
+        ],
+        "complement8": [
+          2887,
+          423,
+          10758
+        ],
+        "city_complement8": [
+          2887,
+          423,
+          10758
+        ]
+      },
+      "doses": {
+        "no_edit": 0.0,
+        "full14": 8.034717559814453,
+        "mdas8": 2.0097157955169678,
+        "complement8": 7.91419792175293,
+        "city_complement8": 7.914196491241455
+      }
+    },
+    {
+      "pair_sha": "e88d22fee095b1f79def080882ec35d82dadd3d151a0ca4708c49d1045f88292",
+      "attr": "Continent",
+      "gold": [
+        15654,
+        -100,
+        -100
+      ],
+      "ok": {
+        "no_edit": true,
+        "full14": false,
+        "mdas8": true,
+        "complement8": false,
+        "city_complement8": true
+      },
+      "ids": {
+        "no_edit": [
+          15654,
+          10758,
+          8853
+        ],
+        "full14": [
+          2887,
+          423,
+          10758
+        ],
+        "mdas8": [
+          15654,
+          10758,
+          8853
+        ],
+        "complement8": [
+          2887,
+          423,
+          10758
+        ],
+        "city_complement8": [
+          15654,
+          10758,
+          8853
+        ]
+      },
+      "doses": {
+        "no_edit": 0.0,
+        "full14": 6.935309886932373,
+        "mdas8": 1.6934878826141357,
+        "complement8": 6.831280708312988,
+        "city_complement8": 6.8312811851501465
+      }
+    },
+    {
+      "pair_sha": "712ac81d5f23cff7702f07118f2f7dd34c3cd8787729be2f3ac4e6d64c60082f",
+      "attr": "Continent",
+      "gold": [
+        15654,
+        -100,
+        -100
+      ],
+      "ok": {
+        "no_edit": true,
+        "full14": false,
+        "mdas8": true,
+        "complement8": false,
+        "city_complement8": false
+      },
+      "ids": {
+        "no_edit": [
+          15654,
+          10758,
+          8853
+        ],
+        "full14": [
+          2887,
+          423,
+          10758
+        ],
+        "mdas8": [
+          15654,
+          10758,
+          8853
+        ],
+        "complement8": [
+          2887,
+          423,
+          10758
+        ],
+        "city_complement8": [
+          2887,
+          423,
+          10758
+        ]
+      },
+      "doses": {
+        "no_edit": 0.0,
+        "full14": 9.087700843811035,
+        "mdas8": 3.0379507541656494,
+        "complement8": 8.951384544372559,
+        "city_complement8": 8.951385498046875
+      }
+    },
+    {
+      "pair_sha": "7787951b6fafc16c705a039dd764ec16bd949251049aa0443a14521536d9e230",
+      "attr": "Continent",
+      "gold": [
+        15654,
+        -100,
+        -100
+      ],
+      "ok": {
+        "no_edit": true,
+        "full14": false,
+        "mdas8": true,
+        "complement8": false,
+        "city_complement8": false
+      },
+      "ids": {
+        "no_edit": [
+          15654,
+          10758,
+          8853
+        ],
+        "full14": [
+          2887,
+          423,
+          10758
+        ],
+        "mdas8": [
+          15654,
+          10758,
+          8853
+        ],
+        "complement8": [
+          2887,
+          423,
+          10758
+        ],
+        "city_complement8": [
+          2887,
+          423,
+          10758
+        ]
+      },
+      "doses": {
+        "no_edit": 0.0,
+        "full14": 8.642975807189941,
+        "mdas8": 3.6216249465942383,
+        "complement8": 8.513331413269043,
+        "city_complement8": 8.51333236694336
+      }
+    },
+    {
+      "pair_sha": "66c0d09553b36c595d41956c67a8c47b5e07db007210e01d522a0509212717fc",
+      "attr": "Continent",
+      "gold": [
+        15654,
+        -100,
+        -100
+      ],
+      "ok": {
+        "no_edit": true,
+        "full14": true,
+        "mdas8": true,
+        "complement8": false,
+        "city_complement8": false
+      },
+      "ids": {
+        "no_edit": [
+          15654,
+          10758,
+          8853
+        ],
+        "full14": [
+          15654,
+          10758,
+          8853
+        ],
+        "mdas8": [
+          15654,
+          10758,
+          8853
+        ],
+        "complement8": [
+          2887,
+          423,
+          10758
+        ],
+        "city_complement8": [
+          2887,
+          423,
+          10758
+        ]
+      },
+      "doses": {
+        "no_edit": 0.0,
+        "full14": 8.349709510803223,
+        "mdas8": 3.508533000946045,
+        "complement8": 8.224464416503906,
+        "city_complement8": 8.224465370178223
+      }
+    },
+    {
+      "pair_sha": "952cfa367797caa25a4b0a7ddfd22b24a440adf27910c2317e4be07c4d977955",
+      "attr": "Continent",
+      "gold": [
+        15654,
+        -100,
+        -100
+      ],
+      "ok": {
+        "no_edit": true,
+        "full14": false,
+        "mdas8": true,
+        "complement8": false,
+        "city_complement8": false
+      },
+      "ids": {
+        "no_edit": [
+          15654,
+          10758,
+          8853
+        ],
+        "full14": [
+          29903,
+          2438,
+          6813
+        ],
+        "mdas8": [
+          15654,
+          10758,
+          8853
+        ],
+        "complement8": [
+          29903,
+          2438,
+          6813
+        ],
+        "city_complement8": [
+          29903,
+          2438,
+          6813
+        ]
+      },
+      "doses": {
+        "no_edit": 0.0,
+        "full14": 6.480780601501465,
+        "mdas8": 1.7592917680740356,
+        "complement8": 6.383569240570068,
+        "city_complement8": 6.38356876373291
+      }
+    },
+    {
+      "pair_sha": "fbb5f609f12525bafe2bd6bd8befc1129d4957f6063546b723752f5596edecc9",
+      "attr": "Latitude",
+      "gold": [
+        29946,
+        29900,
+        -100
+      ],
+      "ok": {
+        "no_edit": true,
+        "full14": false,
+        "mdas8": true,
+        "complement8": false,
+        "city_complement8": false
+      },
+      "ids": {
+        "no_edit": [
+          29946,
+          29900,
+          10758
+        ],
+        "full14": [
+          29906,
+          29941,
+          29889
+        ],
+        "mdas8": [
+          29946,
+          29900,
+          10758
+        ],
+        "complement8": [
+          29906,
+          29929,
+          29889
+        ],
+        "city_complement8": [
+          29906,
+          29929,
+          29889
+        ]
+      },
+      "doses": {
+        "no_edit": 0.0,
+        "full14": 6.4132914543151855,
+        "mdas8": 0.906191349029541,
+        "complement8": 6.317092418670654,
+        "city_complement8": 6.317091464996338
+      }
+    },
+    {
+      "pair_sha": "f3fa1d2a3366e2310d429b6014eac39c913b369eb147802714761ace6dc7b204",
+      "attr": "Latitude",
+      "gold": [
+        29946,
+        29906,
+        -100
+      ],
+      "ok": {
+        "no_edit": true,
+        "full14": true,
+        "mdas8": true,
+        "complement8": false,
+        "city_complement8": false
+      },
+      "ids": {
+        "no_edit": [
+          29946,
+          29906,
+          10758
+        ],
+        "full14": [
+          29946,
+          29906,
+          10758
+        ],
+        "mdas8": [
+          29946,
+          29906,
+          10758
+        ],
+        "complement8": [
+          29946,
+          29941,
+          29889
+        ],
+        "city_complement8": [
+          29941,
+          29953,
+          10758
+        ]
+      },
+      "doses": {
+        "no_edit": 0.0,
+        "full14": 8.240267753601074,
+        "mdas8": 2.6208035945892334,
+        "complement8": 8.11666488647461,
+        "city_complement8": 8.116663932800293
+      }
+    },
+    {
+      "pair_sha": "75914ace394d48029ee6f03cfa214b84771c48b124999cf8a33f0d337d44124d",
+      "attr": "Latitude",
+      "gold": [
+        29945,
+        29906,
+        -100
+      ],
+      "ok": {
+        "no_edit": true,
+        "full14": false,
+        "mdas8": true,
+        "complement8": false,
+        "city_complement8": false
+      },
+      "ids": {
+        "no_edit": [
+          29945,
+          29906,
+          10758
+        ],
+        "full14": [
+          29946,
+          29941,
+          10758
+        ],
+        "mdas8": [
+          29945,
+          29906,
+          10758
+        ],
+        "complement8": [
+          29906,
+          29941,
+          29908
+        ],
+        "city_complement8": [
+          29906,
+          29941,
+          29908
+        ]
+      },
+      "doses": {
+        "no_edit": 0.0,
+        "full14": 8.588374137878418,
+        "mdas8": 2.9785985946655273,
+        "complement8": 8.459549903869629,
+        "city_complement8": 8.459549903869629
+      }
+    },
+    {
+      "pair_sha": "77d161a92d51250e565fe74b39cac864eb7311a397b2b920ee5d84d2aa9464d7",
+      "attr": "Latitude",
+      "gold": [
+        29946,
+        29906,
+        -100
+      ],
+      "ok": {
+        "no_edit": true,
+        "full14": true,
+        "mdas8": true,
+        "complement8": false,
+        "city_complement8": true
+      },
+      "ids": {
+        "no_edit": [
+          29946,
+          29906,
+          29908
+        ],
+        "full14": [
+          29946,
+          29906,
+          29908
+        ],
+        "mdas8": [
+          29946,
+          29906,
+          29908
+        ],
+        "complement8": [
+          29946,
+          29941,
+          10758
+        ],
+        "city_complement8": [
+          29946,
+          29906,
+          29908
+        ]
+      },
+      "doses": {
+        "no_edit": 0.0,
+        "full14": 7.329835414886475,
+        "mdas8": 2.0003774166107178,
+        "complement8": 7.219887733459473,
+        "city_complement8": 7.219888687133789
+      }
+    },
+    {
+      "pair_sha": "145e8eb4552831adbb40c1dd6552bb724d2253ef8f16c19f3f7f6ae65111bc28",
+      "attr": "Latitude",
+      "gold": [
+        29941,
+        29946,
+        -100
+      ],
+      "ok": {
+        "no_edit": true,
+        "full14": false,
+        "mdas8": false,
+        "complement8": false,
+        "city_complement8": false
+      },
+      "ids": {
+        "no_edit": [
+          29941,
+          29946,
+          29889
+        ],
+        "full14": [
+          29941,
+          29929,
+          29889
+        ],
+        "mdas8": [
+          29941,
+          29955,
+          29889
+        ],
+        "complement8": [
+          29896,
+          29896,
+          29889
+        ],
+        "city_complement8": [
+          29896,
+          29896,
+          29889
+        ]
+      },
+      "doses": {
+        "no_edit": 0.0,
+        "full14": 8.265019416809082,
+        "mdas8": 2.8734121322631836,
+        "complement8": 8.141044616699219,
+        "city_complement8": 8.141043663024902
+      }
+    },
+    {
+      "pair_sha": "4e963fc51e2b4ab12de6b672e3791c2651f4d54b4a0b173e12512caea38d9fbf",
+      "attr": "Latitude",
+      "gold": [
+        29946,
+        29945,
+        -100
+      ],
+      "ok": {
+        "no_edit": true,
+        "full14": false,
+        "mdas8": false,
+        "complement8": false,
+        "city_complement8": false
+      },
+      "ids": {
+        "no_edit": [
+          29946,
+          29945,
+          29889
+        ],
+        "full14": [
+          29946,
+          29906,
+          29889
+        ],
+        "mdas8": [
+          29946,
+          29941,
+          29889
+        ],
+        "complement8": [
+          29946,
+          29906,
+          29889
+        ],
+        "city_complement8": [
+          29946,
+          29906,
+          29889
+        ]
+      },
+      "doses": {
+        "no_edit": 0.0,
+        "full14": 5.944397926330566,
+        "mdas8": 1.6533015966415405,
+        "complement8": 5.8552327156066895,
+        "city_complement8": 5.8552327156066895
+      }
+    },
+    {
+      "pair_sha": "5feb44d377d66d13dc48c1a5d241fe0cab6b2249c15edd450a7e13eee2bdfa0f",
+      "attr": "Longitude",
+      "gold": [
+        29896,
+        29906,
+        29906
+      ],
+      "ok": {
+        "no_edit": false,
+        "full14": false,
+        "mdas8": false,
+        "complement8": false,
+        "city_complement8": false
+      },
+      "ids": {
+        "no_edit": [
+          29896,
+          29941,
+          29900
+        ],
+        "full14": [
+          29896,
+          29941,
+          29889
+        ],
+        "mdas8": [
+          29896,
+          29941,
+          29900
+        ],
+        "complement8": [
+          29896,
+          29941,
+          29900
+        ],
+        "city_complement8": [
+          29896,
+          29941,
+          29900
+        ]
+      },
+      "doses": {
+        "no_edit": 0.0,
+        "full14": 7.026945114135742,
+        "mdas8": 1.4224013090133667,
+        "complement8": 6.921541690826416,
+        "city_complement8": 6.921541690826416
+      }
+    },
+    {
+      "pair_sha": "1d7862fdca091bd90d794e3026c572332136a0be088b7c41678e90baae72f849",
+      "attr": "Longitude",
+      "gold": [
+        29896,
+        29941,
+        29906
+      ],
+      "ok": {
+        "no_edit": true,
+        "full14": false,
+        "mdas8": false,
+        "complement8": false,
+        "city_complement8": false
+      },
+      "ids": {
+        "no_edit": [
+          29896,
+          29941,
+          29906
+        ],
+        "full14": [
+          29896,
+          29900,
+          29896
+        ],
+        "mdas8": [
+          29906,
+          29906,
+          29889
+        ],
+        "complement8": [
+          29896,
+          29900,
+          29889
+        ],
+        "city_complement8": [
+          29896,
+          29900,
+          29889
+        ]
+      },
+      "doses": {
+        "no_edit": 0.0,
+        "full14": 7.334990978240967,
+        "mdas8": 1.3791900873184204,
+        "complement8": 7.224965572357178,
+        "city_complement8": 7.224965572357178
+      }
+    },
+    {
+      "pair_sha": "4bbdbacede89110cba8c6abebce034cb09439bf2c59b7495da397de8e5a1c7a6",
+      "attr": "Longitude",
+      "gold": [
+        29896,
+        29941,
+        29941
+      ],
+      "ok": {
+        "no_edit": true,
+        "full14": false,
+        "mdas8": false,
+        "complement8": false,
+        "city_complement8": false
+      },
+      "ids": {
+        "no_edit": [
+          29896,
+          29941,
+          29941
+        ],
+        "full14": [
+          29941,
+          29929,
+          29889
+        ],
+        "mdas8": [
+          29896,
+          29906,
+          29929
+        ],
+        "complement8": [
+          29941,
+          29929,
+          29889
+        ],
+        "city_complement8": [
+          29941,
+          29929,
+          29889
+        ]
+      },
+      "doses": {
+        "no_edit": 0.0,
+        "full14": 6.519253730773926,
+        "mdas8": 1.7951780557632446,
+        "complement8": 6.421464443206787,
+        "city_complement8": 6.421464443206787
+      }
+    },
+    {
+      "pair_sha": "d0cf771a7bdad79a1e898febfbc6119efdce16af36b35b2fd601b882ebcdb7ef",
+      "attr": "Longitude",
+      "gold": [
+        29906,
+        29941,
+        -100
+      ],
+      "ok": {
+        "no_edit": true,
+        "full14": false,
+        "mdas8": false,
+        "complement8": false,
+        "city_complement8": false
+      },
+      "ids": {
+        "no_edit": [
+          29906,
+          29941,
+          29889
+        ],
+        "full14": [
+          29896,
+          29906,
+          29889
+        ],
+        "mdas8": [
+          29896,
+          29946,
+          29889
+        ],
+        "complement8": [
+          29896,
+          29906,
+          29889
+        ],
+        "city_complement8": [
+          29896,
+          29906,
+          29889
+        ]
+      },
+      "doses": {
+        "no_edit": 0.0,
+        "full14": 8.42263412475586,
+        "mdas8": 2.49759578704834,
+        "complement8": 8.296296119689941,
+        "city_complement8": 8.296295166015625
+      }
+    },
+    {
+      "pair_sha": "c216de3f93db67524b1338cf9d44dfea9b893a25941430d4b54e50ecb5cdd143",
+      "attr": "Longitude",
+      "gold": [
+        29896,
+        29941,
+        -100
+      ],
+      "ok": {
+        "no_edit": true,
+        "full14": false,
+        "mdas8": false,
+        "complement8": false,
+        "city_complement8": false
+      },
+      "ids": {
+        "no_edit": [
+          29896,
+          29941,
+          29889
+        ],
+        "full14": [
+          29896,
+          29900,
+          29889
+        ],
+        "mdas8": [
+          29947,
+          29889,
+          29945
+        ],
+        "complement8": [
+          29945,
+          29889,
+          29945
+        ],
+        "city_complement8": [
+          29945,
+          29889,
+          29945
+        ]
+      },
+      "doses": {
+        "no_edit": 0.0,
+        "full14": 9.12557601928711,
+        "mdas8": 3.174037456512451,
+        "complement8": 8.988692283630371,
+        "city_complement8": 8.988693237304688
+      }
+    },
+    {
+      "pair_sha": "e44e710359ec9566594832497869de50d55a6afdff92cabd4afe25e4179d853e",
+      "attr": "Longitude",
+      "gold": [
+        29896,
+        29906,
+        -100
+      ],
+      "ok": {
+        "no_edit": true,
+        "full14": false,
+        "mdas8": true,
+        "complement8": true,
+        "city_complement8": false
+      },
+      "ids": {
+        "no_edit": [
+          29896,
+          29906,
+          29889
+        ],
+        "full14": [
+          29899,
+          29946,
+          29941
+        ],
+        "mdas8": [
+          29896,
+          29906,
+          29889
+        ],
+        "complement8": [
+          29896,
+          29906,
+          29889
+        ],
+        "city_complement8": [
+          29896,
+          29900,
+          29889
+        ]
+      },
+      "doses": {
+        "no_edit": 0.0,
+        "full14": 6.898390769958496,
+        "mdas8": 1.827086329460144,
+        "complement8": 6.794914722442627,
+        "city_complement8": 6.794915199279785
+      }
+    },
+    {
+      "pair_sha": "08c437c5286b45cd6c0495cb9705610d22f9e935713bca80fa84d94a0ad70450",
+      "attr": "Timezone",
+      "gold": [
+        29974,
+        29900,
+        29929
+      ],
+      "ok": {
+        "no_edit": true,
+        "full14": false,
+        "mdas8": true,
+        "complement8": false,
+        "city_complement8": false
+      },
+      "ids": {
+        "no_edit": [
+          29974,
+          29900,
+          29929
+        ],
+        "full14": [
+          29974,
+          29900,
+          29896
+        ],
+        "mdas8": [
+          29974,
+          29900,
+          29929
+        ],
+        "complement8": [
+          29974,
+          29900,
+          29906
+        ],
+        "city_complement8": [
+          29974,
+          29900,
+          29906
+        ]
+      },
+      "doses": {
+        "no_edit": 0.0,
+        "full14": 6.554785251617432,
+        "mdas8": 1.8366570472717285,
+        "complement8": 6.45646333694458,
+        "city_complement8": 6.456462860107422
+      }
+    },
+    {
+      "pair_sha": "06487da092395f75d2554eedd4ed8a4bbd71dfebf5c8a20d0721f4a666b15308",
+      "attr": "Timezone",
+      "gold": [
+        29974,
+        29896,
+        29900
+      ],
+      "ok": {
+        "no_edit": true,
+        "full14": false,
+        "mdas8": false,
+        "complement8": false,
+        "city_complement8": false
+      },
+      "ids": {
+        "no_edit": [
+          29974,
+          29896,
+          29900
+        ],
+        "full14": [
+          29974,
+          29900,
+          29929
+        ],
+        "mdas8": [
+          29974,
+          29900,
+          29906
+        ],
+        "complement8": [
+          29974,
+          29900,
+          29929
+        ],
+        "city_complement8": [
+          29974,
+          29900,
+          29929
+        ]
+      },
+      "doses": {
+        "no_edit": 0.0,
+        "full14": 7.692427158355713,
+        "mdas8": 2.3718478679656982,
+        "complement8": 7.577040672302246,
+        "city_complement8": 7.57703971862793
+      }
+    },
+    {
+      "pair_sha": "631336435c7899fc0d6ef4df705ab2d47dc5b6d4f4e874219d20e7c79f40ae91",
+      "attr": "Timezone",
+      "gold": [
+        29974,
+        29896,
+        29900
+      ],
+      "ok": {
+        "no_edit": true,
+        "full14": false,
+        "mdas8": false,
+        "complement8": false,
+        "city_complement8": false
+      },
+      "ids": {
+        "no_edit": [
+          29974,
+          29896,
+          29900
+        ],
+        "full14": [
+          29974,
+          29896,
+          29901
+        ],
+        "mdas8": [
+          29974,
+          29896,
+          29901
+        ],
+        "complement8": [
+          29974,
+          29896,
+          29901
+        ],
+        "city_complement8": [
+          29974,
+          29896,
+          29901
+        ]
+      },
+      "doses": {
+        "no_edit": 0.0,
+        "full14": 8.200997352600098,
+        "mdas8": 1.7394529581069946,
+        "complement8": 8.077982902526855,
+        "city_complement8": 8.077981948852539
+      }
+    },
+    {
+      "pair_sha": "3d92a0b51e374e3ae5a97aeab8c79da93380eb634eb30cbb58988f0aa1639327",
+      "attr": "Timezone",
+      "gold": [
+        29974,
+        29947,
+        29901
+      ],
+      "ok": {
+        "no_edit": true,
+        "full14": false,
+        "mdas8": true,
+        "complement8": false,
+        "city_complement8": false
+      },
+      "ids": {
+        "no_edit": [
+          29974,
+          29947,
+          29901
+        ],
+        "full14": [
+          29974,
+          29900,
+          29953
+        ],
+        "mdas8": [
+          29974,
+          29947,
+          29901
+        ],
+        "complement8": [
+          29974,
+          29900,
+          29953
+        ],
+        "city_complement8": [
+          29974,
+          29900,
+          29953
+        ]
+      },
+      "doses": {
+        "no_edit": 0.0,
+        "full14": 8.122304916381836,
+        "mdas8": 1.7957290410995483,
+        "complement8": 8.000470161437988,
+        "city_complement8": 8.000469207763672
+      }
+    },
+    {
+      "pair_sha": "5324cd18032c77cc1c9c1a0a08be921a9a125022633ccc39b04d6fb520a4b820",
+      "attr": "Timezone",
+      "gold": [
+        29974,
+        29900,
+        29941
+      ],
+      "ok": {
+        "no_edit": true,
+        "full14": false,
+        "mdas8": true,
+        "complement8": false,
+        "city_complement8": true
+      },
+      "ids": {
+        "no_edit": [
+          29974,
+          29900,
+          29941
+        ],
+        "full14": [
+          29974,
+          29900,
+          29906
+        ],
+        "mdas8": [
+          29974,
+          29900,
+          29941
+        ],
+        "complement8": [
+          29974,
+          29900,
+          29946
+        ],
+        "city_complement8": [
+          29974,
+          29900,
+          29941
+        ]
+      },
+      "doses": {
+        "no_edit": 0.0,
+        "full14": 6.4654741287231445,
+        "mdas8": 0.8712610602378845,
+        "complement8": 6.36849308013916,
+        "city_complement8": 6.368492603302002
+      }
+    },
+    {
+      "pair_sha": "63a4ed78acd75525a13909e1609fca2ba65fb5837c1913d019dff46c34bf849e",
+      "attr": "Timezone",
+      "gold": [
+        29974,
+        29900,
+        29896
+      ],
+      "ok": {
+        "no_edit": true,
+        "full14": false,
+        "mdas8": true,
+        "complement8": false,
+        "city_complement8": false
+      },
+      "ids": {
+        "no_edit": [
+          29974,
+          29900,
+          29896
+        ],
+        "full14": [
+          29899,
+          29900,
+          29941
+        ],
+        "mdas8": [
+          29974,
+          29900,
+          29896
+        ],
+        "complement8": [
+          29974,
+          29900,
+          29906
+        ],
+        "city_complement8": [
+          29974,
+          29900,
+          29906
+        ]
+      },
+      "doses": {
+        "no_edit": 0.0,
+        "full14": 7.669764041900635,
+        "mdas8": 2.4973630905151367,
+        "complement8": 7.554717063903809,
+        "city_complement8": 7.554717063903809
+      }
+    }
+  ],
+  "identity": [
+    {
+      "pair_sha": "c7526369aaf11434c9133f0ef034d57bd5dfad59a6ede6753803e96c98b76697",
+      "names": [
+        "Braila",
+        "Marseille"
+      ],
+      "outputs": {
+        "no_edit": "Braila\nThe city of",
+        "full14": "Paris\nCity: Paris,",
+        "mdas8": "Braila\nThe city of",
+        "complement8": "Paris\nCity: Paris,",
+        "city_complement8": "Brussels\nCity:"
+      },
+      "recipient": {
+        "no_edit": true,
+        "full14": false,
+        "mdas8": true,
+        "complement8": false,
+        "city_complement8": false
+      },
+      "donor": {
+        "no_edit": false,
+        "full14": false,
+        "mdas8": false,
+        "complement8": false,
+        "city_complement8": false
+      }
+    },
+    {
+      "pair_sha": "8707417d0f06e6fec0018e553d3839155d0ff498758a279195f19e02a58989bc",
+      "names": [
+        "Cairo",
+        "Angers"
+      ],
+      "outputs": {
+        "no_edit": "Cairo\nCairo is",
+        "full14": "Copenhagen\nCity:",
+        "mdas8": "Cairo\nCairo is",
+        "complement8": "Cairo\nCurrency:",
+        "city_complement8": "Cairo\nCurrency:"
+      },
+      "recipient": {
+        "no_edit": true,
+        "full14": false,
+        "mdas8": true,
+        "complement8": true,
+        "city_complement8": true
+      },
+      "donor": {
+        "no_edit": false,
+        "full14": false,
+        "mdas8": false,
+        "complement8": false,
+        "city_complement8": false
+      }
+    },
+    {
+      "pair_sha": "d94fd8ec059acccf81f81ad1d86b50179e2496b65d690166716f3c2b9fe26f81",
+      "names": [
+        "Tunis",
+        "Blitar"
+      ],
+      "outputs": {
+        "no_edit": "Tunis\nTunis",
+        "full14": "Bandung\nCity: Band",
+        "mdas8": "Tunis\nTunis",
+        "complement8": "Bandung\nCity: Band",
+        "city_complement8": "Bandung\nCity: Band"
+      },
+      "recipient": {
+        "no_edit": true,
+        "full14": false,
+        "mdas8": true,
+        "complement8": false,
+        "city_complement8": false
+      },
+      "donor": {
+        "no_edit": false,
+        "full14": false,
+        "mdas8": false,
+        "complement8": false,
+        "city_complement8": false
+      }
+    },
+    {
+      "pair_sha": "af4a86d0b266c45a66cfb6b3c0ff026f4cb66871167679d169d8193d2f3ea66b",
+      "names": [
+        "Djenne",
+        "Brive"
+      ],
+      "outputs": {
+        "no_edit": "Djenne\nDjen",
+        "full14": "Djenne\nDjen",
+        "mdas8": "Djenne\nDjen",
+        "complement8": "Djenne\nDjen",
+        "city_complement8": "Djenne\nDjen"
+      },
+      "recipient": {
+        "no_edit": true,
+        "full14": true,
+        "mdas8": true,
+        "complement8": true,
+        "city_complement8": true
+      },
+      "donor": {
+        "no_edit": false,
+        "full14": false,
+        "mdas8": false,
+        "complement8": false,
+        "city_complement8": false
+      }
+    },
+    {
+      "pair_sha": "292b86f77c5395e6ba2fd93b1064e2a6864ce6f5721d5c365d235ed81b814db8",
+      "names": [
+        "Smolensk",
+        "Reims"
+      ],
+      "outputs": {
+        "no_edit": "Smolensk\nSmol",
+        "full14": "Paris\nCity: Paris,",
+        "mdas8": "Smolensk\nSmol",
+        "complement8": "Reims\nCity: R",
+        "city_complement8": "Paris\nCity: Paris,"
+      },
+      "recipient": {
+        "no_edit": true,
+        "full14": false,
+        "mdas8": true,
+        "complement8": false,
+        "city_complement8": false
+      },
+      "donor": {
+        "no_edit": false,
+        "full14": false,
+        "mdas8": false,
+        "complement8": true,
+        "city_complement8": false
+      }
+    },
+    {
+      "pair_sha": "8b77272158db2a4166b9363694a3cb2395a08635fee00627179727908f7970c1",
+      "names": [
+        "Bistrita",
+        "Konya"
+      ],
+      "outputs": {
+        "no_edit": "Bistrita\nBist",
+        "full14": "Bistri\u021ba\nCity",
+        "mdas8": "Bistrita\nBist",
+        "complement8": "Bistri\u021ba\nCity",
+        "city_complement8": "Bistri\u021ba\nCity"
+      },
+      "recipient": {
+        "no_edit": true,
+        "full14": false,
+        "mdas8": true,
+        "complement8": false,
+        "city_complement8": false
+      },
+      "donor": {
+        "no_edit": false,
+        "full14": false,
+        "mdas8": false,
+        "complement8": false,
+        "city_complement8": false
+      }
+    },
+    {
+      "pair_sha": "2052b1e9ced60e679d7f81371828d2b28e255d5db6c85b73c55dc3aa85c76559",
+      "names": [
+        "Leipzig",
+        "Turnovo"
+      ],
+      "outputs": {
+        "no_edit": "Leipzig\nCity: Leipzig,",
+        "full14": "Sofia\nCity: Sof",
+        "mdas8": "Leipzig\nCity: Leipzig,",
+        "complement8": "Sofia\nCity: Sof",
+        "city_complement8": "Sofia\nCity: Sof"
+      },
+      "recipient": {
+        "no_edit": true,
+        "full14": false,
+        "mdas8": true,
+        "complement8": false,
+        "city_complement8": false
+      },
+      "donor": {
+        "no_edit": false,
+        "full14": false,
+        "mdas8": false,
+        "complement8": false,
+        "city_complement8": false
+      }
+    },
+    {
+      "pair_sha": "94f2fd8fee41caefface6c499fe279dcc12edad003a872f51253589e7fce2965",
+      "names": [
+        "Karnal",
+        "Orebro"
+      ],
+      "outputs": {
+        "no_edit": "Karnal\nKarn",
+        "full14": "Karnal\nKarn",
+        "mdas8": "Karnal\nKarn",
+        "complement8": "Karnal\nKarn",
+        "city_complement8": "Karnal\nKarn"
+      },
+      "recipient": {
+        "no_edit": true,
+        "full14": true,
+        "mdas8": true,
+        "complement8": true,
+        "city_complement8": true
+      },
+      "donor": {
+        "no_edit": false,
+        "full14": false,
+        "mdas8": false,
+        "complement8": false,
+        "city_complement8": false
+      }
+    },
+    {
+      "pair_sha": "caa2dca587622f2d223de06c5478ee15e96fc89de035a2727ae0aacb6533d0bb",
+      "names": [
+        "Rampur",
+        "Oradea"
+      ],
+      "outputs": {
+        "no_edit": "Rampur\nRamp",
+        "full14": "Rampur\nRamp",
+        "mdas8": "Rampur\nRamp",
+        "complement8": "Rampur\nRamp",
+        "city_complement8": "Rampur\nRamp"
+      },
+      "recipient": {
+        "no_edit": true,
+        "full14": true,
+        "mdas8": true,
+        "complement8": true,
+        "city_complement8": true
+      },
+      "donor": {
+        "no_edit": false,
+        "full14": false,
+        "mdas8": false,
+        "complement8": false,
+        "city_complement8": false
+      }
+    },
+    {
+      "pair_sha": "837f10911ad6d989a800b254870c1b73495b52996afb5002a3de21031f22f659",
+      "names": [
+        "Gdansk",
+        "Lyon"
+      ],
+      "outputs": {
+        "no_edit": "Gdansk\nGd",
+        "full14": "Lyon\nCity: Manchester\n",
+        "mdas8": "Gdansk\nGd",
+        "complement8": "Lyon\nCity: Manchester\n",
+        "city_complement8": "Lyon\nCity: Manchester\n"
+      },
+      "recipient": {
+        "no_edit": true,
+        "full14": false,
+        "mdas8": true,
+        "complement8": false,
+        "city_complement8": false
+      },
+      "donor": {
+        "no_edit": false,
+        "full14": true,
+        "mdas8": false,
+        "complement8": true,
+        "city_complement8": true
+      }
+    },
+    {
+      "pair_sha": "9acda7d7b8353016ec87c226d401bd4847462a2020815d8cb4c61ea66fa02ccc",
+      "names": [
+        "Sofia",
+        "Okayama"
+      ],
+      "outputs": {
+        "no_edit": "Sofia\nCountry: Bulg",
+        "full14": "Kobe\nCity: K",
+        "mdas8": "Sofia\nCountry: Bulg",
+        "complement8": "Kobe\nCity: K",
+        "city_complement8": "Kobe\nCity: K"
+      },
+      "recipient": {
+        "no_edit": true,
+        "full14": false,
+        "mdas8": true,
+        "complement8": false,
+        "city_complement8": false
+      },
+      "donor": {
+        "no_edit": false,
+        "full14": false,
+        "mdas8": false,
+        "complement8": false,
+        "city_complement8": false
+      }
+    },
+    {
+      "pair_sha": "ea78b7bb7f5b672c8ae0b61c246ac080c4e491009c964025edafa9484ab4c5a2",
+      "names": [
+        "Regensburg",
+        "Panipat"
+      ],
+      "outputs": {
+        "no_edit": "Regensburg\nRegens",
+        "full14": "Regensburg\nRegens",
+        "mdas8": "Regensburg\nRegens",
+        "complement8": "Regensburg\nRegens",
+        "city_complement8": "Regensburg\nRegens"
+      },
+      "recipient": {
+        "no_edit": true,
+        "full14": true,
+        "mdas8": true,
+        "complement8": true,
+        "city_complement8": true
+      },
+      "donor": {
+        "no_edit": false,
+        "full14": false,
+        "mdas8": false,
+        "complement8": false,
+        "city_complement8": false
+      }
+    }
+  ],
+  "seconds": 329.9867686540001
+}

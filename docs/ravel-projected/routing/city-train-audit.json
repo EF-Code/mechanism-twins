@@ -1,0 +1,47 @@
+{
+  "no_edit": {
+    "country": 0,
+    "other": 29,
+    "city": 12,
+    "joint": 0,
+    "other_lost_vs_no_edit": 0,
+    "gained_joint_vs_complement": 0,
+    "lost_joint_vs_complement": 3
+  },
+  "full14": {
+    "country": 11,
+    "other": 3,
+    "city": 4,
+    "joint": 4,
+    "other_lost_vs_no_edit": 26,
+    "gained_joint_vs_complement": 2,
+    "lost_joint_vs_complement": 1
+  },
+  "mdas8": {
+    "country": 0,
+    "other": 21,
+    "city": 12,
+    "joint": 0,
+    "other_lost_vs_no_edit": 8,
+    "gained_joint_vs_complement": 0,
+    "lost_joint_vs_complement": 3
+  },
+  "complement8": {
+    "country": 10,
+    "other": 3,
+    "city": 5,
+    "joint": 3,
+    "other_lost_vs_no_edit": 26,
+    "gained_joint_vs_complement": 0,
+    "lost_joint_vs_complement": 0
+  },
+  "city_complement8": {
+    "country": 10,
+    "other": 5,
+    "city": 5,
+    "joint": 3,
+    "other_lost_vs_no_edit": 24,
+    "gained_joint_vs_complement": 1,
+    "lost_joint_vs_complement": 1
+  }
+}
