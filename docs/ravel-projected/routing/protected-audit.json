@@ -1,0 +1,115 @@
+{
+  "paired": {
+    "no_edit": {
+      "country": 0,
+      "country_gain_vs_null": 0,
+      "country_loss_vs_null": 8,
+      "other": 29,
+      "other_gain_vs_null": 23,
+      "other_loss_vs_null": 1,
+      "other_loss_vs_no_edit": 0
+    },
+    "full14": {
+      "country": 11,
+      "country_gain_vs_null": 3,
+      "country_loss_vs_null": 0,
+      "other": 3,
+      "other_gain_vs_null": 1,
+      "other_loss_vs_null": 5,
+      "other_loss_vs_no_edit": 26
+    },
+    "null8": {
+      "country": 8,
+      "country_gain_vs_null": 0,
+      "country_loss_vs_null": 0,
+      "other": 7,
+      "other_gain_vs_null": 0,
+      "other_loss_vs_null": 0,
+      "other_loss_vs_no_edit": 23
+    },
+    "protect4": {
+      "country": 10,
+      "country_gain_vs_null": 2,
+      "country_loss_vs_null": 0,
+      "other": 7,
+      "other_gain_vs_null": 1,
+      "other_loss_vs_null": 1,
+      "other_loss_vs_no_edit": 23
+    },
+    "half_null8": {
+      "country": 11,
+      "country_gain_vs_null": 3,
+      "country_loss_vs_null": 0,
+      "other": 4,
+      "other_gain_vs_null": 1,
+      "other_loss_vs_null": 4,
+      "other_loss_vs_no_edit": 25
+    }
+  },
+  "repeat": {
+    "City: {}\nCity:": {
+      "no_edit": {
+        "recipient_hits": 12,
+        "donor_hits": 0,
+        "baseline_recipient_hits_lost": 0,
+        "donor_hits_on_base_correct": 0
+      },
+      "full14": {
+        "recipient_hits": 4,
+        "donor_hits": 1,
+        "baseline_recipient_hits_lost": 8,
+        "donor_hits_on_base_correct": 1
+      },
+      "null8": {
+        "recipient_hits": 6,
+        "donor_hits": 1,
+        "baseline_recipient_hits_lost": 6,
+        "donor_hits_on_base_correct": 1
+      },
+      "protect4": {
+        "recipient_hits": 5,
+        "donor_hits": 1,
+        "baseline_recipient_hits_lost": 7,
+        "donor_hits_on_base_correct": 1
+      },
+      "half_null8": {
+        "recipient_hits": 5,
+        "donor_hits": 1,
+        "baseline_recipient_hits_lost": 7,
+        "donor_hits_on_base_correct": 1
+      }
+    },
+    "City: {}\nThe city named above is": {
+      "no_edit": {
+        "recipient_hits": 0,
+        "donor_hits": 0,
+        "baseline_recipient_hits_lost": 0,
+        "donor_hits_on_base_correct": 0
+      },
+      "full14": {
+        "recipient_hits": 0,
+        "donor_hits": 0,
+        "baseline_recipient_hits_lost": 0,
+        "donor_hits_on_base_correct": 0
+      },
+      "null8": {
+        "recipient_hits": 0,
+        "donor_hits": 0,
+        "baseline_recipient_hits_lost": 0,
+        "donor_hits_on_base_correct": 0
+      },
+      "protect4": {
+        "recipient_hits": 0,
+        "donor_hits": 0,
+        "baseline_recipient_hits_lost": 0,
+        "donor_hits_on_base_correct": 0
+      },
+      "half_null8": {
+        "recipient_hits": 0,
+        "donor_hits": 0,
+        "baseline_recipient_hits_lost": 0,
+        "donor_hits_on_base_correct": 0
+      }
+    }
+  }
+}
