@@ -1,0 +1,443 @@
+{
+  "calibration": [
+    {
+      "attribute": "Country",
+      "base_format": "[{\"city\": \"%s\", \"country\": \"",
+      "donor_format": "[{\"city\": \"Bangkok\", \"long\": \"100.5\"}, {\"city\": \"%s\", \"long\": \"",
+      "pair_sha": "c7526369aaf11434c9133f0ef034d57bd5dfad59a6ede6753803e96c98b76697"
+    },
+    {
+      "attribute": "Country",
+      "base_format": "[{\"city\": \"%s\", \"country\": \"",
+      "donor_format": "\"lang\": \"English\"}, {\"city\": \"%s\", \"country\": \"",
+      "pair_sha": "8707417d0f06e6fec0018e553d3839155d0ff498758a279195f19e02a58989bc"
+    },
+    {
+      "attribute": "Country",
+      "base_format": "[{\"city\": \"%s\", \"country\": \"",
+      "donor_format": "[{\"city\": \"Cape Town\", \"timezone\": \"UTC+02:00\"}, {\"city\": \"%s\", \"timezone\": \"UTC",
+      "pair_sha": "d94fd8ec059acccf81f81ad1d86b50179e2496b65d690166716f3c2b9fe26f81"
+    },
+    {
+      "attribute": "Country",
+      "base_format": "[{\"city\": \"%s\", \"country\": \"",
+      "donor_format": "[{\"city\": \"Kuala Lumpur\", \"lang\": \"Malay\"}, {\"city\": \"%s\", \"lang\": \"",
+      "pair_sha": "af4a86d0b266c45a66cfb6b3c0ff026f4cb66871167679d169d8193d2f3ea66b"
+    },
+    {
+      "attribute": "Country",
+      "base_format": "[{\"city\": \"St. Petersburg\", \"country\": \"Russia\"}, {\"city\": \"%s\", \"country\": \"",
+      "donor_format": "the city's subway system, the %s Metro, serves",
+      "pair_sha": "292b86f77c5395e6ba2fd93b1064e2a6864ce6f5721d5c365d235ed81b814db8"
+    },
+    {
+      "attribute": "Country",
+      "base_format": "[{\"city\": \"St. Petersburg\", \"country\": \"Russia\"}, {\"city\": \"%s\", \"country\": \"",
+      "donor_format": " enclosing the central area of %s, the so-",
+      "pair_sha": "8b77272158db2a4166b9363694a3cb2395a08635fee00627179727908f7970c1"
+    },
+    {
+      "attribute": "Country",
+      "base_format": "[{\"city\": \"St. Petersburg\", \"country\": \"Russia\"}, {\"city\": \"%s\", \"country\": \"",
+      "donor_format": "[{\"city\": \"Sydney\", \"long\": \"151.2\"}, {\"city\": \"%s\", \"long\": \"",
+      "pair_sha": "2052b1e9ced60e679d7f81371828d2b28e255d5db6c85b73c55dc3aa85c76559"
+    },
+    {
+      "attribute": "Country",
+      "base_format": "[{\"city\": \"St. Petersburg\", \"country\": \"Russia\"}, {\"city\": \"%s\", \"country\": \"",
+      "donor_format": " \"country\": \"United Kingdom\"}, {\"city\": \"%s\", \"language\": \"",
+      "pair_sha": "94f2fd8fee41caefface6c499fe279dcc12edad003a872f51253589e7fce2965"
+    },
+    {
+      "attribute": "Country",
+      "base_format": "\"lang\": \"English\"}, {\"city\": \"%s\", \"country\": \"",
+      "donor_format": " indicator of the growing importance of the port of %s can be gained from",
+      "pair_sha": "caa2dca587622f2d223de06c5478ee15e96fc89de035a2727ae0aacb6533d0bb"
+    },
+    {
+      "attribute": "Country",
+      "base_format": "\"lang\": \"English\"}, {\"city\": \"%s\", \"country\": \"",
+      "donor_format": "Many of the names in the %s area represent",
+      "pair_sha": "837f10911ad6d989a800b254870c1b73495b52996afb5002a3de21031f22f659"
+    },
+    {
+      "attribute": "Country",
+      "base_format": "\"lang\": \"English\"}, {\"city\": \"%s\", \"country\": \"",
+      "donor_format": "[{\"city\": \"Buenos Aires\", \"timezone\": \"UTC-03:00\"}, {\"city\": \"%s\", \"timezone\": \"UTC",
+      "pair_sha": "9acda7d7b8353016ec87c226d401bd4847462a2020815d8cb4c61ea66fa02ccc"
+    },
+    {
+      "attribute": "Country",
+      "base_format": "\"lang\": \"English\"}, {\"city\": \"%s\", \"country\": \"",
+      "donor_format": "[{\"city\": \"Bangkok\", \"long\": \"100.5\"}, {\"city\": \"%s\", \"long\": \"",
+      "pair_sha": "ea78b7bb7f5b672c8ae0b61c246ac080c4e491009c964025edafa9484ab4c5a2"
+    },
+    {
+      "attribute": "Language",
+      "base_format": "[{\"city\": \"Kuala Lumpur\", \"lang\": \"Malay\"}, {\"city\": \"%s\", \"lang\": \"",
+      "donor_format": "[{\"city\": \"New York City\", \"continent\": \"North America\"}, {\"city\": \"%s\", \"continent\": \"",
+      "pair_sha": "3f80a8691a166eb8c0ae260cfab44bb94ecb034e30d4fb87a6265da9be51e098"
+    },
+    {
+      "attribute": "Language",
+      "base_format": "[{\"city\": \"Kuala Lumpur\", \"lang\": \"Malay\"}, {\"city\": \"%s\", \"lang\": \"",
+      "donor_format": "[{\"city\": \"Bangkok\", \"long\": \"100.5\"}, {\"city\": \"%s\", \"long\": \"",
+      "pair_sha": "1b6b3e316cb7ce718efc2023ec9396b4658fd7b3f6d561fe772985eac3c6b604"
+    },
+    {
+      "attribute": "Language",
+      "base_format": "The official language of %s is",
+      "donor_format": "Many of the names in the %s area represent",
+      "pair_sha": "2ec9c79e5994f6ff90d31c93b2399e1c6e8dffbea8eba9efe61aefe161d7e03a"
+    },
+    {
+      "attribute": "Language",
+      "base_format": "The official language of %s is",
+      "donor_format": "Cularo was the name of the Gallic city of %s until 381, when it was renamed Gratianopolis in honor",
+      "pair_sha": "d507906690fa3bceaa196ce4d6b50fcb199950f30a8302587eaaf0c1ab42a6c2"
+    },
+    {
+      "attribute": "Language",
+      "base_format": " \"country\": \"United Kingdom\"}, {\"city\": \"%s\", \"language\": \"",
+      "donor_format": " %s receives over 2.5",
+      "pair_sha": "918cb8d78e0bd7228807d4f58a4fe50a69163b085882310faaa7fe970be0942d"
+    },
+    {
+      "attribute": "Language",
+      "base_format": " \"country\": \"United Kingdom\"}, {\"city\": \"%s\", \"language\": \"",
+      "donor_format": "[{\"city\": \"San Francisco\", \"continent\": \"North America\"}, {\"city\": \"%s\", \"continent\": \"",
+      "pair_sha": "cd47c4e056207276377349aa4424df5e07d32718ba3e86cc79a279868ba77d9b"
+    },
+    {
+      "attribute": "Continent",
+      "base_format": "[{\"city\": \"Toronto\", \"continent\": \"North America\"}, {\"city\": \"%s\", \"continent\": \"",
+      "donor_format": "[{\"city\": \"%s\", \"continent\": \"",
+      "pair_sha": "054bbf4f1a7f2083d00dd28a5e4bf027a913247a2813e4a85d475adf162c03f3"
+    },
+    {
+      "attribute": "Continent",
+      "base_format": "[{\"city\": \"Toronto\", \"continent\": \"North America\"}, {\"city\": \"%s\", \"continent\": \"",
+      "donor_format": "[{\"city\": \"Toronto\", \"continent\": \"North America\"}, {\"city\": \"%s\", \"continent\": \"",
+      "pair_sha": "e88d22fee095b1f79def080882ec35d82dadd3d151a0ca4708c49d1045f88292"
+    },
+    {
+      "attribute": "Continent",
+      "base_format": "[{\"city\": \"San Francisco\", \"continent\": \"North America\"}, {\"city\": \"%s\", \"continent\": \"",
+      "donor_format": " in what is now southern %s",
+      "pair_sha": "712ac81d5f23cff7702f07118f2f7dd34c3cd8787729be2f3ac4e6d64c60082f"
+    },
+    {
+      "attribute": "Continent",
+      "base_format": "[{\"city\": \"San Francisco\", \"continent\": \"North America\"}, {\"city\": \"%s\", \"continent\": \"",
+      "donor_format": "still lived just south of %s, near the location",
+      "pair_sha": "7787951b6fafc16c705a039dd764ec16bd949251049aa0443a14521536d9e230"
+    },
+    {
+      "attribute": "Continent",
+      "base_format": "[{\"city\": \"Rio de Janeiro\", \"continent\": \"South America\"}, {\"city\": \"%s\", \"continent\": \"",
+      "donor_format": " the climate of %s in the year 2050 would",
+      "pair_sha": "66c0d09553b36c595d41956c67a8c47b5e07db007210e01d522a0509212717fc"
+    },
+    {
+      "attribute": "Continent",
+      "base_format": "[{\"city\": \"Rio de Janeiro\", \"continent\": \"South America\"}, {\"city\": \"%s\", \"continent\": \"",
+      "donor_format": "[{\"city\": \"Paris\", \"timezone\": \"UTC+1:00\"}, {\"city\": \"%s\", \"timezone\": \"UTC",
+      "pair_sha": "952cfa367797caa25a4b0a7ddfd22b24a440adf27910c2317e4be07c4d977955"
+    },
+    {
+      "attribute": "Latitude",
+      "base_format": "[{\"city\": \"Beijing\", \"lat\": \"40\"}, {\"city\": \"%s\", \"lat\": \"",
+      "donor_format": "[{\"city\": \"New York City\", \"lang\": \"English\"}, {\"city\": \"%s\", \"lang\": \"",
+      "pair_sha": "fbb5f609f12525bafe2bd6bd8befc1129d4957f6063546b723752f5596edecc9"
+    },
+    {
+      "attribute": "Latitude",
+      "base_format": "[{\"city\": \"Beijing\", \"lat\": \"40\"}, {\"city\": \"%s\", \"lat\": \"",
+      "donor_format": "still lived just south of %s, near the location",
+      "pair_sha": "f3fa1d2a3366e2310d429b6014eac39c913b369eb147802714761ace6dc7b204"
+    },
+    {
+      "attribute": "Latitude",
+      "base_format": "[{\"city\": \"Rome\", \"lat\": \"42\"}, {\"city\": \"%s\", \"lat\": \"",
+      "donor_format": "The economy of %s is dominated by a handful",
+      "pair_sha": "75914ace394d48029ee6f03cfa214b84771c48b124999cf8a33f0d337d44124d"
+    },
+    {
+      "attribute": "Latitude",
+      "base_format": "[{\"city\": \"Rome\", \"lat\": \"42\"}, {\"city\": \"%s\", \"lat\": \"",
+      "donor_format": "[{\"city\": \"%s\", \"official language\": \"",
+      "pair_sha": "77d161a92d51250e565fe74b39cac864eb7311a397b2b920ee5d84d2aa9464d7"
+    },
+    {
+      "attribute": "Latitude",
+      "base_format": "[{\"city\": \"Rome\", \"lat\": \"41.9\"}, {\"city\": \"%s\", \"lat\": \"",
+      "donor_format": "The economy of %s is dominated by a handful",
+      "pair_sha": "145e8eb4552831adbb40c1dd6552bb724d2253ef8f16c19f3f7f6ae65111bc28"
+    },
+    {
+      "attribute": "Latitude",
+      "base_format": "[{\"city\": \"Rome\", \"lat\": \"41.9\"}, {\"city\": \"%s\", \"lat\": \"",
+      "donor_format": "[{\"city\": \"Toronto\", \"lat\": \"44\"}, {\"city\": \"%s\", \"lat\": \"",
+      "pair_sha": "4e963fc51e2b4ab12de6b672e3791c2651f4d54b4a0b173e12512caea38d9fbf"
+    },
+    {
+      "attribute": "Longitude",
+      "base_format": " \"long\": \"122.4\"}, {\"city\": \"%s\", \"long\": \"",
+      "donor_format": " \"long\": \"122.4\"}, {\"city\": \"%s\", \"long\": \"",
+      "pair_sha": "5feb44d377d66d13dc48c1a5d241fe0cab6b2249c15edd450a7e13eee2bdfa0f"
+    },
+    {
+      "attribute": "Longitude",
+      "base_format": " \"long\": \"122.4\"}, {\"city\": \"%s\", \"long\": \"",
+      "donor_format": "[{\"city\": \"New York City\", \"lang\": \"English\"}, {\"city\": \"%s\", \"lang\": \"",
+      "pair_sha": "1d7862fdca091bd90d794e3026c572332136a0be088b7c41678e90baae72f849"
+    },
+    {
+      "attribute": "Longitude",
+      "base_format": "[{\"city\": \"Sydney\", \"long\": \"151.2\"}, {\"city\": \"%s\", \"long\": \"",
+      "donor_format": "[{\"city\": \"Rio de Janeiro\", \"timezone\": \"UTC-03:00\"}, {\"city\": \"%s\", \"timezone\": \"UTC",
+      "pair_sha": "4bbdbacede89110cba8c6abebce034cb09439bf2c59b7495da397de8e5a1c7a6"
+    },
+    {
+      "attribute": "Longitude",
+      "base_format": "[{\"city\": \"Sydney\", \"long\": \"151.2\"}, {\"city\": \"%s\", \"long\": \"",
+      "donor_format": "[{\"city\": \"Kuala Lumpur\", \"lang\": \"Malay\"}, {\"city\": \"%s\", \"lang\": \"",
+      "pair_sha": "d0cf771a7bdad79a1e898febfbc6119efdce16af36b35b2fd601b882ebcdb7ef"
+    },
+    {
+      "attribute": "Longitude",
+      "base_format": "[{\"city\": \"Hong Kong\", \"long\": \"114.2\"}, {\"city\": \"%s\", \"long\": \"",
+      "donor_format": "the city's subway system, the %s Metro, serves",
+      "pair_sha": "c216de3f93db67524b1338cf9d44dfea9b893a25941430d4b54e50ecb5cdd143"
+    },
+    {
+      "attribute": "Longitude",
+      "base_format": "[{\"city\": \"Hong Kong\", \"long\": \"114.2\"}, {\"city\": \"%s\", \"long\": \"",
+      "donor_format": "[{\"city\": \"Rio de Janeiro\", \"continent\": \"South America\"}, {\"city\": \"%s\", \"continent\": \"",
+      "pair_sha": "e44e710359ec9566594832497869de50d55a6afdff92cabd4afe25e4179d853e"
+    },
+    {
+      "attribute": "Timezone",
+      "base_format": "[{\"city\": \"Cape Town\", \"timezone\": \"UTC+02:00\"}, {\"city\": \"%s\", \"timezone\": \"UTC",
+      "donor_format": "[{\"city\": \"Rome\", \"lat\": \"42\"}, {\"city\": \"%s\", \"lat\": \"",
+      "pair_sha": "08c437c5286b45cd6c0495cb9705610d22f9e935713bca80fa84d94a0ad70450"
+    },
+    {
+      "attribute": "Timezone",
+      "base_format": "[{\"city\": \"Cape Town\", \"timezone\": \"UTC+02:00\"}, {\"city\": \"%s\", \"timezone\": \"UTC",
+      "donor_format": " \"country\": \"United Kingdom\"}, {\"city\": \"%s\", \"language\": \"",
+      "pair_sha": "06487da092395f75d2554eedd4ed8a4bbd71dfebf5c8a20d0721f4a666b15308"
+    },
+    {
+      "attribute": "Timezone",
+      "base_format": "[{\"city\": \"Paris\", \"timezone\": \"UTC+1:00\"}, {\"city\": \"%s\", \"timezone\": \"UTC",
+      "donor_format": "[{\"city\": \"Bangkok\", \"long\": \"100.5\"}, {\"city\": \"%s\", \"long\": \"",
+      "pair_sha": "631336435c7899fc0d6ef4df705ab2d47dc5b6d4f4e874219d20e7c79f40ae91"
+    },
+    {
+      "attribute": "Timezone",
+      "base_format": "[{\"city\": \"Paris\", \"timezone\": \"UTC+1:00\"}, {\"city\": \"%s\", \"timezone\": \"UTC",
+      "donor_format": "[{\"city\": \"Rome\", \"lat\": \"41.9\"}, {\"city\": \"%s\", \"lat\": \"",
+      "pair_sha": "3d92a0b51e374e3ae5a97aeab8c79da93380eb634eb30cbb58988f0aa1639327"
+    },
+    {
+      "attribute": "Timezone",
+      "base_format": "[{\"city\": \"Buenos Aires\", \"timezone\": \"UTC-03:00\"}, {\"city\": \"%s\", \"timezone\": \"UTC",
+      "donor_format": "[{\"city\": \"Paris\", \"timezone\": \"UTC+1:00\"}, {\"city\": \"%s\", \"timezone\": \"UTC",
+      "pair_sha": "5324cd18032c77cc1c9c1a0a08be921a9a125022633ccc39b04d6fb520a4b820"
+    },
+    {
+      "attribute": "Timezone",
+      "base_format": "[{\"city\": \"Buenos Aires\", \"timezone\": \"UTC-03:00\"}, {\"city\": \"%s\", \"timezone\": \"UTC",
+      "donor_format": " the climate of %s in the year 2050 would",
+      "pair_sha": "63a4ed78acd75525a13909e1609fca2ba65fb5837c1913d019dff46c34bf849e"
+    }
+  ],
+  "reserve": [
+    {
+      "attribute": "Country",
+      "base_format": "city to country: St. Petersburg is in Russia. %s is in",
+      "donor_format": "[{\"city\": \"St. Petersburg\", \"country\": \"Russia\"}, {\"city\": \"%s\", \"country\": \"",
+      "pair_sha": "e05c45cf153b087d092056b4ec8402ee3eeed40929329e2282f9f2be48b85d64"
+    },
+    {
+      "attribute": "Country",
+      "base_format": "city to country: St. Petersburg is in Russia. %s is in",
+      "donor_format": "St. Petersburg is a city in the continent of Europe. %s is a city in the continent of",
+      "pair_sha": "3f748ea260b5fa6d73d3de0f57e7d3c960aa4615557c655367f382200748a385"
+    },
+    {
+      "attribute": "Country",
+      "base_format": "city to country: St. Petersburg is in Russia. %s is in",
+      "donor_format": "St. Petersburg is a city in the continent of Europe. %s is a city in the continent of",
+      "pair_sha": "c5e359778d32dff1129d898e78af372a7cd52dfd2a48084d93d9c5bab26c5e79"
+    },
+    {
+      "attribute": "Country",
+      "base_format": "city to country: St. Petersburg is in Russia. %s is in",
+      "donor_format": "[{\"city\": \"Rome\", \"lat\": \"41.9\"}, {\"city\": \"%s\", \"lat\": \"",
+      "pair_sha": "7d289c2c6c33c745766ebb36507c11df098499c5f32c1f355e44d261640b1ef7"
+    },
+    {
+      "attribute": "Country",
+      "base_format": "[{\"city\": \"Paris\", \"country\": \"France\"}, {\"city\": \"%s\", \"country\": \"",
+      "donor_format": "[{\"city\": \"Cape Town\", \"timezone\": \"UTC+02:00\"}, {\"city\": \"%s\", \"timezone\": \"UTC",
+      "pair_sha": "562c91885d497354e767b162b1a53a416909420cd48e3cc82ca5b7b127ddfc4e"
+    },
+    {
+      "attribute": "Country",
+      "base_format": "[{\"city\": \"Paris\", \"country\": \"France\"}, {\"city\": \"%s\", \"country\": \"",
+      "donor_format": " %s receives over 2.5",
+      "pair_sha": "d5d85a9ab055c0e3c00ac45d31b65b0ded4eb0b7104de7d8be21e79aaec65d2f"
+    },
+    {
+      "attribute": "Country",
+      "base_format": "[{\"city\": \"Paris\", \"country\": \"France\"}, {\"city\": \"%s\", \"country\": \"",
+      "donor_format": " \"country\": \"United Kingdom\"}, {\"city\": \"%s\", \"language\": \"",
+      "pair_sha": "3c4ca353ef1de961cd1cc1d85d62bbfe9f803cc26a0b9cf25eda3445a0b38abf"
+    },
+    {
+      "attribute": "Country",
+      "base_format": "[{\"city\": \"Paris\", \"country\": \"France\"}, {\"city\": \"%s\", \"country\": \"",
+      "donor_format": "[{\"city\": \"St. Petersburg\", \"country\": \"Russia\"}, {\"city\": \"%s\", \"country\": \"",
+      "pair_sha": "a1982e84257a5ba9e02f978c0ed855e73be05b4317c9321cc46ed7ce97c7c396"
+    },
+    {
+      "attribute": "Language",
+      "base_format": "[{\"city\": \"New York City\", \"lang\": \"English\"}, {\"city\": \"%s\", \"lang\": \"",
+      "donor_format": "[{\"city\": \"Kuala Lumpur\", \"lang\": \"Malay\"}, {\"city\": \"%s\", \"lang\": \"",
+      "pair_sha": "24546ac4fdb2b69309581d34eb871cf1397607f90d7e9c0005e06abd41f5e21f"
+    },
+    {
+      "attribute": "Language",
+      "base_format": "[{\"city\": \"New York City\", \"lang\": \"English\"}, {\"city\": \"%s\", \"lang\": \"",
+      "donor_format": "[{\"city\": \"Tokyo\", \"long\": \"139.7\"}, {\"city\": \"%s\", \"long\": \"",
+      "pair_sha": "2a54a19b8218798e4dded94df770e11fba3296068774e64150277a9cb6f021c7"
+    },
+    {
+      "attribute": "Language",
+      "base_format": "[{\"city\": \"%s\", \"official language\": \"",
+      "donor_format": "century, %s has been an important center",
+      "pair_sha": "ac90d41ebfec6c8854194c208a468e5f2ec98d7e22a228cf9d6b3df932575d79"
+    },
+    {
+      "attribute": "Language",
+      "base_format": "[{\"city\": \"%s\", \"official language\": \"",
+      "donor_format": "[{\"city\": \"Toronto\", \"continent\": \"North America\"}, {\"city\": \"%s\", \"continent\": \"",
+      "pair_sha": "da8a9fbd3c21bf6963c5a5086cc073700c62419b866e2e27b05372309aa0f456"
+    },
+    {
+      "attribute": "Continent",
+      "base_format": "[{\"city\": \"%s\", \"continent\": \"",
+      "donor_format": "[{\"city\": \"Tokyo\", \"long\": \"139.7\"}, {\"city\": \"%s\", \"long\": \"",
+      "pair_sha": "aafc9dee43ebca4a0b79cdd9f3c91e45a977292963b51e00b06f05da6e15c2cb"
+    },
+    {
+      "attribute": "Continent",
+      "base_format": "[{\"city\": \"%s\", \"continent\": \"",
+      "donor_format": "[{\"city\": \"Toronto\", \"continent\": \"North America\"}, {\"city\": \"%s\", \"continent\": \"",
+      "pair_sha": "c9e781f31e4562ffeacdffedb96220e1d9d3ba7a06d8e38579c5025c02752856"
+    },
+    {
+      "attribute": "Continent",
+      "base_format": "[{\"city\": \"Buenos Aires\", \"continent\": \"South America\"}, {\"city\": \"%s\", \"continent\": \"",
+      "donor_format": "The official language of %s is",
+      "pair_sha": "0d6b3ae23c3847652b406a4ac80f840d91d749193dc967e75c182cd892e50d7d"
+    },
+    {
+      "attribute": "Continent",
+      "base_format": "[{\"city\": \"Buenos Aires\", \"continent\": \"South America\"}, {\"city\": \"%s\", \"continent\": \"",
+      "donor_format": "St. Petersburg is a city in the continent of Europe. %s is a city in the continent of",
+      "pair_sha": "1b5bcedd8338832a0991ccb96eafaacfc1638f72692915e8e840e33fcc01a361"
+    },
+    {
+      "attribute": "Latitude",
+      "base_format": "[{\"city\": \"Toronto\", \"lat\": \"44\"}, {\"city\": \"%s\", \"lat\": \"",
+      "donor_format": "still lived just south of %s, near the location",
+      "pair_sha": "fe415724e063eb03abbf01389273c4374f89d7fa78a373c63e3e1a16ee28a525"
+    },
+    {
+      "attribute": "Latitude",
+      "base_format": "[{\"city\": \"Toronto\", \"lat\": \"44\"}, {\"city\": \"%s\", \"lat\": \"",
+      "donor_format": "[{\"city\": \"St. Petersburg\", \"timezone\": \"UTC+03:00\"}, {\"city\": \"%s\", \"timezone\": \"UTC",
+      "pair_sha": "0335b43cb81d76cf804bdc928c91e0d858ebca7077a3f44e5020ce306ba73329"
+    },
+    {
+      "attribute": "Latitude",
+      "base_format": "[{\"city\": \"St. Petersburg\", \"lat\": \"60\"}, {\"city\": \"%s\", \"lat\": \"",
+      "donor_format": "The official language of %s is",
+      "pair_sha": "6ff1d03bc9230c2480fd212b30cb0886d8f1dbe386616c4db0796dcf41d2c773"
+    },
+    {
+      "attribute": "Latitude",
+      "base_format": "[{\"city\": \"St. Petersburg\", \"lat\": \"60\"}, {\"city\": \"%s\", \"lat\": \"",
+      "donor_format": "[{\"city\": \"Toronto\", \"lat\": \"44\"}, {\"city\": \"%s\", \"lat\": \"",
+      "pair_sha": "9c0bf653e7c2cd0d16ab3f6d599960a0104b18835815bb276adc29268455f5b2"
+    },
+    {
+      "attribute": "Longitude",
+      "base_format": "[{\"city\": \"Tokyo\", \"long\": \"139.7\"}, {\"city\": \"%s\", \"long\": \"",
+      "donor_format": "[{\"city\": \"St. Petersburg\", \"country\": \"Russia\"}, {\"city\": \"%s\", \"country\": \"",
+      "pair_sha": "577751a6c84d9f0626bcc54eb2a675400fd96b03aa71f8af132af7bc584b94ee"
+    },
+    {
+      "attribute": "Longitude",
+      "base_format": "[{\"city\": \"Tokyo\", \"long\": \"139.7\"}, {\"city\": \"%s\", \"long\": \"",
+      "donor_format": "[{\"city\": \"Buenos Aires\", \"timezone\": \"UTC-03:00\"}, {\"city\": \"%s\", \"timezone\": \"UTC",
+      "pair_sha": "606c8f3da80744915021e18bf996d3da07725a57b03a040004f0b6b50a2c7c04"
+    },
+    {
+      "attribute": "Longitude",
+      "base_format": "[{\"city\": \"Bangkok\", \"long\": \"100.5\"}, {\"city\": \"%s\", \"long\": \"",
+      "donor_format": "[{\"city\": \"Toronto\", \"continent\": \"North America\"}, {\"city\": \"%s\", \"continent\": \"",
+      "pair_sha": "382030c6904fa59a0c1700837a0ea3efc449fd28def24d8201ac78488eab0392"
+    },
+    {
+      "attribute": "Longitude",
+      "base_format": "[{\"city\": \"Bangkok\", \"long\": \"100.5\"}, {\"city\": \"%s\", \"long\": \"",
+      "donor_format": "[{\"city\": \"Toronto\", \"lat\": \"44\"}, {\"city\": \"%s\", \"lat\": \"",
+      "pair_sha": "4415202d27db8a8fcf80f2bbeb707785b739efb1cdb5368cd27b4afcd2456d23"
+    },
+    {
+      "attribute": "Timezone",
+      "base_format": "[{\"city\": \"St. Petersburg\", \"timezone\": \"UTC+03:00\"}, {\"city\": \"%s\", \"timezone\": \"UTC",
+      "donor_format": "Climate data for %s, 1991–2020 normals,",
+      "pair_sha": "46258035236a2ab6e42f1f9695d6861fb909df08d7409af0ba0dccfd66976d8e"
+    },
+    {
+      "attribute": "Timezone",
+      "base_format": "[{\"city\": \"St. Petersburg\", \"timezone\": \"UTC+03:00\"}, {\"city\": \"%s\", \"timezone\": \"UTC",
+      "donor_format": "century, %s has been an important center",
+      "pair_sha": "9d9e391fdad7ef96a4b3dd5e0d5cbf4cf135b2d6850b9d793a27856ce90e8db3"
+    },
+    {
+      "attribute": "Timezone",
+      "base_format": "[{\"city\": \"Rio de Janeiro\", \"timezone\": \"UTC-03:00\"}, {\"city\": \"%s\", \"timezone\": \"UTC",
+      "donor_format": "\"lang\": \"English\"}, {\"city\": \"%s\", \"country\": \"",
+      "pair_sha": "5982580c8c856961e14d3f1da3bae0bc09dd4d0953dbb6a980ca2fbcc8647a9d"
+    },
+    {
+      "attribute": "Timezone",
+      "base_format": "[{\"city\": \"Rio de Janeiro\", \"timezone\": \"UTC-03:00\"}, {\"city\": \"%s\", \"timezone\": \"UTC",
+      "donor_format": "The economy of %s is dominated by a handful",
+      "pair_sha": "0f7e8f8f67da10379d94c18c733e0e6829a7df7e6a599cb5a1f8b4cfad80bd26"
+    }
+  ],
+  "rules": {
+    "data": "public official train only",
+    "prefix_exact_prompt_exclusion": 400,
+    "unique_entities_across_panels": true,
+    "base_formats_disjoint_per_attribute": true,
+    "calibration_arms": [
+      "no_edit",
+      "zero14",
+      "entity6",
+      "entity10",
+      "entity14",
+      "entity18",
+      "spread10_14_18",
+      "readout18"
+    ],
+    "reserve_closed": true
+  }
+}
