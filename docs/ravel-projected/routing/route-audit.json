@@ -1,0 +1,178 @@
+{
+  "no_edit": {
+    "cause": 0.0,
+    "isolation": 29.0,
+    "paired": {
+      "no_edit:cause:gains": 0,
+      "no_edit:cause:losses": 0,
+      "entity14:cause:gains": 0,
+      "entity14:cause:losses": 11,
+      "no_edit:isolation:gains": 0,
+      "no_edit:isolation:losses": 0,
+      "entity14:isolation:gains": 26,
+      "entity14:isolation:losses": 0
+    },
+    "attributes": {
+      "Country": 0.0,
+      "Language": 6.0,
+      "Continent": 6.0,
+      "Latitude": 6.0,
+      "Longitude": 5.0,
+      "Timezone": 6.0
+    }
+  },
+  "zero14": {
+    "cause": 0.0,
+    "isolation": 29.0,
+    "paired": {
+      "no_edit:cause:gains": 0,
+      "no_edit:cause:losses": 0,
+      "entity14:cause:gains": 0,
+      "entity14:cause:losses": 11,
+      "no_edit:isolation:gains": 0,
+      "no_edit:isolation:losses": 0,
+      "entity14:isolation:gains": 26,
+      "entity14:isolation:losses": 0
+    },
+    "attributes": {
+      "Country": 0.0,
+      "Language": 6.0,
+      "Continent": 6.0,
+      "Latitude": 6.0,
+      "Longitude": 5.0,
+      "Timezone": 6.0
+    }
+  },
+  "entity6": {
+    "cause": 10.0,
+    "isolation": 3.0,
+    "paired": {
+      "no_edit:cause:gains": 10,
+      "no_edit:cause:losses": 0,
+      "entity14:cause:gains": 1,
+      "entity14:cause:losses": 2,
+      "no_edit:isolation:gains": 1,
+      "no_edit:isolation:losses": 27,
+      "entity14:isolation:gains": 2,
+      "entity14:isolation:losses": 2
+    },
+    "attributes": {
+      "Country": 10.0,
+      "Language": 0.0,
+      "Continent": 1.0,
+      "Latitude": 0.0,
+      "Longitude": 2.0,
+      "Timezone": 0.0
+    }
+  },
+  "entity10": {
+    "cause": 11.0,
+    "isolation": 4.0,
+    "paired": {
+      "no_edit:cause:gains": 11,
+      "no_edit:cause:losses": 0,
+      "entity14:cause:gains": 1,
+      "entity14:cause:losses": 1,
+      "no_edit:isolation:gains": 0,
+      "no_edit:isolation:losses": 25,
+      "entity14:isolation:gains": 1,
+      "entity14:isolation:losses": 0
+    },
+    "attributes": {
+      "Country": 11.0,
+      "Language": 0.0,
+      "Continent": 1.0,
+      "Latitude": 2.0,
+      "Longitude": 1.0,
+      "Timezone": 0.0
+    }
+  },
+  "entity14": {
+    "cause": 11.0,
+    "isolation": 3.0,
+    "paired": {
+      "no_edit:cause:gains": 11,
+      "no_edit:cause:losses": 0,
+      "entity14:cause:gains": 0,
+      "entity14:cause:losses": 0,
+      "no_edit:isolation:gains": 0,
+      "no_edit:isolation:losses": 26,
+      "entity14:isolation:gains": 0,
+      "entity14:isolation:losses": 0
+    },
+    "attributes": {
+      "Country": 11.0,
+      "Language": 0.0,
+      "Continent": 1.0,
+      "Latitude": 2.0,
+      "Longitude": 0.0,
+      "Timezone": 0.0
+    }
+  },
+  "entity18": {
+    "cause": 0.0,
+    "isolation": 29.0,
+    "paired": {
+      "no_edit:cause:gains": 0,
+      "no_edit:cause:losses": 0,
+      "entity14:cause:gains": 0,
+      "entity14:cause:losses": 11,
+      "no_edit:isolation:gains": 0,
+      "no_edit:isolation:losses": 0,
+      "entity14:isolation:gains": 26,
+      "entity14:isolation:losses": 0
+    },
+    "attributes": {
+      "Country": 0.0,
+      "Language": 6.0,
+      "Continent": 6.0,
+      "Latitude": 6.0,
+      "Longitude": 5.0,
+      "Timezone": 6.0
+    }
+  },
+  "spread10_14_18": {
+    "cause": 9.0,
+    "isolation": 1.0,
+    "paired": {
+      "no_edit:cause:gains": 9,
+      "no_edit:cause:losses": 0,
+      "entity14:cause:gains": 0,
+      "entity14:cause:losses": 2,
+      "no_edit:isolation:gains": 0,
+      "no_edit:isolation:losses": 28,
+      "entity14:isolation:gains": 0,
+      "entity14:isolation:losses": 2
+    },
+    "attributes": {
+      "Country": 9.0,
+      "Language": 0.0,
+      "Continent": 1.0,
+      "Latitude": 0.0,
+      "Longitude": 0.0,
+      "Timezone": 0.0
+    }
+  },
+  "readout18": {
+    "cause": 1.0,
+    "isolation": 12.0,
+    "paired": {
+      "no_edit:cause:gains": 1,
+      "no_edit:cause:losses": 0,
+      "entity14:cause:gains": 0,
+      "entity14:cause:losses": 10,
+      "no_edit:isolation:gains": 0,
+      "no_edit:isolation:losses": 17,
+      "entity14:isolation:gains": 10,
+      "entity14:isolation:losses": 1
+    },
+    "attributes": {
+      "Country": 1.0,
+      "Language": 3.0,
+      "Continent": 4.0,
+      "Latitude": 2.0,
+      "Longitude": 0.0,
+      "Timezone": 3.0
+    }
+  }
+}
