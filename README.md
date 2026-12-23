@@ -4,6 +4,10 @@ Mechanism Twins studies when two models with the same observed predictions can b
 
 [Research log](docs/research-log.md) tracks each hypothesis, result, and limitation.
 
+## Frozen trained-checkpoint measurement floor
+
+A pretrained MNIST classifier retains every observed predicted label under five precision regimes, yet cross-precision logit margins diverge enough to obscure small reference brightness contrasts. Independent sham calibration reduces false calls at the cost of sensitivity. See the [trained-checkpoint report](docs/frozen-mnist-floor.md).
+
 ## Storage-precision measurement floor
 
 A frozen synthetic control distinguishes true signed effects from storage-rounding artifacts. Separately calibrated sham thresholds reduce false calls but can make meaningful effects undetectable. See the [measurement-floor report](docs/storage-floor.md). This is not a live checkpoint measurement.
