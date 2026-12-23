@@ -1,0 +1,1549 @@
+{
+  "protocol": "mechanism-twins-storage-floor-v1",
+  "numpy": "2.3.5",
+  "accumulator": "float64",
+  "calibration_seeds": [
+    2201,
+    2202,
+    2203,
+    2204,
+    2205,
+    2206,
+    2207,
+    2208,
+    2209,
+    2210,
+    2211,
+    2212,
+    2213,
+    2214,
+    2215,
+    2216
+  ],
+  "held_seeds": [
+    5201,
+    5202,
+    5203,
+    5204,
+    5205,
+    5206,
+    5207,
+    5208,
+    5209,
+    5210,
+    5211,
+    5212,
+    5213,
+    5214,
+    5215,
+    5216
+  ],
+  "contexts_per_seed": 64,
+  "dimension": 16,
+  "fixed_tolerance": 0.000001,
+  "rows": [
+    {
+      "nuisance_scale": 1,
+      "storage_precision": "float64",
+      "calibrated_threshold": 0.000001,
+      "held_max_null_abs": 3.4416913763379853e-15,
+      "held_effect_mae": 2.3680330699799024e-16,
+      "fixed": {
+        "null_false_alarms": 0,
+        "null_count": 9216,
+        "positive_detected_correct_sign": 12288,
+        "positive_wrong_sign": 0,
+        "positive_count": 12288
+      },
+      "calibrated": {
+        "null_false_alarms": 0,
+        "null_count": 9216,
+        "positive_detected_correct_sign": 12288,
+        "positive_wrong_sign": 0,
+        "positive_count": 12288
+      },
+      "held_seeds": [
+        {
+          "seed": 5201,
+          "max_null_abs": 2.886579864025407e-15,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5202,
+          "max_null_abs": 2.6645352591003757e-15,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5203,
+          "max_null_abs": 2.1094237467877974e-15,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5204,
+          "max_null_abs": 1.9984014443252818e-15,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5205,
+          "max_null_abs": 1.7763568394002505e-15,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5206,
+          "max_null_abs": 2.4424906541753444e-15,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5207,
+          "max_null_abs": 3.219646771412954e-15,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5208,
+          "max_null_abs": 3.4416913763379853e-15,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5209,
+          "max_null_abs": 2.6645352591003757e-15,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5210,
+          "max_null_abs": 1.7763568394002505e-15,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5211,
+          "max_null_abs": 2.1094237467877974e-15,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5212,
+          "max_null_abs": 2.886579864025407e-15,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5213,
+          "max_null_abs": 3.1086244689504383e-15,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5214,
+          "max_null_abs": 1.3322676295501878e-15,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5215,
+          "max_null_abs": 1.7763568394002505e-15,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5216,
+          "max_null_abs": 2.7755575615628914e-15,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        }
+      ]
+    },
+    {
+      "nuisance_scale": 1,
+      "storage_precision": "float32",
+      "calibrated_threshold": 0.000001,
+      "held_max_null_abs": 2.3192932663285148e-7,
+      "held_effect_mae": 2.716872738246342e-8,
+      "fixed": {
+        "null_false_alarms": 0,
+        "null_count": 9216,
+        "positive_detected_correct_sign": 12288,
+        "positive_wrong_sign": 0,
+        "positive_count": 12288
+      },
+      "calibrated": {
+        "null_false_alarms": 0,
+        "null_count": 9216,
+        "positive_detected_correct_sign": 12288,
+        "positive_wrong_sign": 0,
+        "positive_count": 12288
+      },
+      "held_seeds": [
+        {
+          "seed": 5201,
+          "max_null_abs": 1.575929003960752e-7,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5202,
+          "max_null_abs": 1.3359615436137062e-7,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5203,
+          "max_null_abs": 2.1086250212576374e-7,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5204,
+          "max_null_abs": 1.5084426019384978e-7,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5205,
+          "max_null_abs": 1.8176823124438357e-7,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5206,
+          "max_null_abs": 2.3192932663285148e-7,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5207,
+          "max_null_abs": 1.9157593778018622e-7,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5208,
+          "max_null_abs": 1.9233248060857022e-7,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5209,
+          "max_null_abs": 1.6937782665316092e-7,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5210,
+          "max_null_abs": 1.657736300453294e-7,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5211,
+          "max_null_abs": 2.311403147770008e-7,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5212,
+          "max_null_abs": 2.0542747170004816e-7,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5213,
+          "max_null_abs": 2.2029413548896315e-7,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5214,
+          "max_null_abs": 1.6720571716088983e-7,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5215,
+          "max_null_abs": 1.502624090710114e-7,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5216,
+          "max_null_abs": 1.3052489045151106e-7,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        }
+      ]
+    },
+    {
+      "nuisance_scale": 1,
+      "storage_precision": "float16",
+      "calibrated_threshold": 0.0019911181298084557,
+      "held_max_null_abs": 0.002093259245157242,
+      "held_effect_mae": 0.00022219906988498202,
+      "fixed": {
+        "null_false_alarms": 9189,
+        "null_count": 9216,
+        "positive_detected_correct_sign": 12288,
+        "positive_wrong_sign": 0,
+        "positive_count": 12288
+      },
+      "calibrated": {
+        "null_false_alarms": 2,
+        "null_count": 9216,
+        "positive_detected_correct_sign": 12288,
+        "positive_wrong_sign": 0,
+        "positive_count": 12288
+      },
+      "held_seeds": [
+        {
+          "seed": 5201,
+          "max_null_abs": 0.0012838207185268402,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5202,
+          "max_null_abs": 0.001669492747168988,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5203,
+          "max_null_abs": 0.001628258265554905,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5204,
+          "max_null_abs": 0.001813623239286244,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5205,
+          "max_null_abs": 0.0020336220040917397,
+          "null_false_alarms": 1,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5206,
+          "max_null_abs": 0.002093259245157242,
+          "null_false_alarms": 1,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5207,
+          "max_null_abs": 0.001570599153637886,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5208,
+          "max_null_abs": 0.0013434048742055893,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5209,
+          "max_null_abs": 0.0013268583788885735,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5210,
+          "max_null_abs": 0.0014101779088377953,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5211,
+          "max_null_abs": 0.00122119951993227,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5212,
+          "max_null_abs": 0.0014109332114458084,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5213,
+          "max_null_abs": 0.0015979078598320484,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5214,
+          "max_null_abs": 0.0016528709093108773,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5215,
+          "max_null_abs": 0.0015595853328704834,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5216,
+          "max_null_abs": 0.0017320383340120316,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        }
+      ]
+    },
+    {
+      "nuisance_scale": 32,
+      "storage_precision": "float64",
+      "calibrated_threshold": 0.000001,
+      "held_max_null_abs": 9.947598300641403e-14,
+      "held_effect_mae": 3.3901115873592505e-15,
+      "fixed": {
+        "null_false_alarms": 0,
+        "null_count": 9216,
+        "positive_detected_correct_sign": 12288,
+        "positive_wrong_sign": 0,
+        "positive_count": 12288
+      },
+      "calibrated": {
+        "null_false_alarms": 0,
+        "null_count": 9216,
+        "positive_detected_correct_sign": 12288,
+        "positive_wrong_sign": 0,
+        "positive_count": 12288
+      },
+      "held_seeds": [
+        {
+          "seed": 5201,
+          "max_null_abs": 8.970602038971265e-14,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5202,
+          "max_null_abs": 9.237055564881302e-14,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5203,
+          "max_null_abs": 6.039613253960852e-14,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5204,
+          "max_null_abs": 7.460698725481052e-14,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5205,
+          "max_null_abs": 7.460698725481052e-14,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5206,
+          "max_null_abs": 7.638334409421077e-14,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5207,
+          "max_null_abs": 9.237055564881302e-14,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5208,
+          "max_null_abs": 9.50350909079134e-14,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5209,
+          "max_null_abs": 9.325873406851315e-14,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5210,
+          "max_null_abs": 5.3290705182007514e-14,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5211,
+          "max_null_abs": 6.394884621840902e-14,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5212,
+          "max_null_abs": 7.815970093361102e-14,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5213,
+          "max_null_abs": 9.947598300641403e-14,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5214,
+          "max_null_abs": 5.3734794391857577e-14,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5215,
+          "max_null_abs": 5.417888360170764e-14,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5216,
+          "max_null_abs": 8.526512829121202e-14,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        }
+      ]
+    },
+    {
+      "nuisance_scale": 32,
+      "storage_precision": "float32",
+      "calibrated_threshold": 0.000006446045475172468,
+      "held_max_null_abs": 0.000007698651938170542,
+      "held_effect_mae": 7.156352650322459e-7,
+      "fixed": {
+        "null_false_alarms": 3454,
+        "null_count": 9216,
+        "positive_detected_correct_sign": 12288,
+        "positive_wrong_sign": 0,
+        "positive_count": 12288
+      },
+      "calibrated": {
+        "null_false_alarms": 4,
+        "null_count": 9216,
+        "positive_detected_correct_sign": 12288,
+        "positive_wrong_sign": 0,
+        "positive_count": 12288
+      },
+      "held_seeds": [
+        {
+          "seed": 5201,
+          "max_null_abs": 0.000005108524060659647,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5202,
+          "max_null_abs": 0.00000444831148627145,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5203,
+          "max_null_abs": 0.000006407604770330977,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5204,
+          "max_null_abs": 0.000004675986922109132,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5205,
+          "max_null_abs": 0.000005138063299270357,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5206,
+          "max_null_abs": 0.000005471133821544072,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5207,
+          "max_null_abs": 0.000006913145092823925,
+          "null_false_alarms": 1,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5208,
+          "max_null_abs": 0.000005009798444532976,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5209,
+          "max_null_abs": 0.000005123148072883055,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5210,
+          "max_null_abs": 0.000005412397146464798,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5211,
+          "max_null_abs": 0.00000522243055911531,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5212,
+          "max_null_abs": 0.000006798274991837161,
+          "null_false_alarms": 2,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5213,
+          "max_null_abs": 0.000004065486207238678,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5214,
+          "max_null_abs": 0.000007698651938170542,
+          "null_false_alarms": 1,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5215,
+          "max_null_abs": 0.000005259658317768867,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5216,
+          "max_null_abs": 0.0000042439267424754235,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        }
+      ]
+    },
+    {
+      "nuisance_scale": 32,
+      "storage_precision": "float16",
+      "calibrated_threshold": 0.05574202537536621,
+      "held_max_null_abs": 0.06336905062198639,
+      "held_effect_mae": 0.006035153458348323,
+      "fixed": {
+        "null_false_alarms": 9215,
+        "null_count": 9216,
+        "positive_detected_correct_sign": 12288,
+        "positive_wrong_sign": 0,
+        "positive_count": 12288
+      },
+      "calibrated": {
+        "null_false_alarms": 3,
+        "null_count": 9216,
+        "positive_detected_correct_sign": 11265,
+        "positive_wrong_sign": 0,
+        "positive_count": 12288
+      },
+      "held_seeds": [
+        {
+          "seed": 5201,
+          "max_null_abs": 0.034171879291534424,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 704,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5202,
+          "max_null_abs": 0.03526496887207031,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 704,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5203,
+          "max_null_abs": 0.033222317695617676,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 704,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5204,
+          "max_null_abs": 0.040556102991104126,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 704,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5205,
+          "max_null_abs": 0.06276854127645493,
+          "null_false_alarms": 1,
+          "null_count": 576,
+          "positive_detected_correct_sign": 704,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5206,
+          "max_null_abs": 0.043602824211120605,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 704,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5207,
+          "max_null_abs": 0.037537514697760344,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 704,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5208,
+          "max_null_abs": 0.04867696762084961,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 704,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5209,
+          "max_null_abs": 0.04080522060394287,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 704,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5210,
+          "max_null_abs": 0.04906146228313446,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 704,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5211,
+          "max_null_abs": 0.034375667572021484,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 704,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5212,
+          "max_null_abs": 0.046898696571588516,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 704,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5213,
+          "max_null_abs": 0.06336905062198639,
+          "null_false_alarms": 1,
+          "null_count": 576,
+          "positive_detected_correct_sign": 704,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5214,
+          "max_null_abs": 0.05841350555419922,
+          "null_false_alarms": 1,
+          "null_count": 576,
+          "positive_detected_correct_sign": 705,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5215,
+          "max_null_abs": 0.04500161111354828,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 704,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5216,
+          "max_null_abs": 0.045256584882736206,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 704,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        }
+      ]
+    },
+    {
+      "nuisance_scale": 1024,
+      "storage_precision": "float64",
+      "calibrated_threshold": 0.000001,
+      "held_max_null_abs": 3.581135388230905e-12,
+      "held_effect_mae": 1.0437427176705472e-13,
+      "fixed": {
+        "null_false_alarms": 0,
+        "null_count": 9216,
+        "positive_detected_correct_sign": 12288,
+        "positive_wrong_sign": 0,
+        "positive_count": 12288
+      },
+      "calibrated": {
+        "null_false_alarms": 0,
+        "null_count": 9216,
+        "positive_detected_correct_sign": 12288,
+        "positive_wrong_sign": 0,
+        "positive_count": 12288
+      },
+      "held_seeds": [
+        {
+          "seed": 5201,
+          "max_null_abs": 3.183231456205249e-12,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5202,
+          "max_null_abs": 2.8421709430404007e-12,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5203,
+          "max_null_abs": 2.1600499167107046e-12,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5204,
+          "max_null_abs": 1.9326762412674725e-12,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5205,
+          "max_null_abs": 2.2737367544323206e-12,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5206,
+          "max_null_abs": 2.3874235921539366e-12,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5207,
+          "max_null_abs": 3.069544618483633e-12,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5208,
+          "max_null_abs": 3.581135388230905e-12,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5209,
+          "max_null_abs": 2.7853275241795927e-12,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5210,
+          "max_null_abs": 1.8758328224066645e-12,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5211,
+          "max_null_abs": 2.5011104298755527e-12,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5212,
+          "max_null_abs": 2.8421709430404007e-12,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5213,
+          "max_null_abs": 3.296918293926865e-12,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5214,
+          "max_null_abs": 1.6768808563938364e-12,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5215,
+          "max_null_abs": 1.9326762412674725e-12,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5216,
+          "max_null_abs": 2.3874235921539366e-12,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        }
+      ]
+    },
+    {
+      "nuisance_scale": 1024,
+      "storage_precision": "float32",
+      "calibrated_threshold": 0.0002230662586271137,
+      "held_max_null_abs": 0.00022189537367012235,
+      "held_effect_mae": 0.00002383902055066725,
+      "fixed": {
+        "null_false_alarms": 9023,
+        "null_count": 9216,
+        "positive_detected_correct_sign": 12288,
+        "positive_wrong_sign": 0,
+        "positive_count": 12288
+      },
+      "calibrated": {
+        "null_false_alarms": 0,
+        "null_count": 9216,
+        "positive_detected_correct_sign": 12288,
+        "positive_wrong_sign": 0,
+        "positive_count": 12288
+      },
+      "held_seeds": [
+        {
+          "seed": 5201,
+          "max_null_abs": 0.00022189537367012235,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5202,
+          "max_null_abs": 0.0001421245710275798,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5203,
+          "max_null_abs": 0.00016236518922596588,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5204,
+          "max_null_abs": 0.00019115147790671472,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5205,
+          "max_null_abs": 0.00019570624397147185,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5206,
+          "max_null_abs": 0.00016019363459918168,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5207,
+          "max_null_abs": 0.00019786899190421536,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5208,
+          "max_null_abs": 0.00017963508901175373,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5209,
+          "max_null_abs": 0.00018557609638492067,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5210,
+          "max_null_abs": 0.00014920767716830596,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5211,
+          "max_null_abs": 0.00019272201870990102,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5212,
+          "max_null_abs": 0.0002029298009347258,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5213,
+          "max_null_abs": 0.00015915897495233366,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5214,
+          "max_null_abs": 0.00020719519432077504,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5215,
+          "max_null_abs": 0.00016859837461424831,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5216,
+          "max_null_abs": 0.0001358939688884675,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 768,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        }
+      ]
+    },
+    {
+      "nuisance_scale": 1024,
+      "storage_precision": "float16",
+      "calibrated_threshold": 1.8436412811279297,
+      "held_max_null_abs": 2.005279541015625,
+      "held_effect_mae": 0.1484734617263939,
+      "fixed": {
+        "null_false_alarms": 9008,
+        "null_count": 9216,
+        "positive_detected_correct_sign": 11236,
+        "positive_wrong_sign": 638,
+        "positive_count": 12288
+      },
+      "calibrated": {
+        "null_false_alarms": 1,
+        "null_count": 9216,
+        "positive_detected_correct_sign": 1629,
+        "positive_wrong_sign": 0,
+        "positive_count": 12288
+      },
+      "held_seeds": [
+        {
+          "seed": 5201,
+          "max_null_abs": 1.2968602180480957,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 93,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5202,
+          "max_null_abs": 2.005279541015625,
+          "null_false_alarms": 1,
+          "null_count": 576,
+          "positive_detected_correct_sign": 103,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5203,
+          "max_null_abs": 1.2551345825195312,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 109,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5204,
+          "max_null_abs": 1.5451669692993164,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 89,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5205,
+          "max_null_abs": 1.7472267150878906,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 104,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5206,
+          "max_null_abs": 1.7978897094726562,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 95,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5207,
+          "max_null_abs": 1.6481661796569824,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 114,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5208,
+          "max_null_abs": 1.2947330474853516,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 110,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5209,
+          "max_null_abs": 1.1109018325805664,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 105,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5210,
+          "max_null_abs": 1.6201248168945312,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 97,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5211,
+          "max_null_abs": 1.155242919921875,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 95,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5212,
+          "max_null_abs": 1.609853744506836,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 99,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5213,
+          "max_null_abs": 1.4909648895263672,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 99,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5214,
+          "max_null_abs": 1.5588045120239258,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 102,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5215,
+          "max_null_abs": 1.22906494140625,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 102,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        },
+        {
+          "seed": 5216,
+          "max_null_abs": 1.597036361694336,
+          "null_false_alarms": 0,
+          "null_count": 576,
+          "positive_detected_correct_sign": 113,
+          "positive_wrong_sign": 0,
+          "positive_count": 768
+        }
+      ]
+    }
+  ]
+}

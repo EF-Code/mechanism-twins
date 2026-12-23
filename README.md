@@ -4,6 +4,10 @@ Mechanism Twins studies when two models with the same observed predictions can b
 
 [Research log](docs/research-log.md) tracks each hypothesis, result, and limitation.
 
+## Storage-precision measurement floor
+
+A frozen synthetic control distinguishes true signed effects from storage-rounding artifacts. Separately calibrated sham thresholds reduce false calls but can make meaningful effects undetectable. See the [measurement-floor report](docs/storage-floor.md). This is not a live checkpoint measurement.
+
 ## Independent key and value doses
 
 On eight fresh modular-addition transformers, separate validation-selected doses did not improve the compact editor. Actual donor directions lowered mean circular error by 31.9% under the same scaling. See the [block-dose report](docs/block-dose.md).
