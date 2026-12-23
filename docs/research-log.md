@@ -31,6 +31,8 @@ Mechanism Twins is a standalone project within [Applied Machine Hermeneutics](ht
 
 | [v0.18: Independent key/value doses](block-dose.md) | Does the shared dose constrain the fit-only editor? | Separate doses did not beat shared calibration or no edit. Actual donor directions cut error by 31.9% under the same scaling. |
 
+| [v0.19: Storage-precision floor](storage-floor.md) | Can storage rounding alone generate apparent effects in a frozen control? | Yes. A held sham-calibrated threshold greatly reduced false calls, but recovered only 13.3% of positive contrasts under extreme float16 nuisance scaling. Synthetic numerical diagnostic only. |
+
 ## Synthesis
 
 **What the experiments support.** Equal behavioral scores can conceal different causes in designed controls. Labeled interventions add information beyond ordinary examples; their value and the benefit of neural predictors depend on the target and evidence budget. In the learned modular-addition transformers, jointly replaying an operand's keys and values reproduces natural replacement. The corresponding isolated effects do not capture the joint effect.
