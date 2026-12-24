@@ -8,6 +8,10 @@ Mechanism Twins studies when two models with the same observed predictions can b
 
 A pretrained MNIST classifier retains every observed predicted label under five precision regimes, yet cross-precision logit margins diverge enough to obscure small reference brightness contrasts. Independent sham calibration reduces false calls at the cost of sensitivity. See the [trained-checkpoint report](docs/frozen-mnist-floor.md).
 
+## Independent architecture measurement floor
+
+A second frozen trained classifier reproduced the cross-precision measurement problem. The NumPy CNN agrees with ONNX Runtime on all 1,024 fresh predictions. Its F16 input storage completely erases the smallest tested brightness change, and an unchanged-image threshold can substantially miscalibrate after a brightness shift. See the [CNN precision-floor report](docs/frozen-cnn-floor.md). This is a numerical measurement study, not learned mechanism identification.
+
 ## Storage-precision measurement floor
 
 A frozen synthetic control distinguishes true signed effects from storage-rounding artifacts. Separately calibrated sham thresholds reduce false calls but can make meaningful effects undetectable. See the [measurement-floor report](docs/storage-floor.md). This is not a live checkpoint measurement.

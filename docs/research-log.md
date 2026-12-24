@@ -35,6 +35,9 @@ Mechanism Twins is a standalone project within [Applied Machine Hermeneutics](ht
 
 | [v0.20: Frozen trained-checkpoint floor](frozen-mnist-floor.md) | Does the storage-floor diagnostic survive on a real trained classifier? | A frozen MNIST checkpoint preserves all argmax labels yet has sizeable cross-precision margin differences. Held sham calibration removes observed false calls while suppressing weak F16 contrasts. One checkpoint, CPU only. |
 
+| [v0.21: Measurement calibration uncertainty](frozen-mnist-uncertainty.md) | Do calibrated null thresholds transfer across brightness conditions? | Four disjoint MLP cohorts showed variation in held null coverage and calibration transfer. |
+| [v0.22: Independent CNN precision floor](frozen-cnn-floor.md) | Does the measurement floor survive a different trained architecture and preprocessing? | Yes. ORT and NumPy agree on 1,024/1,024 fresh predictions; unchanged F16 rank calibration calls 150/512 nulls at 1% darkening versus 27/512 with matched calibration. Exhaustive 8-bit input enumeration finds no stored change at 0.001%. |
+
 ## Synthesis
 
 **What the experiments support.** Equal behavioral scores can conceal different causes in designed controls. Labeled interventions add information beyond ordinary examples; their value and the benefit of neural predictors depend on the target and evidence budget. In the learned modular-addition transformers, jointly replaying an operand's keys and values reproduces natural replacement. The corresponding isolated effects do not capture the joint effect.
