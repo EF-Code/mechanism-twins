@@ -8,6 +8,10 @@ Mechanism Twins studies when two models with the same observed predictions can b
 
 A pretrained MNIST classifier retains every observed predicted label under five precision regimes, yet cross-precision logit margins diverge enough to obscure small reference brightness contrasts. Independent sham calibration reduces false calls at the cost of sensitivity. See the [trained-checkpoint report](docs/frozen-mnist-floor.md).
 
+## Boundary-conditioned observability
+
+A factorial audit of two frozen classifiers separates exact stored-state erasure from uncertain numerical contrasts. Condition-matched paired-residual calibration reduces missed intervals and wrong signs relative to all-pair calibration, and independent input/activation storage comparisons localize lost resolution. See the [observability protocol and empirical results](docs/precision-observability.md). This remains a controlled numerical diagnostic, not learned circuit identification.
+
 ## Independent architecture measurement floor
 
 A second frozen trained classifier reproduced the cross-precision measurement problem. The NumPy CNN agrees with ONNX Runtime on all 1,024 fresh predictions. Its F16 input storage completely erases the smallest tested brightness change, and an unchanged-image threshold can substantially miscalibrate after a brightness shift. See the [CNN precision-floor report](docs/frozen-cnn-floor.md). This is a numerical measurement study, not learned mechanism identification.

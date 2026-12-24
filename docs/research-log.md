@@ -14,29 +14,19 @@ Mechanism Twins is a standalone project within [Applied Machine Hermeneutics](ht
 | [v0.8: Joint Fourier edit](joint-fourier.md) | Can a compact Fourier edit recover the effect of coordinated key/value substitution? | At matched edit norms, Fourier beat interpolation (6.73% to 2.65% exact) but not donor-informed PCA (15.28% to 16.58%). Full substitution achieved 100%. |
 | [v0.9: Periodic-kernel comparison](periodic-kernel.md) | Does Fourier beat a tuned competitor with the same evidence and search budget? | At matched size, exact rates were 7.89% and 7.78%; the ordering reversed on additional offsets. Native Fourier produced more exact shifts but worse circular error. |
 | [v0.10: Fixed-scale audit](fixed-scale.md) | Do predictive edit directions differ at a fit-derived magnitude independent of either method? | Fourier increased exact primary hits (4.16% vs. 2.31% at half dose), but did not improve circular error. Actual donor directions reached 76.09% at full fixed dose versus 4.70% for Fourier. |
-
 | [v0.11: Selective edits](error-calibration.md) | Can calibration reduce harmful edits? | The Fourier gate lowered pooled mean error by 5.1% versus no edit and edited 17.6% of probes, but improvements were concentrated and exact shifts remained rare. |
-
 | [v0.12: Output-risk training](intervention-aware.md) | Does direct output supervision improve compact edit directions? | At fixed dose, output-risk training increased exact hits from 4.67% to 6.28% but raised circular error. With dose tuning, all 48 primary exact hits came from one checkpoint. |
-
 | [v0.13: Context-conditioned edits](context-conditioned.md) | Does the actual other operand help an equal-size, equal-parameter edit? | It lowered pooled error versus shared and shuffled edits on the double holdout, but exact hits barely changed versus shared and error more than doubled versus no edit. |
-
 | [v0.14: Rank and evidence](rank-evidence.md) | Is the main obstacle a small output space or predicting directions in that space? | Rank-16 donor projections reached 61.02% exact; fit-only predictions reached 3.71% in the same space and barely changed without the rank restriction. |
-
 | [v0.15: Activation evidence budget](activation-budget.md) | Does more activation supervision rescue the fixed predictor? | With 6 to 16 identities, native exact hits rose from 1.56% to 4.30% but mean error rose from 4.798 to 6.222. Fixing magnitude reduced the difference; neither budget beat no edit. |
-
 | [v0.16: Input features](input-features.md) | Can different features lower error at the same evidence budget and loss? | Circular anchors reduced error versus Fourier and shuffled features in both cohorts, but remained well above no edit. |
-
 | [v0.17: Objectives and combined variants](objectives-factorial.md) | Does changing the loss help alone or with more data and alternate features? | Output-aware losses increased exact hits but not mean accuracy. The full mixed combination reached 2.96% exact against 0.54% originally, with slightly higher error; no edit remained better on mean error. |
-
 | [v0.18: Independent key/value doses](block-dose.md) | Does the shared dose constrain the fit-only editor? | Separate doses did not beat shared calibration or no edit. Actual donor directions cut error by 31.9% under the same scaling. |
-
 | [v0.19: Storage-precision floor](storage-floor.md) | Can storage rounding alone generate apparent effects in a frozen control? | Yes. A held sham-calibrated threshold greatly reduced false calls, but recovered only 13.3% of positive contrasts under extreme float16 nuisance scaling. Synthetic numerical diagnostic only. |
-
 | [v0.20: Frozen trained-checkpoint floor](frozen-mnist-floor.md) | Does the storage-floor diagnostic survive on a real trained classifier? | A frozen MNIST checkpoint preserves all argmax labels yet has sizeable cross-precision margin differences. Held sham calibration removes observed false calls while suppressing weak F16 contrasts. One checkpoint, CPU only. |
-
 | [v0.21: Measurement calibration uncertainty](frozen-mnist-uncertainty.md) | Do calibrated null thresholds transfer across brightness conditions? | Four disjoint MLP cohorts showed variation in held null coverage and calibration transfer. |
 | [v0.22: Independent CNN precision floor](frozen-cnn-floor.md) | Does the measurement floor survive a different trained architecture and preprocessing? | Yes. ORT and NumPy agree on 1,024/1,024 fresh predictions; unchanged F16 rank calibration calls 150/512 nulls at 1% darkening versus 27/512 with matched calibration. Exhaustive 8-bit input enumeration finds no stored change at 0.001%. |
+| [v0.23: Boundary-conditioned observability](precision-observability.md) | Can exact erasure and residual uncertainty be separated across storage boundaries? | 31,616 erased pairs satisfied suffix invariance across two frozen classifiers; matched survivor calibration lowered empirical interval misses versus all-pair calibration. Keeping input and hidden storage F32 while weights remain F16 resolved almost all weakest reference contrasts, not a general capability claim. |
 
 ## Synthesis
 
