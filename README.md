@@ -4,6 +4,10 @@ Mechanism Twins studies when two models with the same observed predictions can b
 
 [Research log](docs/research-log.md) tracks each hypothesis, result, and limitation.
 
+## Semantic circuit-tracing fidelity
+
+Inspired by circuit tracing, exact finite-difference graphs reconstruct held semantic counterfactuals but disagree on first-hidden compositional attribution. Context calibration does not outperform the local control consistently. See the [circuit fidelity audit](docs/semantic-circuit-tracing.md).
+
 ## Semantic causal audit
 
 Two disjoint held-scene cohorts test learned shape/color relations against natural counterfactuals. Relation-matched directions detect more changed outcomes but violate invariants and shams; magnitude-matched controls reveal a tradeoff. See the [semantic causal audit](docs/semantic-causal.md).
