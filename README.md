@@ -4,6 +4,10 @@ Mechanism Twins studies when two models with the same observed predictions can b
 
 [Research log](docs/research-log.md) tracks each hypothesis, result, and limitation.
 
+## Semantic causal audit
+
+Two disjoint held-scene cohorts test learned shape/color relations against natural counterfactuals. Relation-matched directions detect more changed outcomes but violate invariants and shams; magnitude-matched controls reveal a tradeoff. See the [semantic causal audit](docs/semantic-causal.md).
+
 ## Causal observability and identifiability
 
 Known-route, frozen regression twins demonstrate distinct reference effects with identical complete stored-state observations. On held comparisons, conventional paired calibration avoids false absence calls and outperforms the survivor gate. See the [causal audit](docs/causal-observability.md).
