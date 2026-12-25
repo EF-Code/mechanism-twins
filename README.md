@@ -4,6 +4,10 @@ Mechanism Twins studies when two models with the same observed predictions can b
 
 [Research log](docs/research-log.md) tracks each hypothesis, result, and limitation.
 
+## Causal observability and identifiability
+
+Known-route, frozen regression twins demonstrate distinct reference effects with identical complete stored-state observations. On held comparisons, conventional paired calibration avoids false absence calls and outperforms the survivor gate. See the [causal audit](docs/causal-observability.md).
+
 ## Graph-certified transformer observability
 
 A frozen vision transformer executed in ONNX Runtime validates complete-state erasure across actual consumed graph cuts. Deliberately incomplete CLS-only observations conceal changed downstream logits. See the [transformer audit](docs/transformer-observability.md) and [research map](docs/observability-literature.md). This is a measurement-validity result, not a learned circuit discovery.
